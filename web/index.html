@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>中外电视直播实测 · CN World IPTV｜通用 M3U 订阅</title>
+  <meta name="description" content="中国大陆、港澳台、美国和国际电视直播。通用 M3U 订阅经 45 秒音画检测，频道目录按央视、卫视、地区和节目类型筛选。">
+  <meta name="theme-color" content="#f5f1e7">
+  <link rel="icon" href="mark.png" type="image/png">
+  {{meta}}
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#catalog">跳到频道目录</a>
+  <header class="masthead wrap">
+    <a class="wordmark" href="./"><img src="mark.png" width="25" height="25" alt=""><span>CN WORLD IPTV</span></a>
+    <nav aria-label="站点导航">
+      <a href="#catalog">频道</a>
+      <a href="#use">订阅</a>
+      <a class="repo" href="{{repository}}">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="overline"><span class="signal-dot"></span> 公开电视直播索引 <span class="sep"></span> IPTV / M3U</p>
+        <h1 id="title">中外电视<br>直播实测<span>。</span></h1>
+        <p class="lede">从央视和省级卫视，到港澳台、美国和国际频道。可订阅的线路，先过 45 秒音画解码。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#use">获取 M3U 订阅 <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="#catalog">浏览频道 <span aria-hidden="true">↴</span></a>
+        </div>
+      </div>
+
+      <div class="signal" aria-label="信号图旁列出当前目录和订阅规模">
+        <div class="signal-top"><span>CN WORLD IPTV</span><span><span class="signal-dot"></span> M3U / HLS</span></div>
+        <div class="scope" aria-hidden="true">
+          <div class="scope-window window-three"></div>
+          <div class="scope-window window-two"></div>
+          <div class="scope-window window-one"></div>
+          <div class="beam"></div>
+          <div class="scope-pin a"></div><div class="scope-pin b"></div><div class="scope-pin c"></div>
+        </div>
+        <div class="signal-data">
+          <div><strong>{{channels}}</strong><span>频道索引</span></div>
+          <div><strong>{{m3u}}</strong><span>M3U 实测</span></div>
+          <div><strong>{{web}}</strong><span>网页入口</span></div>
+        </div>
+        <a class="signal-foot" href="#method"><span>最近音画检测</span><time datetime="{{verified}}">{{verified}}</time><span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="subscribe" id="use" aria-labelledby="use-title">
+      <div>
+        <h2 id="use-title">把订阅地址粘贴到播放器</h2>
+        <p>支持远程 M3U 和 HLS 的播放器均可导入，包括电视盒子和手机上的 IPTV 应用。</p>
+        <p class="subscribe-alternatives"><a href="live.m3u" download>下载 M3U 文件 ↓</a><a href="by-genre.m3u" download>按节目类型分组 ↓</a></p>
+      </div>
+      <div class="copy-area">
+        <div class="copy-bar">
+          <input id="subscription" aria-label="M3U 订阅地址" value="{{subscription}}" readonly>
+          <button type="button" id="copy-link" hidden>复制链接 <span aria-hidden="true">↗</span></button>
+        </div>
+        <span class="copy-status" id="copy-status" role="status"></span>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="section-head">
+        <div><p class="overline">CHANNEL INDEX</p><h2 id="catalog-title">频道目录</h2></div>
+        <p>带 M3U 标签的频道可在播放器里直接订阅。网页入口包括直播页、节目表和平台指南。</p>
+      </div>
+      <div class="filters" id="filters" hidden>
+        <div class="region-buttons" role="group" aria-label="地区筛选">
+          <button type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" data-filter="mainland" aria-pressed="false">中国大陆</button>
+          <button type="button" data-filter="hmt" aria-pressed="false">港澳台</button>
+          <button type="button" data-filter="us" aria-pressed="false">美国</button>
+          <button type="button" data-filter="apac" aria-pressed="false">亚太</button>
+          <button type="button" data-filter="international" aria-pressed="false">国际</button>
+        </div>
+        <div class="search-row">
+          <label><span class="sr-only">搜频道或发行方</span><input id="search" type="search" placeholder="搜频道或发行方"></label>
+          <label><span class="sr-only">频道分组</span><select id="section"><option value="all">所有分组</option>{{sections}}</select></label>
+          <label><span class="sr-only">节目类型</span><select id="topic"><option value="all">所有节目类型</option>{{topics}}</select></label>
+          <label class="playlist-only"><input id="playlist-only" type="checkbox"> 仅 M3U</label>
+          <span class="counter" id="count" role="status">{{channels}} 个频道</span>
+        </div>
+      </div>
+      <div class="table-head" aria-hidden="true"><span>频道 / 发行方</span><span>地区</span><span>分类</span><span>观看方式</span><span>来源</span></div>
+      <ul class="channel-list" id="channels" aria-label="频道目录">
+        {{rows}}
+      </ul>
+      <div class="empty" id="empty" hidden>没有符合条件的频道。<button type="button" id="reset">重置筛选</button></div>
+    </section>
+
+    <section class="method" id="method" aria-labelledby="method-title">
+      <div><p class="overline">PLAYBACK CHECK</p><h2 id="method-title">我们怎么测</h2></div>
+      <div>
+        <p>同一网络下用 FFmpeg 解码至少 45 秒，确认视频帧和音频样本，并记录首个解码进度、分辨率和最长进度间隔。检测日期与结果可下载。赛事时段、地区和线路变化会影响实际播放。</p>
+        <a href="verification.json">解码结果 JSON ↗</a>
+        <a href="catalog.json">频道目录 JSON ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <a class="wordmark" href="./"><img src="mark.png" width="25" height="25" alt=""><span>CN WORLD IPTV</span></a>
+    <p>节目由各电视台和发行方提供。项目发布导航与订阅文件。</p>
+    <a class="repo" href="{{repository}}">GitHub ↗</a>
+  </footer>
+</body>
+</html>

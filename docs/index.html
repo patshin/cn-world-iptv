@@ -1,0 +1,1624 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>中外电视直播实测 · CN World IPTV｜通用 M3U 订阅</title>
+  <meta name="description" content="中国大陆、港澳台、美国和国际电视直播。通用 M3U 订阅经 45 秒音画检测，频道目录按央视、卫视、地区和节目类型筛选。">
+  <meta name="theme-color" content="#f5f1e7">
+  <link rel="icon" href="mark.png" type="image/png">
+  <meta property="og:title" content="中外电视直播实测 · CN World IPTV">
+<meta property="og:description" content="中国大陆、港澳台、美国及国际电视直播。下载通过 45 秒音画检测的 M3U 订阅，或按地区查找电视台官方观看入口。">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://patshin.github.io/cn-world-iptv/">
+<meta property="og:url" content="https://patshin.github.io/cn-world-iptv/">
+<meta property="og:image" content="https://patshin.github.io/cn-world-iptv/cover.png">
+<meta property="og:image:alt" content="中外电视直播实测 · CN World IPTV">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "中外电视直播实测 · CN World IPTV", "alternateName": "CN World IPTV · Verified China and world live TV", "description": "中国大陆、港澳台、美国及国际电视直播。下载通过 45 秒音画检测的 M3U 订阅，或按地区查找电视台官方观看入口。", "dateModified": "2026-12-03", "inLanguage": ["zh-CN", "en"], "isBasedOn": "https://github.com/patshin/cn-world-iptv", "keywords": ["IPTV", "M3U", "CCTV", "VLC", "Kodi", "电视直播", "卫视"], "distribution": [{"@type": "DataDownload", "name": "M3U", "encodingFormat": "audio/x-mpegurl", "contentUrl": "https://raw.githubusercontent.com/patshin/cn-world-iptv/main/docs/live.m3u"}, {"@type": "DataDownload", "name": "Channel catalog", "encodingFormat": "application/json", "contentUrl": "https://patshin.github.io/cn-world-iptv/catalog.json"}], "url": "https://patshin.github.io/cn-world-iptv/"}</script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#catalog">跳到频道目录</a>
+  <header class="masthead wrap">
+    <a class="wordmark" href="./"><img src="mark.png" width="25" height="25" alt=""><span>CN WORLD IPTV</span></a>
+    <nav aria-label="站点导航">
+      <a href="#catalog">频道</a>
+      <a href="#use">订阅</a>
+      <a class="repo" href="https://github.com/patshin/cn-world-iptv">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="overline"><span class="signal-dot"></span> 公开电视直播索引 <span class="sep"></span> IPTV / M3U</p>
+        <h1 id="title">中外电视<br>直播实测<span>。</span></h1>
+        <p class="lede">从央视和省级卫视，到港澳台、美国和国际频道。可订阅的线路，先过 45 秒音画解码。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#use">获取 M3U 订阅 <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="#catalog">浏览频道 <span aria-hidden="true">↴</span></a>
+        </div>
+      </div>
+
+      <div class="signal" aria-label="信号图旁列出当前目录和订阅规模">
+        <div class="signal-top"><span>CN WORLD IPTV</span><span><span class="signal-dot"></span> M3U / HLS</span></div>
+        <div class="scope" aria-hidden="true">
+          <div class="scope-window window-three"></div>
+          <div class="scope-window window-two"></div>
+          <div class="scope-window window-one"></div>
+          <div class="beam"></div>
+          <div class="scope-pin a"></div><div class="scope-pin b"></div><div class="scope-pin c"></div>
+        </div>
+        <div class="signal-data">
+          <div><strong>212</strong><span>频道索引</span></div>
+          <div><strong>84</strong><span>M3U 实测</span></div>
+          <div><strong>128</strong><span>网页入口</span></div>
+        </div>
+        <a class="signal-foot" href="#method"><span>最近音画检测</span><time datetime="2026-12-03">2026-12-03</time><span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="subscribe" id="use" aria-labelledby="use-title">
+      <div>
+        <h2 id="use-title">把订阅地址粘贴到播放器</h2>
+        <p>支持远程 M3U 和 HLS 的播放器均可导入，包括电视盒子和手机上的 IPTV 应用。</p>
+        <p class="subscribe-alternatives"><a href="live.m3u" download>下载 M3U 文件 ↓</a><a href="by-genre.m3u" download>按节目类型分组 ↓</a></p>
+      </div>
+      <div class="copy-area">
+        <div class="copy-bar">
+          <input id="subscription" aria-label="M3U 订阅地址" value="https://raw.githubusercontent.com/patshin/cn-world-iptv/main/docs/live.m3u" readonly>
+          <button type="button" id="copy-link" hidden>复制链接 <span aria-hidden="true">↗</span></button>
+        </div>
+        <span class="copy-status" id="copy-status" role="status"></span>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="section-head">
+        <div><p class="overline">CHANNEL INDEX</p><h2 id="catalog-title">频道目录</h2></div>
+        <p>带 M3U 标签的频道可在播放器里直接订阅。网页入口包括直播页、节目表和平台指南。</p>
+      </div>
+      <div class="filters" id="filters" hidden>
+        <div class="region-buttons" role="group" aria-label="地区筛选">
+          <button type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" data-filter="mainland" aria-pressed="false">中国大陆</button>
+          <button type="button" data-filter="hmt" aria-pressed="false">港澳台</button>
+          <button type="button" data-filter="us" aria-pressed="false">美国</button>
+          <button type="button" data-filter="apac" aria-pressed="false">亚太</button>
+          <button type="button" data-filter="international" aria-pressed="false">国际</button>
+        </div>
+        <div class="search-row">
+          <label><span class="sr-only">搜频道或发行方</span><input id="search" type="search" placeholder="搜频道或发行方"></label>
+          <label><span class="sr-only">频道分组</span><select id="section"><option value="all">所有分组</option><option value="cctv">央视与 CGTN</option>
+<option value="provincial">国内卫视</option>
+<option value="local">国内地方台</option>
+<option value="specialty">国内教育与专业频道</option>
+<option value="hmt">港澳台</option>
+<option value="us">美国</option>
+<option value="apac">亚太</option>
+<option value="international">国际</option></select></label>
+          <label><span class="sr-only">节目类型</span><select id="topic"><option value="all">所有节目类型</option><option value="general">综合</option>
+<option value="news">新闻</option>
+<option value="business">财经</option>
+<option value="sports">体育</option>
+<option value="documentary">纪录片</option>
+<option value="movies">电影剧集</option>
+<option value="entertainment">综艺娱乐</option>
+<option value="lifestyle">生活</option>
+<option value="travel">美食旅行</option>
+<option value="culture">文化艺术</option>
+<option value="education">科教</option>
+<option value="family">少儿</option></select></label>
+          <label class="playlist-only"><input id="playlist-only" type="checkbox"> 仅 M3U</label>
+          <span class="counter" id="count" role="status">212 个频道</span>
+        </div>
+      </div>
+      <div class="table-head" aria-hidden="true"><span>频道 / 发行方</span><span>地区</span><span>分类</span><span>观看方式</span><span>来源</span></div>
+      <ul class="channel-list" id="channels" aria-label="频道目录">
+        <li class="channel" data-region="mainland" data-section="cctv" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>CCTV-1 综合</strong><small>央视网</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://tv.cctv.com/live/cctv1/" aria-label="CCTV-1 综合来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="business" data-kind="web">
+  <div class="channel-name"><strong>CCTV-2 财经</strong><small>央视网</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">财经</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://tv.cctv.com/live/cctv2/" aria-label="CCTV-2 财经来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="entertainment" data-kind="web">
+  <div class="channel-name"><strong>CCTV-3 综艺</strong><small>央视网</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综艺娱乐</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://tv.cctv.com/live/cctv3/" aria-label="CCTV-3 综艺来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="culture" data-kind="web">
+  <div class="channel-name"><strong>CCTV-4 中文国际</strong><small>央视网</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">文化艺术</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://tv.cctv.com/live/cctv4/" aria-label="CCTV-4 中文国际来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="culture" data-kind="web">
+  <div class="channel-name"><strong>CCTV-4 中文国际 欧洲</strong><small>央视网</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">文化艺术</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://tv.cctv.com/live/cctveurope/" aria-label="CCTV-4 中文国际 欧洲来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="sports" data-kind="web">
+  <div class="channel-name"><strong>CCTV-5 体育</strong><small>央视网</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">体育</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://tv.cctv.com/live/cctv5/" aria-label="CCTV-5 体育来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="sports" data-kind="web">
+  <div class="channel-name"><strong>CCTV-5+ 体育赛事</strong><small>央视网</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">体育</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://tv.cctv.com/live/cctv5plus/" aria-label="CCTV-5+ 体育赛事来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="movies" data-kind="web">
+  <div class="channel-name"><strong>CCTV-6 电影</strong><small>央视网</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">电影剧集</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://tv.cctv.com/live/cctv6/" aria-label="CCTV-6 电影来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>CCTV-7 国防军事</strong><small>央视网</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://tv.cctv.com/live/cctv7/" aria-label="CCTV-7 国防军事来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="movies" data-kind="web">
+  <div class="channel-name"><strong>CCTV-8 电视剧</strong><small>央视网</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">电影剧集</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://tv.cctv.com/live/cctv8/" aria-label="CCTV-8 电视剧来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="documentary" data-kind="web">
+  <div class="channel-name"><strong>CCTV-9 纪录</strong><small>央视网</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">纪录片</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://tv.cctv.com/live/cctvjilu/" aria-label="CCTV-9 纪录来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="education" data-kind="web">
+  <div class="channel-name"><strong>CCTV-10 科教</strong><small>央视网</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">科教</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://tv.cctv.com/live/cctv10/" aria-label="CCTV-10 科教来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="culture" data-kind="web">
+  <div class="channel-name"><strong>CCTV-11 戏曲</strong><small>央视网</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">文化艺术</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://tv.cctv.com/live/cctv11/" aria-label="CCTV-11 戏曲来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>CCTV-12 社会与法</strong><small>央视网</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://tv.cctv.com/live/cctv12/" aria-label="CCTV-12 社会与法来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="news" data-kind="web">
+  <div class="channel-name"><strong>CCTV-13 新闻</strong><small>央视网</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://tv.cctv.com/live/cctv13/" aria-label="CCTV-13 新闻来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="family" data-kind="web">
+  <div class="channel-name"><strong>CCTV-14 少儿</strong><small>央视网</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">少儿</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://tv.cctv.com/live/cctvchild/" aria-label="CCTV-14 少儿来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="culture" data-kind="web">
+  <div class="channel-name"><strong>CCTV-15 音乐</strong><small>央视网</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">文化艺术</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://tv.cctv.com/live/cctv15/" aria-label="CCTV-15 音乐来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="sports" data-kind="web">
+  <div class="channel-name"><strong>CCTV-16 奥林匹克</strong><small>央视网</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">体育</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://tv.cctv.com/live/cctv16/" aria-label="CCTV-16 奥林匹克来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="sports" data-kind="web">
+  <div class="channel-name"><strong>CCTV-16 4K 奥林匹克</strong><small>央视频</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">体育</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.yangshipin.cn/tv/home" aria-label="CCTV-16 4K 奥林匹克来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>CCTV-17 农业农村</strong><small>央视网</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://tv.cctv.com/live/cctv17/" aria-label="CCTV-17 农业农村来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>CCTV-4K 超高清</strong><small>央视频</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.yangshipin.cn/tv/home" aria-label="CCTV-4K 超高清来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>CCTV-8K 超高清</strong><small>央视频</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.yangshipin.cn/tv/home" aria-label="CCTV-8K 超高清来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="documentary" data-kind="m3u">
+  <div class="channel-name"><strong>CGTN Documentary</strong><small>CGTN</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">纪录片</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">1080p · 4.52 秒</span></div>
+  <a class="channel-link" href="https://www.cgtn.com/tv" aria-label="CGTN Documentary来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="business" data-kind="m3u">
+  <div class="channel-name"><strong>CGTN Global Business</strong><small>CGTN</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">财经</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">1080p · 6.45 秒</span></div>
+  <a class="channel-link" href="https://news.cgtn.com/news/2025-11-06/CGTN-launches-three-FAST-channels-reaching-200-million-global-users-1I4YNxo8F56/share_amp.html" aria-label="CGTN Global Business来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>CGTN 环球新闻</strong><small>CGTN</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">1080p · 3.81 秒</span></div>
+  <a class="channel-link" href="https://www.cgtn.com/tv" aria-label="CGTN 环球新闻来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="travel" data-kind="m3u">
+  <div class="channel-name"><strong>China Travel</strong><small>CGTN</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">美食旅行</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">1080p · 6.43 秒</span></div>
+  <a class="channel-link" href="https://news.cgtn.com/news/2025-11-06/CGTN-launches-three-FAST-channels-reaching-200-million-global-users-1I4YNxo8F56/share_amp.html" aria-label="China Travel来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="cctv" data-topic="documentary" data-kind="m3u">
+  <div class="channel-name"><strong>Discovering China 发现中国</strong><small>CGTN</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">纪录片</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">1080p · 6.85 秒</span></div>
+  <a class="channel-link" href="https://news.cgtn.com/news/2025-11-06/CGTN-launches-three-FAST-channels-reaching-200-million-global-users-1I4YNxo8F56/share_amp.html" aria-label="Discovering China 发现中国来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="m3u">
+  <div class="channel-name"><strong>浙江卫视</strong><small>浙江广播电视集团</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">2160p · 0.64 秒</span></div>
+  <a class="channel-link" href="https://www.cztv.com/live1/" aria-label="浙江卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="m3u">
+  <div class="channel-name"><strong>河北卫视</strong><small>河北广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">2160p · 1.67 秒</span></div>
+  <a class="channel-link" href="https://www.hebtv.com/" aria-label="河北卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="m3u">
+  <div class="channel-name"><strong>东方卫视</strong><small>SMG 百视TV</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">1080p · 0.92 秒</span></div>
+  <a class="channel-link" href="https://www.bestv.cn/" aria-label="东方卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="m3u">
+  <div class="channel-name"><strong>甘肃卫视</strong><small>甘肃省广播电视总台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">720p · 1.57 秒</span></div>
+  <a class="channel-link" href="https://www.gstv.com.cn/" aria-label="甘肃卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>黑龙江卫视</strong><small>黑龙江广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.hljtv.com/" aria-label="黑龙江卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>海南卫视</strong><small>海南广播电视总台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.hnntv.cn/" aria-label="海南卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>东南卫视</strong><small>福建省广播影视集团</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.fjtv.net/" aria-label="东南卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>三沙卫视</strong><small>海南广播电视总台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.hnntv.cn/" aria-label="三沙卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>贵州卫视</strong><small>贵州广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.gzstv.com/tv/ch01" aria-label="贵州卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="m3u">
+  <div class="channel-name"><strong>内蒙古卫视</strong><small>内蒙古广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">1080p · 1.76 秒</span></div>
+  <a class="channel-link" href="https://www.nmtv.cn/liveTv" aria-label="内蒙古卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="m3u">
+  <div class="channel-name"><strong>陕西卫视</strong><small>陕西广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">404p · 1.57 秒</span></div>
+  <a class="channel-link" href="https://www.snrtv.com/" aria-label="陕西卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>江苏卫视</strong><small>江苏省广播电视总台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://live.jstv.com/" aria-label="江苏卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>山西卫视</strong><small>山西广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.sxrtv.com/tv/index.shtml" aria-label="山西卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="m3u">
+  <div class="channel-name"><strong>吉林卫视</strong><small>吉林广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">720p · 1.72 秒</span></div>
+  <a class="channel-link" href="https://www.jlntv.cn/" aria-label="吉林卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>新疆卫视</strong><small>新疆广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.xjtvs.com.cn/column/tv/434" aria-label="新疆卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>大湾区卫视</strong><small>广东广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.gdtv.cn/tvChannelDetail/43" aria-label="大湾区卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>天津卫视</strong><small>天津海河传媒中心</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.tjyun.com/" aria-label="天津卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>河南卫视</strong><small>河南广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.hntv.tv/" aria-label="河南卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>青海卫视</strong><small>青海广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.qhtb.cn/" aria-label="青海卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>广东卫视</strong><small>广东广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.gdtv.cn/TVChannelDetail/43" aria-label="广东卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>深圳卫视</strong><small>深圳广播电影电视集团</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.sztv.com.cn/" aria-label="深圳卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="education" data-kind="m3u">
+  <div class="channel-name"><strong>山东教育卫视</strong><small>山东教育电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">科教</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">720p · 1.53 秒</span></div>
+  <a class="channel-link" href="https://www.sdetv.com.cn/" aria-label="山东教育卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="m3u">
+  <div class="channel-name"><strong>湖南卫视</strong><small>芒果TV</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">2160p · 1.1 秒</span></div>
+  <a class="channel-link" href="https://www.mgtv.com/live-new" aria-label="湖南卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="family" data-kind="web">
+  <div class="channel-name"><strong>金鹰卡通</strong><small>芒果TV</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">少儿</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.mgtv.com/live-new?_source_=C" aria-label="金鹰卡通来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>湖南国际</strong><small>芒果TV</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.mgtv.com/live-new?_source_=C" aria-label="湖南国际来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>安徽卫视</strong><small>安徽广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.ahtv.cn/folder9000/folder20193" aria-label="安徽卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>西藏卫视</strong><small>西藏广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.vtibet.cn/" aria-label="西藏卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>西藏藏语卫视</strong><small>西藏广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.vtibet.cn/" aria-label="西藏藏语卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>北京卫视</strong><small>北京广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.btime.com/" aria-label="北京卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>湖北卫视</strong><small>湖北广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.hbtv.com.cn/" aria-label="湖北卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>辽宁卫视</strong><small>辽宁广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.lntv.cn/" aria-label="辽宁卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>宁夏卫视</strong><small>宁夏广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.nxtv.com.cn/" aria-label="宁夏卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>广西卫视</strong><small>广西广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://tv.gxtv.cn/channel/channelivePlay_e7a7ab7df9fe11e88bcfe41f13b60c62.html" aria-label="广西卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>江西卫视</strong><small>江西广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.jxntv.cn/" aria-label="江西卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>青海安多藏语卫视</strong><small>青海广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.qhtb.cn/zy/onlin/onlin_tv/" aria-label="青海安多藏语卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>山东卫视</strong><small>山东广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://v.iqilu.com/live/sdtv/" aria-label="山东卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>四川卫视</strong><small>四川广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.sctv.com/" aria-label="四川卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>云南卫视</strong><small>云南广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.yntv.cn/" aria-label="云南卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>兵团卫视</strong><small>学习强国</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.xuexi.cn/xxqg.html?id=16bcdb12d690488286ffec580c9ca249" aria-label="兵团卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>海峡卫视</strong><small>学习强国</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.xuexi.cn/xxqg.html?id=2eb43b20727e4218af6f26850b51ccee" aria-label="海峡卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>重庆卫视</strong><small>重庆广播电视集团</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.cbg.cn/" aria-label="重庆卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="education" data-kind="web">
+  <div class="channel-name"><strong>农林卫视</strong><small>陕西广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">科教</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="http://live.snrtv.com/nl" aria-label="农林卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>新疆维吾尔语卫视</strong><small>新疆广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.xjtvs.com.cn/column/tv/434" aria-label="新疆维吾尔语卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>新疆哈萨克语卫视</strong><small>新疆广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.xjtvs.com.cn/column/tv/434" aria-label="新疆哈萨克语卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="m3u">
+  <div class="channel-name"><strong>延边卫视</strong><small>延边广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">1080p · 1.5 秒</span></div>
+  <a class="channel-link" href="https://www.iyb983.cn/cys/" aria-label="延边卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>大湾区卫视（海外版）</strong><small>广东广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.gdtv.cn/tvChannelDetail/46" aria-label="大湾区卫视（海外版）来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="family" data-kind="web">
+  <div class="channel-name"><strong>嘉佳卡通</strong><small>广东广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">少儿</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.gdtv.cn/tvChannelDetail/66" aria-label="嘉佳卡通来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>内蒙古蒙语卫视</strong><small>内蒙古广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.nmtv.cn/liveTv" aria-label="内蒙古蒙语卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>江苏国际</strong><small>咪咕视频</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.miguvideo.com/p/detail/626064674" aria-label="江苏国际来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>康巴卫视</strong><small>康巴卫视</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://tb.kangbatv.com/zb/" aria-label="康巴卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="provincial" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>厦门卫视</strong><small>厦门广电</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.xmtv.cn/folder126" aria-label="厦门卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>江苏公共·新闻</strong><small>江苏广电</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">480p · 1.43 秒</span></div>
+  <a class="channel-link" href="https://live.jstv.com/" aria-label="江苏公共·新闻来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="news" data-kind="web">
+  <div class="channel-name"><strong>苏州新闻综合</strong><small>苏州广播电视总台 · 电视台节目表。直播入口请查看电视台的看苏州应用。</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.csztv.cn/dspd/jmsjb/index.shtml" aria-label="苏州新闻综合来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>苏州社会经济</strong><small>苏州广播电视总台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.kan0512.com/" aria-label="苏州社会经济来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="culture" data-kind="web">
+  <div class="channel-name"><strong>苏州文化生活</strong><small>苏州广播电视总台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">文化艺术</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.kan0512.com/" aria-label="苏州文化生活来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="movies" data-kind="web">
+  <div class="channel-name"><strong>苏州电影娱乐</strong><small>苏州广播电视总台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">电影剧集</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.kan0512.com/" aria-label="苏州电影娱乐来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>洛阳新闻综合</strong><small>洛阳广播电视台 · 电视台入口。也可在看洛应用查找直播。</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">1080p · 2.11 秒</span></div>
+  <a class="channel-link" href="https://www.lytv.com.cn/" aria-label="洛阳新闻综合来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="travel" data-kind="m3u">
+  <div class="channel-name"><strong>洛阳文旅</strong><small>洛阳广播电视台 · 电视台入口。也可在看洛应用查找直播。</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">美食旅行</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">1080p · 1.92 秒</span></div>
+  <a class="channel-link" href="https://www.lytv.com.cn/" aria-label="洛阳文旅来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="news" data-kind="web">
+  <div class="channel-name"><strong>哈尔滨新闻综合</strong><small>哈尔滨广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.hrbtv.net/folder79/" aria-label="哈尔滨新闻综合来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="movies" data-kind="m3u">
+  <div class="channel-name"><strong>哈尔滨影视</strong><small>哈尔滨广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">电影剧集</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">480p · 2.7 秒</span></div>
+  <a class="channel-link" href="https://www.hrbtv.net/folder79/" aria-label="哈尔滨影视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>广州综合</strong><small>广州广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://huacheng.gz-cmc.com/" aria-label="广州综合来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="news" data-kind="web">
+  <div class="channel-name"><strong>广州新闻</strong><small>广州广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://huacheng.gz-cmc.com/" aria-label="广州新闻来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="lifestyle" data-kind="web">
+  <div class="channel-name"><strong>广州南国都市4K</strong><small>广州广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">生活</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://huacheng.gz-cmc.com/" aria-label="广州南国都市4K来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="news" data-kind="web">
+  <div class="channel-name"><strong>天津新闻</strong><small>天津海河传媒中心</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.tjyun.com/" aria-label="天津新闻来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>肇庆综合</strong><small>云播电视直播 · 云播公开网页入口，选择肇庆综合频道。</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.yunbo.net/livestream.html" aria-label="肇庆综合来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>东莞新闻综合</strong><small>东莞广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">720p · 6.84 秒</span></div>
+  <a class="channel-link" href="https://dgrtv.sun0769.com/d/message/post.html" aria-label="东莞新闻综合来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="news" data-kind="web">
+  <div class="channel-name"><strong>重庆新闻</strong><small>重庆广电</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://sj.cbg.cn/wap/list/4918/1.html" aria-label="重庆新闻来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="lifestyle" data-kind="web">
+  <div class="channel-name"><strong>深圳都市</strong><small>深圳广电集团</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">生活</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.sztv.com.cn/" aria-label="深圳都市来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="lifestyle" data-kind="web">
+  <div class="channel-name"><strong>苏州生活资讯</strong><small>苏州广播电视总台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">生活</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.kan0512.com/" aria-label="苏州生活资讯来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>吴江新闻综合</strong><small>吴江区融媒体中心</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">720p · 1.34 秒</span></div>
+  <a class="channel-link" href="https://www.wjdaily.com/video.html" aria-label="吴江新闻综合来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>湖南经视</strong><small>芒果TV</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.mgtv.com/live-new" aria-label="湖南经视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="entertainment" data-kind="web">
+  <div class="channel-name"><strong>湖南娱乐</strong><small>芒果TV</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">综艺娱乐</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.mgtv.com/live-new?_source_=C" aria-label="湖南娱乐来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="movies" data-kind="web">
+  <div class="channel-name"><strong>湖南电影</strong><small>芒果TV</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">电影剧集</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.mgtv.com/live-new?_source_=C" aria-label="湖南电影来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="movies" data-kind="web">
+  <div class="channel-name"><strong>湖南电视剧</strong><small>芒果TV</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">电影剧集</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.mgtv.com/live-new?_source_=C" aria-label="湖南电视剧来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="documentary" data-kind="web">
+  <div class="channel-name"><strong>金鹰纪实</strong><small>芒果TV</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">纪录片</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.mgtv.com/live-new?_source_=C" aria-label="金鹰纪实来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="lifestyle" data-kind="web">
+  <div class="channel-name"><strong>湖南爱晚</strong><small>芒果TV</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">生活</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.mgtv.com/live-new?_source_=C" aria-label="湖南爱晚来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="lifestyle" data-kind="web">
+  <div class="channel-name"><strong>快乐垂钓</strong><small>芒果TV</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">生活</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.mgtv.com/live-new?_source_=C" aria-label="快乐垂钓来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="news" data-kind="web">
+  <div class="channel-name"><strong>长沙新闻综合</strong><small>芒果TV</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.mgtv.com/live-new?_source_=C" aria-label="长沙新闻综合来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="news" data-kind="web">
+  <div class="channel-name"><strong>长沙政法</strong><small>芒果TV</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.mgtv.com/live-new?_source_=C" aria-label="长沙政法来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="documentary" data-kind="web">
+  <div class="channel-name"><strong>苏州4K SBS影像长廊</strong><small>苏州广播电视总台 · 苏州广电频道介绍。</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">纪录片</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://news.2500sz.com/doc/2026/05/12/1209935.shtml" aria-label="苏州4K SBS影像长廊来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="lifestyle" data-kind="web">
+  <div class="channel-name"><strong>湖南都市</strong><small>芒果TV</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">生活</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.mgtv.com/live-new" aria-label="湖南都市来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="family" data-kind="web">
+  <div class="channel-name"><strong>优漫卡通</strong><small>咪咕视频</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">少儿</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.miguvideo.com/p/detail/626064703" aria-label="优漫卡通来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="family" data-kind="web">
+  <div class="channel-name"><strong>哈哈炫动</strong><small>看看新闻 / 上海广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">少儿</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://live.kankanews.com/huikan?id=9" aria-label="哈哈炫动来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="lifestyle" data-kind="web">
+  <div class="channel-name"><strong>好享购物</strong><small>好享购物</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">生活</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://m.hao24.com/live/today.html" aria-label="好享购物来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="documentary" data-kind="web">
+  <div class="channel-name"><strong>新纪实</strong><small>看看新闻 / 上海广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">纪录片</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://live.kankanews.com/huikan?id=12" aria-label="新纪实来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="sports" data-kind="web">
+  <div class="channel-name"><strong>五星体育</strong><small>看看新闻 / 上海广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">体育</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://live.kankanews.com/huikan?id=10" aria-label="五星体育来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="local" data-topic="news" data-kind="web">
+  <div class="channel-name"><strong>广东新闻</strong><small>广东广播电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.gdtv.cn/TVChannelDetail/45" aria-label="广东新闻来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="specialty" data-topic="education" data-kind="web">
+  <div class="channel-name"><strong>中国教育1台</strong><small>中国教育电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">科教</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.centv.cn/cetv1/" aria-label="中国教育1台来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="specialty" data-topic="education" data-kind="web">
+  <div class="channel-name"><strong>中国教育2台</strong><small>中国教育电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">科教</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.centv.cn/cetv2/" aria-label="中国教育2台来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="specialty" data-topic="education" data-kind="web">
+  <div class="channel-name"><strong>中国教育4台</strong><small>中国教育电视台</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">科教</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.centv.cn/cetv4/" aria-label="中国教育4台来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="specialty" data-topic="movies" data-kind="web">
+  <div class="channel-name"><strong>CHC影迷电影</strong><small>咪咕视频 · 播出平台入口。免费时段、登录和订阅要求由平台决定。</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">电影剧集</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.miguvideo.com/" aria-label="CHC影迷电影来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="specialty" data-topic="business" data-kind="web">
+  <div class="channel-name"><strong>财富天下</strong><small>咪咕视频 · 播出平台入口。免费时段、登录和订阅要求由平台决定。</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">财经</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.miguvideo.com/" aria-label="财富天下来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="specialty" data-topic="sports" data-kind="web">
+  <div class="channel-name"><strong>武术世界</strong><small>咪咕视频 · 播出平台入口。免费时段、登录和订阅要求由平台决定。</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">体育</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.miguvideo.com/p/detail/958475359" aria-label="武术世界来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="specialty" data-topic="documentary" data-kind="web">
+  <div class="channel-name"><strong>老故事</strong><small>咪咕视频 · 播出平台入口。免费时段、登录和订阅要求由平台决定。</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">纪录片</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.miguvideo.com/p/detail/884121956" aria-label="老故事来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="specialty" data-topic="culture" data-kind="web">
+  <div class="channel-name"><strong>梨园</strong><small>咪咕视频 · 播出平台入口。免费时段、登录和订阅要求由平台决定。</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">文化艺术</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.miguvideo.com/p/detail/961930369" aria-label="梨园来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="specialty" data-topic="lifestyle" data-kind="web">
+  <div class="channel-name"><strong>四海钓鱼</strong><small>咪咕视频 · 播出平台入口。免费时段、登录和订阅要求由平台决定。</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">生活</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.miguvideo.com/p/detail/637444975" aria-label="四海钓鱼来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="specialty" data-topic="documentary" data-kind="web">
+  <div class="channel-name"><strong>发现之旅</strong><small>咪咕视频 · 播出平台入口。免费时段、登录和订阅要求由平台决定。</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">纪录片</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.miguvideo.com/p/detail/624878970" aria-label="发现之旅来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="specialty" data-topic="lifestyle" data-kind="web">
+  <div class="channel-name"><strong>中华特产</strong><small>咪咕视频 · 播出平台入口。免费时段、登录和订阅要求由平台决定。</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">生活</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.miguvideo.com/p/detail/959986618" aria-label="中华特产来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="specialty" data-topic="culture" data-kind="web">
+  <div class="channel-name"><strong>书画</strong><small>咪咕视频 · 播出平台入口。免费时段、登录和订阅要求由平台决定。</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">文化艺术</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.miguvideo.com/p/detail/968663920" aria-label="书画来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="mainland" data-section="specialty" data-topic="travel" data-kind="web">
+  <div class="channel-name"><strong>环球旅游</strong><small>咪咕视频 · 播出平台入口。免费时段、登录和订阅要求由平台决定。</small></div>
+  <span class="channel-region">中国大陆</span>
+  <span class="channel-topic">美食旅行</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.miguvideo.com/p/detail/958475356" aria-label="环球旅游来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="hmt" data-section="hmt" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>香港卫视</strong><small>香港卫视</small></div>
+  <span class="channel-region">香港</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.hkstv.tv/?do=live" aria-label="香港卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="hmt" data-section="hmt" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>大爱一台</strong><small>大爱电视</small></div>
+  <span class="channel-region">台湾</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.daai.tv/channel/1" aria-label="大爱一台来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="hmt" data-section="hmt" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>大爱二台</strong><small>大爱电视 · 大愛電視共用頻道直播頁，選擇大愛二臺。</small></div>
+  <span class="channel-region">台湾</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.daai.tv/channel/1" aria-label="大爱二台来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="hmt" data-section="hmt" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>澳门莲花卫视</strong><small>澳门莲花卫视</small></div>
+  <span class="channel-region">澳门</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="http://www.lotustv.mo/" aria-label="澳门莲花卫视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="hmt" data-section="hmt" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>港台电视31</strong><small>香港电台 · 港台电视共用观看入口。</small></div>
+  <span class="channel-region">香港</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.rthk.hk/tv/text?lang=eng" aria-label="港台电视31来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="hmt" data-section="hmt" data-topic="news" data-kind="web">
+  <div class="channel-name"><strong>港台电视32</strong><small>香港电台 · 港台电视共用观看入口。</small></div>
+  <span class="channel-region">香港</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.rthk.hk/tv/text?lang=eng" aria-label="港台电视32来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="hmt" data-section="hmt" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>澳视澳门</strong><small>澳广视</small></div>
+  <span class="channel-region">澳门</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.tdm.com.mo/zh-hant/live" aria-label="澳视澳门来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="hmt" data-section="hmt" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>公视</strong><small>公共电视文化事业基金会</small></div>
+  <span class="channel-region">台湾</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.pts.org.tw/" aria-label="公视来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="business" data-kind="web">
+  <div class="channel-name"><strong>Bloomberg Television US</strong><small>Bloomberg · 历史本机可用线路需要代理。上游页面可用性随网络和地区变化。</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">财经</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.bloomberg.com/tv" aria-label="Bloomberg Television US来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>Reuters TV</strong><small>Reuters / Xumo Play</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">576p · 5.33 秒</span></div>
+  <a class="channel-link" href="https://play.xumo.com/live-guide/reuters" aria-label="Reuters TV来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="business" data-kind="m3u">
+  <div class="channel-name"><strong>Cheddar News</strong><small>Cheddar</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">财经</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">480p · 6.39 秒</span></div>
+  <a class="channel-link" href="https://www.cheddar.com/" aria-label="Cheddar News来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="travel" data-kind="m3u">
+  <div class="channel-name"><strong>Bon Appétit</strong><small>Condé Nast</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">美食旅行</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">480p · 3.45 秒</span></div>
+  <a class="channel-link" href="https://www.bonappetit.com/" aria-label="Bon Appétit来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>LiveNOW from FOX</strong><small>FOX Television Stations</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">240p · 8.77 秒</span></div>
+  <a class="channel-link" href="https://www.livenowfox.com/live" aria-label="LiveNOW from FOX来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="news" data-kind="web">
+  <div class="channel-name"><strong>NBC News NOW</strong><small>NBC News</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.nbcnews.com/now" aria-label="NBC News NOW来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="news" data-kind="web">
+  <div class="channel-name"><strong>CBS News 24/7</strong><small>CBS News · 历史本机可用线路需要代理。上游页面可用性随网络和地区变化。</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.cbsnews.com/live/" aria-label="CBS News 24/7来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>Newsmax 2</strong><small>Newsmax</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">480p · 4.39 秒</span></div>
+  <a class="channel-link" href="https://ir.newsmax.com/news/news-details/2026/Newsmax-Expands-Over-the-Air-Reach-with-HC2-Broadcasting-Distribution-Agreement-for-Newsmax2/default.aspx" aria-label="Newsmax 2来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>WeatherNation</strong><small>WeatherNation</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">720p · 3.04 秒</span></div>
+  <a class="channel-link" href="https://www.weathernationtv.com/watch-us" aria-label="WeatherNation来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>Newsmax TV</strong><small>Newsmax</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">360p · 3.78 秒</span></div>
+  <a class="channel-link" href="https://www.newsmaxtv.com/" aria-label="Newsmax TV来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>NBC 5 Dallas-Fort Worth News</strong><small>NBC Local / Xumo Play</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">432p · 3.77 秒</span></div>
+  <a class="channel-link" href="https://www.nbcdfw.com/live/" aria-label="NBC 5 Dallas-Fort Worth News来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>NBC 6 South Florida News</strong><small>NBC Local / Xumo Play</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">432p · 4.04 秒</span></div>
+  <a class="channel-link" href="https://www.nbcmiami.com/live/" aria-label="NBC 6 South Florida News来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>NBC 4 New York News</strong><small>NBC Local / Xumo Play</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">432p · 3.64 秒</span></div>
+  <a class="channel-link" href="https://www.nbcnewyork.com/live/" aria-label="NBC 4 New York News来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>NBC 5 Chicago News</strong><small>NBC Local / Xumo Play</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">432p · 3.15 秒</span></div>
+  <a class="channel-link" href="https://www.nbcchicago.com/live/" aria-label="NBC 5 Chicago News来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>NBC Bay Area News</strong><small>NBC Local / Xumo Play</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">432p · 4.35 秒</span></div>
+  <a class="channel-link" href="https://www.nbcbayarea.com/live/" aria-label="NBC Bay Area News来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>NBC 4 Washington News</strong><small>NBC Local / Xumo Play</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">432p · 3.78 秒</span></div>
+  <a class="channel-link" href="https://www.nbcwashington.com/live/" aria-label="NBC 4 Washington News来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>NBC 10 Boston News</strong><small>NBC Local / Xumo Play</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">432p · 3.54 秒</span></div>
+  <a class="channel-link" href="https://www.nbcboston.com/live/" aria-label="NBC 10 Boston News来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>NBC 10 Philadelphia News</strong><small>NBC Local / Xumo Play</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">432p · 4.17 秒</span></div>
+  <a class="channel-link" href="https://www.nbcphiladelphia.com/live/" aria-label="NBC 10 Philadelphia News来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>NBC 4 Los Angeles News</strong><small>NBC Local / Xumo Play</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">432p · 3.8 秒</span></div>
+  <a class="channel-link" href="https://www.nbclosangeles.com/live/" aria-label="NBC 4 Los Angeles News来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>NBC Connecticut News</strong><small>NBC Local / Xumo Play</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">432p · 3.25 秒</span></div>
+  <a class="channel-link" href="https://www.nbcconnecticut.com/live/" aria-label="NBC Connecticut News来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>NBC 7 San Diego News</strong><small>NBC Local / Xumo Play</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">432p · 3.58 秒</span></div>
+  <a class="channel-link" href="https://www.nbcsandiego.com/live/" aria-label="NBC 7 San Diego News来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="news" data-kind="web">
+  <div class="channel-name"><strong>Court TV</strong><small>Court TV</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.courttv.com/title/court-tv-live-stream-web/" aria-label="Court TV来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="sports" data-kind="m3u">
+  <div class="channel-name"><strong>NBC Sports NOW</strong><small>NBC Sports</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">体育</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">432p · 1.87 秒</span></div>
+  <a class="channel-link" href="https://www.nbcsports.com/now" aria-label="NBC Sports NOW来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="sports" data-kind="m3u">
+  <div class="channel-name"><strong>ESPN8: The Ocho</strong><small>ESPN</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">体育</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">720p · 11.07 秒</span></div>
+  <a class="channel-link" href="https://espnpressroom.com/feature/espn-8-the-ocho-turns-10/" aria-label="ESPN8: The Ocho来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="sports" data-kind="m3u">
+  <div class="channel-name"><strong>PGA TOUR</strong><small>PGA TOUR</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">体育</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">1080p · 6.18 秒</span></div>
+  <a class="channel-link" href="https://www.pgatour.com/products/fast-channels" aria-label="PGA TOUR来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="sports" data-kind="m3u">
+  <div class="channel-name"><strong>Women&#x27;s Sports Network</strong><small>Women’s Sports Network</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">体育</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">360p · 7.26 秒</span></div>
+  <a class="channel-link" href="https://womenssports.com/" aria-label="Women&#x27;s Sports Network来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="sports" data-kind="m3u">
+  <div class="channel-name"><strong>Outside TV</strong><small>Outside</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">体育</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">480p · 3.42 秒</span></div>
+  <a class="channel-link" href="https://watch.outsideonline.com/" aria-label="Outside TV来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="sports" data-kind="m3u">
+  <div class="channel-name"><strong>FOX Sports FAST</strong><small>Xumo Play</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">体育</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">480p · 2.09 秒</span></div>
+  <a class="channel-link" href="https://play.xumo.com/live-guide/fox-sports" aria-label="FOX Sports FAST来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="sports" data-kind="m3u">
+  <div class="channel-name"><strong>Bowling TV</strong><small>Bowling TV</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">体育</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">720p · 7.42 秒</span></div>
+  <a class="channel-link" href="https://www.watchbowling.tv/live" aria-label="Bowling TV来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="family" data-kind="web">
+  <div class="channel-name"><strong>PBS KIDS</strong><small>PBS</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">少儿</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://pbskids.org/videos/live-tv" aria-label="PBS KIDS来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="culture" data-kind="m3u">
+  <div class="channel-name"><strong>PBS Antiques Roadshow</strong><small>PBS / Iowa PBS</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">文化艺术</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">480p · 3.41 秒</span></div>
+  <a class="channel-link" href="https://www.iowapbs.org/article/11323/public-media-fast-channels" aria-label="PBS Antiques Roadshow来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="education" data-kind="m3u">
+  <div class="channel-name"><strong>NASA+</strong><small>NASA</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">科教</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">540p · 6.61 秒</span></div>
+  <a class="channel-link" href="https://plus.nasa.gov/" aria-label="NASA+来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="lifestyle" data-kind="m3u">
+  <div class="channel-name"><strong>Outdoor America</strong><small>Outdoor America</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">生活</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">1080p · 8.92 秒</span></div>
+  <a class="channel-link" href="https://www.outdooramerica.com/live" aria-label="Outdoor America来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="lifestyle" data-kind="m3u">
+  <div class="channel-name"><strong>TODAY All Day</strong><small>NBC News</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">生活</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">432p · 9.37 秒</span></div>
+  <a class="channel-link" href="https://www.today.com/allday" aria-label="TODAY All Day来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="documentary" data-kind="m3u">
+  <div class="channel-name"><strong>Dateline 24/7</strong><small>NBC News</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">纪录片</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">432p · 2.19 秒</span></div>
+  <a class="channel-link" href="https://www.nbcnews.com/dateline" aria-label="Dateline 24/7来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="lifestyle" data-kind="m3u">
+  <div class="channel-name"><strong>The Design Network</strong><small>The Design Network</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">生活</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">480p · 4.43 秒</span></div>
+  <a class="channel-link" href="https://www.tdn.tv/" aria-label="The Design Network来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="lifestyle" data-kind="m3u">
+  <div class="channel-name"><strong>Homeful</strong><small>Xumo Play</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">生活</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">480p · 3.69 秒</span></div>
+  <a class="channel-link" href="https://play.xumo.com/live-guide/homeful" aria-label="Homeful来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="documentary" data-kind="m3u">
+  <div class="channel-name"><strong>CNN Originals</strong><small>Xumo Play</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">纪录片</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">576p · 3.52 秒</span></div>
+  <a class="channel-link" href="https://play.xumo.com/live-guide/cnn-originals" aria-label="CNN Originals来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="lifestyle" data-kind="m3u">
+  <div class="channel-name"><strong>This Old House</strong><small>This Old House</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">生活</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">540p · 1.21 秒</span></div>
+  <a class="channel-link" href="https://www.thisoldhouse.com/watch/ways-to-watch-on-the-roku-channel" aria-label="This Old House来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="documentary" data-kind="m3u">
+  <div class="channel-name"><strong>ABC 20/20</strong><small>ABC</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">纪录片</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">720p · 10.35 秒</span></div>
+  <a class="channel-link" href="https://abc.com/shows/2020" aria-label="ABC 20/20来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="lifestyle" data-kind="m3u">
+  <div class="channel-name"><strong>NBC LX Home</strong><small>NBCUniversal / Xumo Play</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">生活</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">1080p · 3.6 秒</span></div>
+  <a class="channel-link" href="https://www.nbcuniversal.com/article/nbcuniversal-launches-entertainment-news-spanish-language-and-sports-fast-channel-offerings" aria-label="NBC LX Home来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="lifestyle" data-kind="m3u">
+  <div class="channel-name"><strong>The Pet Collective</strong><small>Xumo Play</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">生活</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">432p · 7.36 秒</span></div>
+  <a class="channel-link" href="https://play.xumo.com/live-guide/the-pet-collective" aria-label="The Pet Collective来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="lifestyle" data-kind="m3u">
+  <div class="channel-name"><strong>Top Gear</strong><small>BBC Studios / Xumo Play</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">生活</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">720p · 3.45 秒</span></div>
+  <a class="channel-link" href="https://play.xumo.com/live-guide/top-gear" aria-label="Top Gear来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="movies" data-kind="m3u">
+  <div class="channel-name"><strong>Hallmark Romance</strong><small>Hallmark Media</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">电影剧集</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">576p · 5.97 秒</span></div>
+  <a class="channel-link" href="https://www.hallmarkplus.com/" aria-label="Hallmark Romance来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="movies" data-kind="m3u">
+  <div class="channel-name"><strong>Hallmark Christmas</strong><small>Hallmark Media</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">电影剧集</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">576p · 5.54 秒</span></div>
+  <a class="channel-link" href="https://www.hallmarkplus.com/" aria-label="Hallmark Christmas来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="movies" data-kind="web">
+  <div class="channel-name"><strong>Comet</strong><small>Sinclair</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">电影剧集</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://comettv.com/watch-live/" aria-label="Comet来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="movies" data-kind="web">
+  <div class="channel-name"><strong>Hallmark Hits</strong><small>Hallmark Media</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">电影剧集</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.hallmarkplus.com/" aria-label="Hallmark Hits来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="entertainment" data-kind="m3u">
+  <div class="channel-name"><strong>CW FOREVER</strong><small>The CW</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">综艺娱乐</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">1080p · 7.84 秒</span></div>
+  <a class="channel-link" href="https://www.cwtv.com/" aria-label="CW FOREVER来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="entertainment" data-kind="m3u">
+  <div class="channel-name"><strong>CW Gold</strong><small>The CW</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">综艺娱乐</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">1080p · 9.06 秒</span></div>
+  <a class="channel-link" href="https://www.cwtv.com/" aria-label="CW Gold来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="movies" data-kind="web">
+  <div class="channel-name"><strong>Universal Action</strong><small>Xumo Play</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">电影剧集</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://play.xumo.com/live-guide/" aria-label="Universal Action来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="movies" data-kind="web">
+  <div class="channel-name"><strong>Roar</strong><small>Sinclair</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">电影剧集</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://watchroar.com/" aria-label="Roar来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="entertainment" data-kind="m3u">
+  <div class="channel-name"><strong>BUZZR</strong><small>Fremantle / BUZZR</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">综艺娱乐</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">720p · 3.44 秒</span></div>
+  <a class="channel-link" href="https://buzzrtv.com/watch" aria-label="BUZZR来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="entertainment" data-kind="m3u">
+  <div class="channel-name"><strong>Entertainment Tonight 24/7</strong><small>CBS Media Ventures</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">综艺娱乐</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">224p · 3.69 秒</span></div>
+  <a class="channel-link" href="https://www.etonline.com/live" aria-label="Entertainment Tonight 24/7来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="us" data-section="us" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>PBS Live TV</strong><small>PBS</small></div>
+  <span class="channel-region">美国</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.pbs.org/livestream/" aria-label="PBS Live TV来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="apac" data-section="apac" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>CNA</strong><small>Mediacorp</small></div>
+  <span class="channel-region">亚太</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">1080p · 2.75 秒</span></div>
+  <a class="channel-link" href="https://www.channelnewsasia.com/watch" aria-label="CNA来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="apac" data-section="apac" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>NHK World-Japan</strong><small>NHK</small></div>
+  <span class="channel-region">亚太</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">720p · 6.51 秒</span></div>
+  <a class="channel-link" href="https://www3.nhk.or.jp/nhkworld/en/live/" aria-label="NHK World-Japan来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="apac" data-section="apac" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>Arirang TV</strong><small>Arirang</small></div>
+  <span class="channel-region">亚太</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">540p · 2.97 秒</span></div>
+  <a class="channel-link" href="https://www.arirang.com/live" aria-label="Arirang TV来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="apac" data-section="apac" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>ABC News Australia</strong><small>Australian Broadcasting Corporation</small></div>
+  <span class="channel-region">亚太</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">360p · 6.16 秒</span></div>
+  <a class="channel-link" href="https://www.abc.net.au/news/newschannel/" aria-label="ABC News Australia来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="apac" data-section="apac" data-topic="business" data-kind="web">
+  <div class="channel-name"><strong>Bloomberg Television Asia</strong><small>Bloomberg · 历史本机可用线路需要代理。上游页面可用性随网络和地区变化。</small></div>
+  <span class="channel-region">亚太</span>
+  <span class="channel-topic">财经</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.bloomberg.com/live/asia" aria-label="Bloomberg Television Asia来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="apac" data-section="apac" data-topic="documentary" data-kind="m3u">
+  <div class="channel-name"><strong>CNA Originals</strong><small>Mediacorp</small></div>
+  <span class="channel-region">亚太</span>
+  <span class="channel-topic">纪录片</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">360p · 10.96 秒</span></div>
+  <a class="channel-link" href="https://www.channelnewsasia.com/watch" aria-label="CNA Originals来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="apac" data-section="apac" data-topic="general" data-kind="web">
+  <div class="channel-name"><strong>Channel 5</strong><small>Mediacorp</small></div>
+  <span class="channel-region">亚太</span>
+  <span class="channel-topic">综合</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.mewatch.sg/channels/Channel-5" aria-label="Channel 5来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="international" data-section="international" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>BBC News</strong><small>BBC</small></div>
+  <span class="channel-region">国际</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">720p · 3.15 秒</span></div>
+  <a class="channel-link" href="https://help.bbc.com/hc/en-us/articles/42343579768851-Can-I-watch-the-BBC-News-channel-online-via-BBC-com-and-or-BBC-app" aria-label="BBC News来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="international" data-section="international" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>France 24 English</strong><small>France Médias Monde</small></div>
+  <span class="channel-region">国际</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">1080p · 2.42 秒</span></div>
+  <a class="channel-link" href="https://www.france24.com/en/live" aria-label="France 24 English来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="international" data-section="international" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>Al Jazeera English</strong><small>Al Jazeera Media Network</small></div>
+  <span class="channel-region">国际</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">480p · 4.06 秒</span></div>
+  <a class="channel-link" href="https://www.aljazeera.com/video/live" aria-label="Al Jazeera English来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="international" data-section="international" data-topic="news" data-kind="web">
+  <div class="channel-name"><strong>TRT World</strong><small>TRT World · 历史本机可用线路需要代理。上游页面可用性随网络和地区变化。</small></div>
+  <span class="channel-region">国际</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.trtworld.com/live" aria-label="TRT World来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="international" data-section="international" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>Sky News</strong><small>Sky News</small></div>
+  <span class="channel-region">国际</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">432p · 3.52 秒</span></div>
+  <a class="channel-link" href="https://news.sky.com/watch-live" aria-label="Sky News来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="international" data-section="international" data-topic="news" data-kind="m3u">
+  <div class="channel-name"><strong>Euronews English</strong><small>Euronews</small></div>
+  <span class="channel-region">国际</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">360p · 3.74 秒</span></div>
+  <a class="channel-link" href="https://www.euronews.com/live" aria-label="Euronews English来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="international" data-section="international" data-topic="travel" data-kind="m3u">
+  <div class="channel-name"><strong>InTravel</strong><small>Rakuten TV</small></div>
+  <span class="channel-region">国际</span>
+  <span class="channel-topic">美食旅行</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">1080p · 2.46 秒</span></div>
+  <a class="channel-link" href="https://www.rakuten.tv/uk/live_channels" aria-label="InTravel来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="international" data-section="international" data-topic="travel" data-kind="m3u">
+  <div class="channel-name"><strong>Hell&#x27;s Kitchen</strong><small>ITV / Rakuten TV</small></div>
+  <span class="channel-region">国际</span>
+  <span class="channel-topic">美食旅行</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">480p · 2.89 秒</span></div>
+  <a class="channel-link" href="https://www.itv.com/watch/hells-kitchen/2a3401" aria-label="Hell&#x27;s Kitchen来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="international" data-section="international" data-topic="travel" data-kind="m3u">
+  <div class="channel-name"><strong>Tastemade (UK)</strong><small>Tastemade</small></div>
+  <span class="channel-region">国际</span>
+  <span class="channel-topic">美食旅行</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">480p · 3.7 秒</span></div>
+  <a class="channel-link" href="https://help.tastemade.com/hc/en-us/articles/14862708328205-Where-can-I-watch-Tastemade-s-streaming-channels" aria-label="Tastemade (UK)来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="international" data-section="international" data-topic="documentary" data-kind="m3u">
+  <div class="channel-name"><strong>WildEarth</strong><small>WildEarth</small></div>
+  <span class="channel-region">国际</span>
+  <span class="channel-topic">纪录片</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">360p · 5.32 秒</span></div>
+  <a class="channel-link" href="https://wildearth.tv/channel-playout/" aria-label="WildEarth来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="international" data-section="international" data-topic="documentary" data-kind="m3u">
+  <div class="channel-name"><strong>History Hit</strong><small>History Hit</small></div>
+  <span class="channel-region">国际</span>
+  <span class="channel-topic">纪录片</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">1080p · 3.5 秒</span></div>
+  <a class="channel-link" href="https://www.historyhit.com/" aria-label="History Hit来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="international" data-section="international" data-topic="documentary" data-kind="m3u">
+  <div class="channel-name"><strong>NatureTime</strong><small>Blue Ant Media</small></div>
+  <span class="channel-region">国际</span>
+  <span class="channel-topic">纪录片</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">360p · 6.78 秒</span></div>
+  <a class="channel-link" href="https://blueantmedia.com/global-channels/" aria-label="NatureTime来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="international" data-section="international" data-topic="documentary" data-kind="m3u">
+  <div class="channel-name"><strong>BBC Earth</strong><small>BBC Studios / Xumo Play</small></div>
+  <span class="channel-region">国际</span>
+  <span class="channel-topic">纪录片</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">240p · 18.7 秒</span></div>
+  <a class="channel-link" href="https://play.xumo.com/live-guide/bbc-earth" aria-label="BBC Earth来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="international" data-section="international" data-topic="entertainment" data-kind="m3u">
+  <div class="channel-name"><strong>Graham Norton</strong><small>ITV Studios</small></div>
+  <span class="channel-region">国际</span>
+  <span class="channel-topic">综艺娱乐</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">1080p · 2.86 秒</span></div>
+  <a class="channel-link" href="https://www.itv.com/presscentre/presscentre/presscentre/media-releases/roku-partners-itv-studios-launch-four-new-fast-channels-including-graham-norton-show" aria-label="Graham Norton来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="international" data-section="international" data-topic="movies" data-kind="m3u">
+  <div class="channel-name"><strong>Mystery TV</strong><small>Hearst Networks</small></div>
+  <span class="channel-region">国际</span>
+  <span class="channel-topic">电影剧集</span>
+  <div class="channel-access"><span class="type type-m3u">M3U</span><span class="line-meta">1080p · 3.26 秒</span></div>
+  <a class="channel-link" href="https://www.hearstnetworks.com/news/ae-networks-emea-launches-fast-channels-rakuten-tv" aria-label="Mystery TV来源入口">来源入口 ↗</a>
+</li>
+<li class="channel" data-region="international" data-section="international" data-topic="news" data-kind="web">
+  <div class="channel-name"><strong>DW English</strong><small>Deutsche Welle</small></div>
+  <span class="channel-region">国际</span>
+  <span class="channel-topic">新闻</span>
+  <div class="channel-access"><span class="type type-web">网页</span></div>
+  <a class="channel-link" href="https://www.dw.com/en/live-tv/channel-english" aria-label="DW English来源入口">来源入口 ↗</a>
+</li>
+      </ul>
+      <div class="empty" id="empty" hidden>没有符合条件的频道。<button type="button" id="reset">重置筛选</button></div>
+    </section>
+
+    <section class="method" id="method" aria-labelledby="method-title">
+      <div><p class="overline">PLAYBACK CHECK</p><h2 id="method-title">我们怎么测</h2></div>
+      <div>
+        <p>同一网络下用 FFmpeg 解码至少 45 秒，确认视频帧和音频样本，并记录首个解码进度、分辨率和最长进度间隔。检测日期与结果可下载。赛事时段、地区和线路变化会影响实际播放。</p>
+        <a href="verification.json">解码结果 JSON ↗</a>
+        <a href="catalog.json">频道目录 JSON ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <a class="wordmark" href="./"><img src="mark.png" width="25" height="25" alt=""><span>CN WORLD IPTV</span></a>
+    <p>节目由各电视台和发行方提供。项目发布导航与订阅文件。</p>
+    <a class="repo" href="https://github.com/patshin/cn-world-iptv">GitHub ↗</a>
+  </footer>
+</body>
+</html>

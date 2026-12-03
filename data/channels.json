@@ -1,0 +1,2681 @@
+[
+  {
+    "id": "cctv-1",
+    "name": "CCTV-1 综合",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "央视网",
+    "page": "https://tv.cctv.com/live/cctv1/",
+    "section": "cctv",
+    "local_lineup": true,
+    "tvg": "CCTV1.cn"
+  },
+  {
+    "id": "cctv-2",
+    "name": "CCTV-2 财经",
+    "region": "mainland",
+    "topic": "business",
+    "publisher": "央视网",
+    "page": "https://tv.cctv.com/live/cctv2/",
+    "section": "cctv",
+    "local_lineup": true,
+    "logo": "https://resources.yangshipin.cn/assets/oms/image/202306/20115388de0207131af17eac86c33049b95d69eaff064e55653a1b941810a006.png?imageMogr2/format/webp",
+    "tvg": "CCTV2.cn"
+  },
+  {
+    "id": "cctv-3",
+    "name": "CCTV-3 综艺",
+    "region": "mainland",
+    "topic": "entertainment",
+    "publisher": "央视网",
+    "page": "https://tv.cctv.com/live/cctv3/",
+    "section": "cctv",
+    "local_lineup": true,
+    "logo": "https://resources.yangshipin.cn/assets/oms/image/202306/7b7a65c712450da3deb6ca66fbacf4f9aee00d3f20bd80eafb5ada01ec63eb3a.png?imageMogr2/format/webp",
+    "tvg": "CCTV3.cn"
+  },
+  {
+    "id": "cctv-4",
+    "name": "CCTV-4 中文国际",
+    "region": "mainland",
+    "topic": "culture",
+    "publisher": "央视网",
+    "page": "https://tv.cctv.com/live/cctv4/",
+    "section": "cctv",
+    "local_lineup": true,
+    "logo": "https://resources.yangshipin.cn/assets/oms/image/202306/f357e58fdbcc076a3d65e1f958c942b2e14f14342c60736ceed98b092d35356a.png?imageMogr2/format/webp",
+    "tvg": "CCTV4.cn"
+  },
+  {
+    "id": "cctv-4-europe",
+    "name": "CCTV-4 中文国际 欧洲",
+    "region": "mainland",
+    "topic": "culture",
+    "publisher": "央视网",
+    "page": "https://tv.cctv.com/live/cctveurope/",
+    "section": "cctv",
+    "local_lineup": true,
+    "logo": "https://resources.yangshipin.cn/assets/oms/image/202306/f357e58fdbcc076a3d65e1f958c942b2e14f14342c60736ceed98b092d35356a.png?imageMogr2/format/webp",
+    "tvg": "CCTV4Europe.cn"
+  },
+  {
+    "id": "cctv-5",
+    "name": "CCTV-5 体育",
+    "region": "mainland",
+    "topic": "sports",
+    "publisher": "央视网",
+    "page": "https://tv.cctv.com/live/cctv5/",
+    "section": "cctv",
+    "local_lineup": true,
+    "logo": "https://resources.yangshipin.cn/assets/oms/image/202306/0a6a7138952675983a3d854df7688557b286d59aa06166edae51506f9204d655.png?imageMogr2/format/webp",
+    "tvg": "CCTV5.cn"
+  },
+  {
+    "id": "cctv-5plus",
+    "name": "CCTV-5+ 体育赛事",
+    "region": "mainland",
+    "topic": "sports",
+    "publisher": "央视网",
+    "page": "https://tv.cctv.com/live/cctv5plus/",
+    "section": "cctv",
+    "local_lineup": true,
+    "tvg": "CCTV5Plus.cn"
+  },
+  {
+    "id": "cctv-6",
+    "name": "CCTV-6 电影",
+    "region": "mainland",
+    "topic": "movies",
+    "publisher": "央视网",
+    "page": "https://tv.cctv.com/live/cctv6/",
+    "section": "cctv",
+    "local_lineup": true,
+    "logo": "https://resources.yangshipin.cn/assets/oms/image/202306/741515efda91f03f455df8a7da4ee11fa9329139c276435cf0a9e2af398d5bf2.png?imageMogr2/format/webp",
+    "tvg": "CCTV6.cn"
+  },
+  {
+    "id": "cctv-7",
+    "name": "CCTV-7 国防军事",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "央视网",
+    "page": "https://tv.cctv.com/live/cctv7/",
+    "section": "cctv",
+    "local_lineup": true,
+    "logo": "https://resources.yangshipin.cn/assets/oms/image/202306/b29af94e295ebdf646cefb68122c429b9cd921f498ca20d2d8070252536f9ff9.png?imageMogr2/format/webp",
+    "tvg": "CCTV7.cn"
+  },
+  {
+    "id": "cctv-8",
+    "name": "CCTV-8 电视剧",
+    "region": "mainland",
+    "topic": "movies",
+    "publisher": "央视网",
+    "page": "https://tv.cctv.com/live/cctv8/",
+    "section": "cctv",
+    "local_lineup": true,
+    "logo": "https://resources.yangshipin.cn/assets/oms/image/202306/ad51de94426a0ba039e6dd6a8534ea98ecc813a6176bde87b4f18cc34d6d7590.png?imageMogr2/format/webp",
+    "tvg": "CCTV8.cn"
+  },
+  {
+    "id": "cctv-9",
+    "name": "CCTV-9 纪录",
+    "region": "mainland",
+    "topic": "documentary",
+    "publisher": "央视网",
+    "page": "https://tv.cctv.com/live/cctvjilu/",
+    "section": "cctv",
+    "local_lineup": true,
+    "tvg": "CCTV9.cn"
+  },
+  {
+    "id": "cctv-10",
+    "name": "CCTV-10 科教",
+    "region": "mainland",
+    "topic": "education",
+    "publisher": "央视网",
+    "page": "https://tv.cctv.com/live/cctv10/",
+    "section": "cctv",
+    "local_lineup": true,
+    "logo": "https://resources.yangshipin.cn/assets/oms/image/202306/aa6157ec65188cd41826e5a2f088c3d6d153205f5f6428258d12c59999e221aa.png?imageMogr2/format/webp",
+    "tvg": "CCTV10.cn"
+  },
+  {
+    "id": "cctv-11",
+    "name": "CCTV-11 戏曲",
+    "region": "mainland",
+    "topic": "culture",
+    "publisher": "央视网",
+    "page": "https://tv.cctv.com/live/cctv11/",
+    "section": "cctv",
+    "local_lineup": true,
+    "logo": "https://resources.yangshipin.cn/assets/oms/image/202306/ed12ed7c7a1034dae4350011fe039284c5d5a836506b28c9e32e3c75299625c0.png?imageMogr2/format/webp",
+    "tvg": "CCTV11.cn"
+  },
+  {
+    "id": "cctv-12",
+    "name": "CCTV-12 社会与法",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "央视网",
+    "page": "https://tv.cctv.com/live/cctv12/",
+    "section": "cctv",
+    "local_lineup": true,
+    "logo": "https://resources.yangshipin.cn/assets/oms/image/202306/484083cffaa40df7e659565e8cb4d1cc740158a185512114167aa21fa0c59240.png?imageMogr2/format/webp",
+    "tvg": "CCTV12.cn"
+  },
+  {
+    "id": "cctv-13",
+    "name": "CCTV-13 新闻",
+    "region": "mainland",
+    "topic": "news",
+    "publisher": "央视网",
+    "page": "https://tv.cctv.com/live/cctv13/",
+    "section": "cctv",
+    "local_lineup": true,
+    "logo": "https://resources.yangshipin.cn/assets/oms/image/202306/266da7b43c03e2312186b4a999e0f060e8f15b10d2cc2c9aa32171819254cf1a.png?imageMogr2/format/webp",
+    "tvg": "CCTV13.cn"
+  },
+  {
+    "id": "cctv-14",
+    "name": "CCTV-14 少儿",
+    "region": "mainland",
+    "topic": "family",
+    "publisher": "央视网",
+    "page": "https://tv.cctv.com/live/cctvchild/",
+    "section": "cctv",
+    "local_lineup": true,
+    "logo": "https://resources.yangshipin.cn/assets/oms/image/202306/af6b603896938dc346fbb16abfc63c12cba54b0ec9d18770a15d347d115f12d5.png?imageMogr2/format/webp",
+    "tvg": "CCTV14.cn"
+  },
+  {
+    "id": "cctv-15",
+    "name": "CCTV-15 音乐",
+    "region": "mainland",
+    "topic": "culture",
+    "publisher": "央视网",
+    "page": "https://tv.cctv.com/live/cctv15/",
+    "section": "cctv",
+    "local_lineup": true,
+    "logo": "https://resources.yangshipin.cn/assets/oms/image/202306/2ceee92188ef684efe0d8b90839c4f3ad450d179dc64d59beff417059453af47.png?imageMogr2/format/webp",
+    "tvg": "CCTV15.cn"
+  },
+  {
+    "id": "cctv-16",
+    "name": "CCTV-16 奥林匹克",
+    "region": "mainland",
+    "topic": "sports",
+    "publisher": "央视网",
+    "page": "https://tv.cctv.com/live/cctv16/",
+    "section": "cctv",
+    "local_lineup": true,
+    "logo": "https://resources.yangshipin.cn/assets/oms/image/202306/53793fa7bacd3a93ff6dc5d2758418985e1f952a316c335d663b572d8bdcd74d.png?imageMogr2/format/webp",
+    "tvg": "CCTV16.cn"
+  },
+  {
+    "id": "cctv-16-4k",
+    "name": "CCTV-16 4K 奥林匹克",
+    "region": "mainland",
+    "topic": "sports",
+    "publisher": "央视频",
+    "page": "https://www.yangshipin.cn/tv/home",
+    "section": "cctv",
+    "local_lineup": true,
+    "logo": "https://resources.yangshipin.cn/assets/oms/image/202306/53793fa7bacd3a93ff6dc5d2758418985e1f952a316c335d663b572d8bdcd74d.png?imageMogr2/format/webp",
+    "tvg": "CCTV16_4K.cn"
+  },
+  {
+    "id": "cctv-17",
+    "name": "CCTV-17 农业农村",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "央视网",
+    "page": "https://tv.cctv.com/live/cctv17/",
+    "section": "cctv",
+    "local_lineup": true,
+    "logo": "https://resources.yangshipin.cn/assets/oms/image/202306/ddef563072f8bad2bea5b9e52674cb7b4ed50efb20c26e61994dfbdf05c1e3c0.png?imageMogr2/format/webp",
+    "tvg": "CCTV17.cn"
+  },
+  {
+    "id": "cctv-4k",
+    "name": "CCTV-4K 超高清",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "央视频",
+    "page": "https://www.yangshipin.cn/tv/home",
+    "section": "cctv",
+    "local_lineup": true,
+    "tvg": "CCTV4K.cn"
+  },
+  {
+    "id": "cctv-8k",
+    "name": "CCTV-8K 超高清",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "央视频",
+    "page": "https://www.yangshipin.cn/tv/home",
+    "section": "cctv",
+    "local_lineup": true,
+    "tvg": "CCTV8K.cn"
+  },
+  {
+    "id": "cgtn-documentary",
+    "name": "CGTN Documentary",
+    "region": "mainland",
+    "topic": "documentary",
+    "publisher": "CGTN",
+    "page": "https://www.cgtn.com/tv",
+    "streams": [
+      "https://english-livebkali.cgtn.com/live/doccgtn.m3u8"
+    ],
+    "network": "direct",
+    "section": "cctv",
+    "local_lineup": true,
+    "tvg": "CGTNDocumentary.cn"
+  },
+  {
+    "id": "cgtn-business",
+    "name": "CGTN Global Business",
+    "region": "mainland",
+    "topic": "business",
+    "publisher": "CGTN",
+    "page": "https://news.cgtn.com/news/2025-11-06/CGTN-launches-three-FAST-channels-reaching-200-million-global-users-1I4YNxo8F56/share_amp.html",
+    "streams": [
+      "https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8"
+    ],
+    "network": "direct",
+    "section": "cctv",
+    "local_lineup": true,
+    "tvg": "CGTNGlobalBiz.cn"
+  },
+  {
+    "id": "cgtn-english",
+    "name": "CGTN 环球新闻",
+    "region": "mainland",
+    "topic": "news",
+    "publisher": "CGTN",
+    "page": "https://www.cgtn.com/tv",
+    "streams": [
+      "https://english-livebkali.cgtn.com/live/encgtn.m3u8"
+    ],
+    "network": "direct",
+    "section": "cctv",
+    "local_lineup": true,
+    "tvg": "CGTN.cn"
+  },
+  {
+    "id": "china-travel",
+    "name": "China Travel",
+    "region": "mainland",
+    "topic": "travel",
+    "publisher": "CGTN",
+    "page": "https://news.cgtn.com/news/2025-11-06/CGTN-launches-three-FAST-channels-reaching-200-million-global-users-1I4YNxo8F56/share_amp.html",
+    "streams": [
+      "https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8"
+    ],
+    "network": "direct",
+    "section": "cctv",
+    "local_lineup": true,
+    "tvg": "ChinaTravel.cn"
+  },
+  {
+    "id": "discovering-china",
+    "name": "Discovering China 发现中国",
+    "region": "mainland",
+    "topic": "documentary",
+    "publisher": "CGTN",
+    "page": "https://news.cgtn.com/news/2025-11-06/CGTN-launches-three-FAST-channels-reaching-200-million-global-users-1I4YNxo8F56/share_amp.html",
+    "streams": [
+      "https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8"
+    ],
+    "network": "direct",
+    "section": "cctv",
+    "local_lineup": true,
+    "tvg": "DiscoveringChina.cn"
+  },
+  {
+    "id": "zhejiang",
+    "name": "浙江卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "浙江广播电视集团",
+    "page": "https://www.cztv.com/live1/",
+    "streams": [
+      "http://ali-xwl.cztv.com/live/channel4k2160p.m3u8"
+    ],
+    "network": "direct",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "ZhejiangTV.cn"
+  },
+  {
+    "id": "hebei",
+    "name": "河北卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "河北广播电视台",
+    "page": "https://www.hebtv.com/",
+    "streams": [
+      "https://event.pull.hebtv.com/live/live101.m3u8"
+    ],
+    "network": "direct",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "HebeiTV.cn"
+  },
+  {
+    "id": "shanghai",
+    "name": "东方卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "SMG 百视TV",
+    "page": "https://www.bestv.cn/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "DragonTV.cn",
+    "streams": [
+      "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "gansu",
+    "name": "甘肃卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "甘肃省广播电视总台",
+    "page": "https://www.gstv.com.cn/",
+    "streams": [
+      "https://live.gstv.com.cn/live/oxfhvoy.m3u8"
+    ],
+    "network": "direct",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "GansuSatelliteTV.cn"
+  },
+  {
+    "id": "heilongjiang",
+    "name": "黑龙江卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "黑龙江广播电视台",
+    "page": "https://www.hljtv.com/",
+    "streams": [
+      "https://idclive.hljtv.com:4430/live/hljws_own.m3u8"
+    ],
+    "network": "direct",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "HeilongjiangTV.cn"
+  },
+  {
+    "id": "hainan",
+    "name": "海南卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "海南广播电视总台",
+    "page": "https://www.hnntv.cn/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "HainanTV.cn"
+  },
+  {
+    "id": "fujian",
+    "name": "东南卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "福建省广播影视集团",
+    "page": "https://www.fjtv.net/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "SouthEastTV.cn"
+  },
+  {
+    "id": "sansha",
+    "name": "三沙卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "海南广播电视总台",
+    "page": "https://www.hnntv.cn/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "SanshaTV.cn"
+  },
+  {
+    "id": "guizhou",
+    "name": "贵州卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "贵州广播电视台",
+    "page": "https://www.gzstv.com/tv/ch01",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "GuizhouTV.cn"
+  },
+  {
+    "id": "neimenggu",
+    "name": "内蒙古卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "内蒙古广播电视台",
+    "page": "https://www.nmtv.cn/liveTv",
+    "streams": [
+      "https://play1-qk.nmtv.cn/live/1769652018126032.m3u8"
+    ],
+    "network": "direct",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "InnerMongoliaTV.cn"
+  },
+  {
+    "id": "shaanxi",
+    "name": "陕西卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "陕西广播电视台",
+    "page": "https://www.snrtv.com/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "ShaanxiTV.cn",
+    "streams": [
+      "http://by4.nty.tv189.cn/live/tm-yssxws-4000k.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "jiangsu",
+    "name": "江苏卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "江苏省广播电视总台",
+    "page": "https://live.jstv.com/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "JiangsuTV.cn"
+  },
+  {
+    "id": "shanxi",
+    "name": "山西卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "山西广播电视台",
+    "page": "https://www.sxrtv.com/tv/index.shtml",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "ShanxiTV.cn"
+  },
+  {
+    "id": "jilin",
+    "name": "吉林卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "吉林广播电视台",
+    "page": "https://www.jlntv.cn/",
+    "streams": [
+      "http://stream4.jlntv.cn:80/jlwshd/playlist.m3u8"
+    ],
+    "network": "direct",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "JilinTV.cn"
+  },
+  {
+    "id": "xinjiang",
+    "name": "新疆卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "新疆广播电视台",
+    "page": "https://www.xjtvs.com.cn/column/tv/434",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "XinjiangTV1.cn"
+  },
+  {
+    "id": "greater-bay",
+    "name": "大湾区卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "广东广播电视台",
+    "page": "https://www.gdtv.cn/tvChannelDetail/43",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "TheGreaterBaySatelliteTV.cn"
+  },
+  {
+    "id": "tianjin",
+    "name": "天津卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "天津海河传媒中心",
+    "page": "https://www.tjyun.com/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "TianjinTV.cn"
+  },
+  {
+    "id": "henan",
+    "name": "河南卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "河南广播电视台",
+    "page": "https://www.hntv.tv/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "HenanTV.cn"
+  },
+  {
+    "id": "qinghai",
+    "name": "青海卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "青海广播电视台",
+    "page": "https://www.qhtb.cn/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "QinghaiTV.cn"
+  },
+  {
+    "id": "gd",
+    "name": "广东卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "广东广播电视台",
+    "page": "https://www.gdtv.cn/TVChannelDetail/43",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "GuangdongSatelliteTV.cn"
+  },
+  {
+    "id": "shenzhen",
+    "name": "深圳卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "深圳广播电影电视集团",
+    "page": "https://www.sztv.com.cn/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "深圳卫视"
+  },
+  {
+    "id": "shandong-education",
+    "name": "山东教育卫视",
+    "region": "mainland",
+    "topic": "education",
+    "publisher": "山东教育电视台",
+    "page": "https://www.sdetv.com.cn/",
+    "section": "provincial",
+    "local_lineup": true,
+    "streams": [
+      "https://livewai.sdetv.com.cn/live/da4ebbb91ee8468db5a9d230a535391f_transios/playlist.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "hunan",
+    "name": "湖南卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "芒果TV",
+    "page": "https://www.mgtv.com/live-new",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "HunanTV.cn",
+    "streams": [
+      "https://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "eagle-cartoon",
+    "name": "金鹰卡通",
+    "region": "mainland",
+    "topic": "family",
+    "publisher": "芒果TV",
+    "page": "https://www.mgtv.com/live-new?_source_=C",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "GoldenEagleCartoon.cn"
+  },
+  {
+    "id": "hunan-international",
+    "name": "湖南国际",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "芒果TV",
+    "page": "https://www.mgtv.com/live-new?_source_=C",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "HunanInternational.cn"
+  },
+  {
+    "id": "anhui",
+    "name": "安徽卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "安徽广播电视台",
+    "page": "https://www.ahtv.cn/folder9000/folder20193",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "AnhuiTV.cn"
+  },
+  {
+    "id": "tibet",
+    "name": "西藏卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "西藏广播电视台",
+    "page": "https://www.vtibet.cn/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "XizangTV.cn"
+  },
+  {
+    "id": "tibet-tibetan",
+    "name": "西藏藏语卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "西藏广播电视台",
+    "page": "https://www.vtibet.cn/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "XizangTibetanTV.cn"
+  },
+  {
+    "id": "beijing",
+    "name": "北京卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "北京广播电视台",
+    "page": "https://www.btime.com/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "BeijingTV.cn"
+  },
+  {
+    "id": "hubei",
+    "name": "湖北卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "湖北广播电视台",
+    "page": "https://www.hbtv.com.cn/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "HubeiTV.cn"
+  },
+  {
+    "id": "liaoning",
+    "name": "辽宁卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "辽宁广播电视台",
+    "page": "https://www.lntv.cn/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "LiaoningTV.cn"
+  },
+  {
+    "id": "ningxia",
+    "name": "宁夏卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "宁夏广播电视台",
+    "page": "https://www.nxtv.com.cn/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "NingxiaTV.cn"
+  },
+  {
+    "id": "guangxi",
+    "name": "广西卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "广西广播电视台",
+    "page": "https://tv.gxtv.cn/channel/channelivePlay_e7a7ab7df9fe11e88bcfe41f13b60c62.html",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "GuangxiTV.cn"
+  },
+  {
+    "id": "jiangxi",
+    "name": "江西卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "江西广播电视台",
+    "page": "https://www.jxntv.cn/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "JiangxiTV.cn"
+  },
+  {
+    "id": "qinghai-amdo",
+    "name": "青海安多藏语卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "青海广播电视台",
+    "page": "https://www.qhtb.cn/zy/onlin/onlin_tv/",
+    "section": "provincial",
+    "local_lineup": true
+  },
+  {
+    "id": "shandong",
+    "name": "山东卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "山东广播电视台",
+    "page": "https://v.iqilu.com/live/sdtv/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "ShandongTV.cn"
+  },
+  {
+    "id": "sichuan",
+    "name": "四川卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "四川广播电视台",
+    "page": "https://www.sctv.com/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "SichuanTV.cn"
+  },
+  {
+    "id": "yunnan",
+    "name": "云南卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "云南广播电视台",
+    "page": "https://www.yntv.cn/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "YunnanTV.cn"
+  },
+  {
+    "id": "bingtuan",
+    "name": "兵团卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "学习强国",
+    "page": "https://www.xuexi.cn/xxqg.html?id=16bcdb12d690488286ffec580c9ca249",
+    "section": "provincial",
+    "local_lineup": true
+  },
+  {
+    "id": "haixia",
+    "name": "海峡卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "学习强国",
+    "page": "https://www.xuexi.cn/xxqg.html?id=2eb43b20727e4218af6f26850b51ccee",
+    "section": "provincial",
+    "local_lineup": true
+  },
+  {
+    "id": "chongqing",
+    "name": "重庆卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "重庆广播电视集团",
+    "page": "https://www.cbg.cn/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "ChongqingTV.cn"
+  },
+  {
+    "id": "agriculture-forestry",
+    "name": "农林卫视",
+    "region": "mainland",
+    "topic": "education",
+    "publisher": "陕西广播电视台",
+    "page": "http://live.snrtv.com/nl",
+    "section": "provincial",
+    "local_lineup": true
+  },
+  {
+    "id": "xinjiang-uyghur",
+    "name": "新疆维吾尔语卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "新疆广播电视台",
+    "page": "https://www.xjtvs.com.cn/column/tv/434",
+    "section": "provincial",
+    "local_lineup": true
+  },
+  {
+    "id": "xinjiang-kazakh",
+    "name": "新疆哈萨克语卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "新疆广播电视台",
+    "page": "https://www.xjtvs.com.cn/column/tv/434",
+    "section": "provincial",
+    "local_lineup": true
+  },
+  {
+    "id": "yanbian",
+    "name": "延边卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "延边广播电视台",
+    "page": "https://www.iyb983.cn/cys/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "YanbianTV.cn",
+    "streams": [
+      "https://srs.iyb983.cn/video/CYS/index.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "greater-bay-international",
+    "name": "大湾区卫视（海外版）",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "广东广播电视台",
+    "page": "https://www.gdtv.cn/tvChannelDetail/46",
+    "section": "provincial",
+    "local_lineup": true
+  },
+  {
+    "id": "jiajia-cartoon",
+    "name": "嘉佳卡通",
+    "region": "mainland",
+    "topic": "family",
+    "publisher": "广东广播电视台",
+    "page": "https://www.gdtv.cn/tvChannelDetail/66",
+    "section": "provincial",
+    "local_lineup": true
+  },
+  {
+    "id": "neimenggu-mongolian",
+    "name": "内蒙古蒙语卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "内蒙古广播电视台",
+    "page": "https://www.nmtv.cn/liveTv",
+    "section": "provincial",
+    "local_lineup": true
+  },
+  {
+    "id": "jiangsu-international",
+    "name": "江苏国际",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "咪咕视频",
+    "page": "https://www.miguvideo.com/p/detail/626064674",
+    "section": "provincial",
+    "local_lineup": true
+  },
+  {
+    "id": "kham-tibetan",
+    "name": "康巴卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "康巴卫视",
+    "page": "https://tb.kangbatv.com/zb/",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "KangbaTV.cn"
+  },
+  {
+    "id": "xiamen",
+    "name": "厦门卫视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "厦门广电",
+    "page": "https://www.xmtv.cn/folder126",
+    "section": "provincial",
+    "local_lineup": true,
+    "tvg": "XiamenTV.cn"
+  },
+  {
+    "id": "jiangsu-public-news",
+    "name": "江苏公共·新闻",
+    "region": "mainland",
+    "topic": "news",
+    "publisher": "江苏广电",
+    "page": "https://live.jstv.com/",
+    "section": "local",
+    "local_lineup": true,
+    "tvg": "JiangsuPublicNewsChannel.cn",
+    "streams": [
+      "https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "suzhou",
+    "name": "苏州新闻综合",
+    "region": "mainland",
+    "topic": "news",
+    "publisher": "苏州广播电视总台",
+    "page": "https://www.csztv.cn/dspd/jmsjb/index.shtml",
+    "note": "电视台节目表。直播入口请查看电视台的看苏州应用。",
+    "section": "local",
+    "local_lineup": true,
+    "tvg": "SuzhouNews.cn"
+  },
+  {
+    "id": "suzhou-economy",
+    "name": "苏州社会经济",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "苏州广播电视总台",
+    "page": "https://www.kan0512.com/",
+    "section": "local",
+    "local_lineup": true,
+    "tvg": "SuzhouEconomy.cn"
+  },
+  {
+    "id": "suzhou-culture",
+    "name": "苏州文化生活",
+    "region": "mainland",
+    "topic": "culture",
+    "publisher": "苏州广播电视总台",
+    "page": "https://www.kan0512.com/",
+    "section": "local",
+    "local_lineup": true
+  },
+  {
+    "id": "suzhou-film",
+    "name": "苏州电影娱乐",
+    "region": "mainland",
+    "topic": "movies",
+    "publisher": "苏州广播电视总台",
+    "page": "https://www.kan0512.com/",
+    "section": "local",
+    "local_lineup": true
+  },
+  {
+    "id": "luoyang-news",
+    "name": "洛阳新闻综合",
+    "region": "mainland",
+    "topic": "news",
+    "publisher": "洛阳广播电视台",
+    "page": "https://www.lytv.com.cn/",
+    "section": "local",
+    "local_lineup": true,
+    "note": "电视台入口。也可在看洛应用查找直播。",
+    "streams": [
+      "https://live.lytv.com.cn/live/LYTV1.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "luoyang-culture",
+    "name": "洛阳文旅",
+    "region": "mainland",
+    "topic": "travel",
+    "publisher": "洛阳广播电视台",
+    "page": "https://www.lytv.com.cn/",
+    "section": "local",
+    "local_lineup": true,
+    "note": "电视台入口。也可在看洛应用查找直播。",
+    "streams": [
+      "https://live.lytv.com.cn/live/LYTV3.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "harbin-news",
+    "name": "哈尔滨新闻综合",
+    "region": "mainland",
+    "topic": "news",
+    "publisher": "哈尔滨广播电视台",
+    "page": "https://www.hrbtv.net/folder79/",
+    "section": "local",
+    "local_lineup": true,
+    "tvg": "HarbinComprehensiveNewsChannel.cn"
+  },
+  {
+    "id": "harbin-film",
+    "name": "哈尔滨影视",
+    "region": "mainland",
+    "topic": "movies",
+    "publisher": "哈尔滨广播电视台",
+    "page": "https://www.hrbtv.net/folder79/",
+    "section": "local",
+    "local_lineup": true,
+    "tvg": "HarbinMovieChannel.cn",
+    "streams": [
+      "https://stream.hrbtv.net/yspd/playlist.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "guangzhou-general",
+    "name": "广州综合",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "广州广播电视台",
+    "page": "https://huacheng.gz-cmc.com/",
+    "section": "local",
+    "local_lineup": true
+  },
+  {
+    "id": "guangzhou-news",
+    "name": "广州新闻",
+    "region": "mainland",
+    "topic": "news",
+    "publisher": "广州广播电视台",
+    "page": "https://huacheng.gz-cmc.com/",
+    "section": "local",
+    "local_lineup": true
+  },
+  {
+    "id": "guangzhou-metro-4k",
+    "name": "广州南国都市4K",
+    "region": "mainland",
+    "topic": "lifestyle",
+    "publisher": "广州广播电视台",
+    "page": "https://huacheng.gz-cmc.com/",
+    "section": "local",
+    "local_lineup": true
+  },
+  {
+    "id": "tianjin-news",
+    "name": "天津新闻",
+    "region": "mainland",
+    "topic": "news",
+    "publisher": "天津海河传媒中心",
+    "page": "https://www.tjyun.com/",
+    "section": "local",
+    "local_lineup": true,
+    "tvg": "TianjinNews.cn"
+  },
+  {
+    "id": "zhaoqing-general",
+    "name": "肇庆综合",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "云播电视直播",
+    "page": "https://www.yunbo.net/livestream.html",
+    "section": "local",
+    "local_lineup": true,
+    "note": "云播公开网页入口，选择肇庆综合频道。",
+    "tvg": "ZhaoqingGeneral.cn"
+  },
+  {
+    "id": "dongguan-news",
+    "name": "东莞新闻综合",
+    "region": "mainland",
+    "topic": "news",
+    "publisher": "东莞广播电视台",
+    "page": "https://dgrtv.sun0769.com/d/message/post.html",
+    "streams": [
+      "https://stream.sun0769.com/dgrtv1/mp4tv1/index.m3u8"
+    ],
+    "network": "direct",
+    "section": "local",
+    "local_lineup": true,
+    "tvg": "DongguanNews.cn"
+  },
+  {
+    "id": "chongqing-news",
+    "name": "重庆新闻",
+    "region": "mainland",
+    "topic": "news",
+    "publisher": "重庆广电",
+    "page": "https://sj.cbg.cn/wap/list/4918/1.html",
+    "section": "local",
+    "local_lineup": true,
+    "tvg": "ChongqingNewsChannel.cn"
+  },
+  {
+    "id": "shenzhen-metro",
+    "name": "深圳都市",
+    "region": "mainland",
+    "topic": "lifestyle",
+    "publisher": "深圳广电集团",
+    "page": "https://www.sztv.com.cn/",
+    "section": "local",
+    "local_lineup": true,
+    "tvg": "深圳都市"
+  },
+  {
+    "id": "suzhou-life",
+    "name": "苏州生活资讯",
+    "region": "mainland",
+    "topic": "lifestyle",
+    "publisher": "苏州广播电视总台",
+    "page": "https://www.kan0512.com/",
+    "section": "local",
+    "local_lineup": true
+  },
+  {
+    "id": "wujiang-news",
+    "name": "吴江新闻综合",
+    "region": "mainland",
+    "topic": "news",
+    "publisher": "吴江区融媒体中心",
+    "page": "https://www.wjdaily.com/video.html",
+    "section": "local",
+    "local_lineup": true,
+    "streams": [
+      "https://ctlive2.wjdaily.com/wjtv/ch1.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "hunan-jingshi",
+    "name": "湖南经视",
+    "region": "mainland",
+    "topic": "general",
+    "publisher": "芒果TV",
+    "page": "https://www.mgtv.com/live-new",
+    "section": "local",
+    "local_lineup": true,
+    "tvg": "HunanEconomy.cn"
+  },
+  {
+    "id": "hunan-entertainment",
+    "name": "湖南娱乐",
+    "region": "mainland",
+    "topic": "entertainment",
+    "publisher": "芒果TV",
+    "page": "https://www.mgtv.com/live-new?_source_=C",
+    "section": "local",
+    "local_lineup": true,
+    "tvg": "HunanEntertainment.cn"
+  },
+  {
+    "id": "hunan-film",
+    "name": "湖南电影",
+    "region": "mainland",
+    "topic": "movies",
+    "publisher": "芒果TV",
+    "page": "https://www.mgtv.com/live-new?_source_=C",
+    "section": "local",
+    "local_lineup": true,
+    "tvg": "HunanMovie.cn"
+  },
+  {
+    "id": "hunan-drama",
+    "name": "湖南电视剧",
+    "region": "mainland",
+    "topic": "movies",
+    "publisher": "芒果TV",
+    "page": "https://www.mgtv.com/live-new?_source_=C",
+    "section": "local",
+    "local_lineup": true,
+    "tvg": "HunanDrama.cn"
+  },
+  {
+    "id": "eagle-documentary",
+    "name": "金鹰纪实",
+    "region": "mainland",
+    "topic": "documentary",
+    "publisher": "芒果TV",
+    "page": "https://www.mgtv.com/live-new?_source_=C",
+    "section": "local",
+    "local_lineup": true
+  },
+  {
+    "id": "hunan-aiwan",
+    "name": "湖南爱晚",
+    "region": "mainland",
+    "topic": "lifestyle",
+    "publisher": "芒果TV",
+    "page": "https://www.mgtv.com/live-new?_source_=C",
+    "section": "local",
+    "local_lineup": true,
+    "tvg": "HunanAiwan.cn"
+  },
+  {
+    "id": "happy-fishing",
+    "name": "快乐垂钓",
+    "region": "mainland",
+    "topic": "lifestyle",
+    "publisher": "芒果TV",
+    "page": "https://www.mgtv.com/live-new?_source_=C",
+    "section": "local",
+    "local_lineup": true,
+    "tvg": "HappyFishing.cn"
+  },
+  {
+    "id": "changsha-news",
+    "name": "长沙新闻综合",
+    "region": "mainland",
+    "topic": "news",
+    "publisher": "芒果TV",
+    "page": "https://www.mgtv.com/live-new?_source_=C",
+    "section": "local",
+    "local_lineup": true
+  },
+  {
+    "id": "changsha-law",
+    "name": "长沙政法",
+    "region": "mainland",
+    "topic": "news",
+    "publisher": "芒果TV",
+    "page": "https://www.mgtv.com/live-new?_source_=C",
+    "section": "local",
+    "local_lineup": true,
+    "tvg": "ChangshaLaw.cn"
+  },
+  {
+    "id": "suzhou-4k",
+    "name": "苏州4K SBS影像长廊",
+    "region": "mainland",
+    "topic": "documentary",
+    "publisher": "苏州广播电视总台",
+    "page": "https://news.2500sz.com/doc/2026/05/12/1209935.shtml",
+    "section": "local",
+    "local_lineup": true,
+    "note": "苏州广电频道介绍。"
+  },
+  {
+    "id": "hunan-dushi",
+    "name": "湖南都市",
+    "region": "mainland",
+    "topic": "lifestyle",
+    "publisher": "芒果TV",
+    "page": "https://www.mgtv.com/live-new",
+    "section": "local",
+    "local_lineup": true
+  },
+  {
+    "id": "youman-cartoon",
+    "name": "优漫卡通",
+    "region": "mainland",
+    "topic": "family",
+    "publisher": "咪咕视频",
+    "page": "https://www.miguvideo.com/p/detail/626064703",
+    "section": "local",
+    "local_lineup": true
+  },
+  {
+    "id": "haha-cartoon",
+    "name": "哈哈炫动",
+    "region": "mainland",
+    "topic": "family",
+    "publisher": "看看新闻 / 上海广播电视台",
+    "page": "https://live.kankanews.com/huikan?id=9",
+    "section": "local",
+    "local_lineup": true,
+    "tvg": "HaHaToon.cn"
+  },
+  {
+    "id": "haoxiang-shopping",
+    "name": "好享购物",
+    "region": "mainland",
+    "topic": "lifestyle",
+    "publisher": "好享购物",
+    "page": "https://m.hao24.com/live/today.html",
+    "section": "local",
+    "local_lineup": true
+  },
+  {
+    "id": "smg-documentary",
+    "name": "新纪实",
+    "region": "mainland",
+    "topic": "documentary",
+    "publisher": "看看新闻 / 上海广播电视台",
+    "page": "https://live.kankanews.com/huikan?id=12",
+    "section": "local",
+    "local_lineup": true
+  },
+  {
+    "id": "smg-sports",
+    "name": "五星体育",
+    "region": "mainland",
+    "topic": "sports",
+    "publisher": "看看新闻 / 上海广播电视台",
+    "page": "https://live.kankanews.com/huikan?id=10",
+    "section": "local",
+    "local_lineup": true
+  },
+  {
+    "id": "tvs-news",
+    "name": "广东新闻",
+    "region": "mainland",
+    "topic": "news",
+    "publisher": "广东广播电视台",
+    "page": "https://www.gdtv.cn/TVChannelDetail/45",
+    "section": "local"
+  },
+  {
+    "id": "cetv-1",
+    "name": "中国教育1台",
+    "region": "mainland",
+    "topic": "education",
+    "publisher": "中国教育电视台",
+    "page": "https://www.centv.cn/cetv1/",
+    "section": "specialty",
+    "local_lineup": true,
+    "tvg": "CETV1.cn"
+  },
+  {
+    "id": "cetv-2",
+    "name": "中国教育2台",
+    "region": "mainland",
+    "topic": "education",
+    "publisher": "中国教育电视台",
+    "page": "https://www.centv.cn/cetv2/",
+    "section": "specialty",
+    "local_lineup": true
+  },
+  {
+    "id": "cetv-4",
+    "name": "中国教育4台",
+    "region": "mainland",
+    "topic": "education",
+    "publisher": "中国教育电视台",
+    "page": "https://www.centv.cn/cetv4/",
+    "section": "specialty",
+    "local_lineup": true
+  },
+  {
+    "id": "chc-movie-fans",
+    "name": "CHC影迷电影",
+    "region": "mainland",
+    "topic": "movies",
+    "publisher": "咪咕视频",
+    "page": "https://www.miguvideo.com/",
+    "section": "specialty",
+    "local_lineup": true,
+    "note": "播出平台入口。免费时段、登录和订阅要求由平台决定。"
+  },
+  {
+    "id": "wealth-china",
+    "name": "财富天下",
+    "region": "mainland",
+    "topic": "business",
+    "publisher": "咪咕视频",
+    "page": "https://www.miguvideo.com/",
+    "section": "specialty",
+    "local_lineup": true,
+    "note": "播出平台入口。免费时段、登录和订阅要求由平台决定。"
+  },
+  {
+    "id": "martial-arts-world",
+    "name": "武术世界",
+    "region": "mainland",
+    "topic": "sports",
+    "publisher": "咪咕视频",
+    "page": "https://www.miguvideo.com/p/detail/958475359",
+    "section": "specialty",
+    "local_lineup": true,
+    "note": "播出平台入口。免费时段、登录和订阅要求由平台决定。",
+    "tvg": "WushuWorld.cn"
+  },
+  {
+    "id": "old-stories",
+    "name": "老故事",
+    "region": "mainland",
+    "topic": "documentary",
+    "publisher": "咪咕视频",
+    "page": "https://www.miguvideo.com/p/detail/884121956",
+    "section": "specialty",
+    "local_lineup": true,
+    "note": "播出平台入口。免费时段、登录和订阅要求由平台决定。"
+  },
+  {
+    "id": "opera-theatre",
+    "name": "梨园",
+    "region": "mainland",
+    "topic": "culture",
+    "publisher": "咪咕视频",
+    "page": "https://www.miguvideo.com/p/detail/961930369",
+    "section": "specialty",
+    "local_lineup": true,
+    "note": "播出平台入口。免费时段、登录和订阅要求由平台决定。",
+    "tvg": "Liyuan.cn"
+  },
+  {
+    "id": "sihai-fishing",
+    "name": "四海钓鱼",
+    "region": "mainland",
+    "topic": "lifestyle",
+    "publisher": "咪咕视频",
+    "page": "https://www.miguvideo.com/p/detail/637444975",
+    "section": "specialty",
+    "local_lineup": true,
+    "note": "播出平台入口。免费时段、登录和订阅要求由平台决定。"
+  },
+  {
+    "id": "discovery-tour",
+    "name": "发现之旅",
+    "region": "mainland",
+    "topic": "documentary",
+    "publisher": "咪咕视频",
+    "page": "https://www.miguvideo.com/p/detail/624878970",
+    "section": "specialty",
+    "local_lineup": true,
+    "note": "播出平台入口。免费时段、登录和订阅要求由平台决定。"
+  },
+  {
+    "id": "china-specialties",
+    "name": "中华特产",
+    "region": "mainland",
+    "topic": "lifestyle",
+    "publisher": "咪咕视频",
+    "page": "https://www.miguvideo.com/p/detail/959986618",
+    "section": "specialty",
+    "local_lineup": true,
+    "note": "播出平台入口。免费时段、登录和订阅要求由平台决定。"
+  },
+  {
+    "id": "calligraphy-painting",
+    "name": "书画",
+    "region": "mainland",
+    "topic": "culture",
+    "publisher": "咪咕视频",
+    "page": "https://www.miguvideo.com/p/detail/968663920",
+    "section": "specialty",
+    "local_lineup": true,
+    "note": "播出平台入口。免费时段、登录和订阅要求由平台决定。"
+  },
+  {
+    "id": "global-travel",
+    "name": "环球旅游",
+    "region": "mainland",
+    "topic": "travel",
+    "publisher": "咪咕视频",
+    "page": "https://www.miguvideo.com/p/detail/958475356",
+    "section": "specialty",
+    "local_lineup": true,
+    "note": "播出平台入口。免费时段、登录和订阅要求由平台决定。"
+  },
+  {
+    "id": "hkstv",
+    "name": "香港卫视",
+    "region": "hmt",
+    "topic": "general",
+    "publisher": "香港卫视",
+    "page": "https://www.hkstv.tv/?do=live",
+    "streams": [
+      "https://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8"
+    ],
+    "network": "direct",
+    "section": "hmt",
+    "local_lineup": true,
+    "market": "香港",
+    "tvg": "HKSTV.hk"
+  },
+  {
+    "id": "daai1",
+    "name": "大爱一台",
+    "region": "hmt",
+    "topic": "general",
+    "publisher": "大爱电视",
+    "page": "https://www.daai.tv/channel/1",
+    "section": "hmt",
+    "local_lineup": true,
+    "market": "台湾",
+    "tvg": "DaAi1.tw",
+    "streams": [
+      "https://pulltv1.wanfudaluye.com/live/tv1.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "daai2",
+    "name": "大爱二台",
+    "region": "hmt",
+    "topic": "general",
+    "publisher": "大爱电视",
+    "page": "https://www.daai.tv/channel/1",
+    "section": "hmt",
+    "local_lineup": true,
+    "market": "台湾",
+    "tvg": "DaAi2.tw",
+    "streams": [
+      "https://pulltv2.wanfudaluye.com/live/tv2.m3u8"
+    ],
+    "network": "direct",
+    "note": "大愛電視共用頻道直播頁，選擇大愛二臺。"
+  },
+  {
+    "id": "macao-lotus",
+    "name": "澳门莲花卫视",
+    "region": "hmt",
+    "topic": "general",
+    "publisher": "澳门莲花卫视",
+    "page": "http://www.lotustv.mo/",
+    "section": "hmt",
+    "local_lineup": true,
+    "market": "澳门",
+    "tvg": "LotusTV.mo"
+  },
+  {
+    "id": "rthk31",
+    "name": "港台电视31",
+    "region": "hmt",
+    "topic": "general",
+    "publisher": "香港电台",
+    "page": "https://www.rthk.hk/tv/text?lang=eng",
+    "note": "港台电视共用观看入口。",
+    "section": "hmt",
+    "market": "香港"
+  },
+  {
+    "id": "rthk32",
+    "name": "港台电视32",
+    "region": "hmt",
+    "topic": "news",
+    "publisher": "香港电台",
+    "page": "https://www.rthk.hk/tv/text?lang=eng",
+    "note": "港台电视共用观看入口。",
+    "section": "hmt",
+    "market": "香港"
+  },
+  {
+    "id": "tdm",
+    "name": "澳视澳门",
+    "region": "hmt",
+    "topic": "general",
+    "publisher": "澳广视",
+    "page": "https://www.tdm.com.mo/zh-hant/live",
+    "section": "hmt",
+    "market": "澳门"
+  },
+  {
+    "id": "pts",
+    "name": "公视",
+    "region": "hmt",
+    "topic": "general",
+    "publisher": "公共电视文化事业基金会",
+    "page": "https://www.pts.org.tw/",
+    "section": "hmt",
+    "market": "台湾"
+  },
+  {
+    "id": "bloomberg-us",
+    "name": "Bloomberg Television US",
+    "region": "us",
+    "topic": "business",
+    "publisher": "Bloomberg",
+    "page": "https://www.bloomberg.com/tv",
+    "section": "us",
+    "local_lineup": true,
+    "note": "历史本机可用线路需要代理。上游页面可用性随网络和地区变化。",
+    "tvg": "BloombergTV.us"
+  },
+  {
+    "id": "reuters-tv",
+    "name": "Reuters TV",
+    "region": "us",
+    "topic": "news",
+    "publisher": "Reuters / Xumo Play",
+    "page": "https://play.xumo.com/live-guide/reuters",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "ReutersTV.us",
+    "streams": [
+      "https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist576P.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "cheddar-news",
+    "name": "Cheddar News",
+    "region": "us",
+    "topic": "business",
+    "publisher": "Cheddar",
+    "page": "https://www.cheddar.com/",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "XUMO_99991220",
+    "streams": [
+      "https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/918e26b3-21a2-4d90-acde-daa6fef26e9a/2.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "bon-appetit",
+    "name": "Bon Appétit",
+    "region": "us",
+    "topic": "travel",
+    "publisher": "Condé Nast",
+    "page": "https://www.bonappetit.com/",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "bonappetit.us",
+    "streams": [
+      "https://bonappetit-samsung.amagi.tv/480p-vtt/index.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "fox-livenow",
+    "name": "LiveNOW from FOX",
+    "region": "us",
+    "topic": "news",
+    "publisher": "FOX Television Stations",
+    "page": "https://www.livenowfox.com/live",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "FOXLiveNow.us",
+    "streams": [
+      "https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "nbc-now",
+    "name": "NBC News NOW",
+    "region": "us",
+    "topic": "news",
+    "publisher": "NBC News",
+    "page": "https://www.nbcnews.com/now",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "NBCNewsNOW.us"
+  },
+  {
+    "id": "cbs-news-24-7",
+    "name": "CBS News 24/7",
+    "region": "us",
+    "topic": "news",
+    "publisher": "CBS News",
+    "page": "https://www.cbsnews.com/live/",
+    "section": "us",
+    "local_lineup": true,
+    "note": "历史本机可用线路需要代理。上游页面可用性随网络和地区变化。",
+    "tvg": "CBSNews.us"
+  },
+  {
+    "id": "newsmax-2",
+    "name": "Newsmax 2",
+    "region": "us",
+    "topic": "news",
+    "publisher": "Newsmax",
+    "page": "https://ir.newsmax.com/news/news-details/2026/Newsmax-Expands-Over-the-Air-Reach-with-HC2-Broadcasting-Distribution-Agreement-for-Newsmax2/default.aspx",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "Newsmax2.us",
+    "streams": [
+      "https://amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv/playlist480P.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "weathernation",
+    "name": "WeatherNation",
+    "region": "us",
+    "topic": "news",
+    "publisher": "WeatherNation",
+    "page": "https://www.weathernationtv.com/watch-us",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "WeatherNation.us",
+    "streams": [
+      "https://d2ferbiwcx1539.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/487c9da6-f060-478c-a9dc-f88442f8dd3e/0.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "newsmax-tv",
+    "name": "Newsmax TV",
+    "region": "us",
+    "topic": "news",
+    "publisher": "Newsmax",
+    "page": "https://www.newsmaxtv.com/",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "NewsmaxTV.us",
+    "streams": [
+      "https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/1.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "nbc-5-dallas-fort-worth-news",
+    "name": "NBC 5 Dallas-Fort Worth News",
+    "region": "us",
+    "topic": "news",
+    "publisher": "NBC Local / Xumo Play",
+    "page": "https://www.nbcdfw.com/live/",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "XUMO_99951182",
+    "streams": [
+      "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/ac540701-f02e-4c80-8ad4-91b6cbed85ff/0.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "nbc-6-south-florida-news",
+    "name": "NBC 6 South Florida News",
+    "region": "us",
+    "topic": "news",
+    "publisher": "NBC Local / Xumo Play",
+    "page": "https://www.nbcmiami.com/live/",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "XUMO_99951167",
+    "streams": [
+      "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/06db7e28-5572-4161-a258-2212df814d06/0.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "nbc-4-new-york-news",
+    "name": "NBC 4 New York News",
+    "region": "us",
+    "topic": "news",
+    "publisher": "NBC Local / Xumo Play",
+    "page": "https://www.nbcnewyork.com/live/",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "XUMO_99951163",
+    "streams": [
+      "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/389bcc54-f15b-4970-97a2-2ed72385d8c9/0.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "nbc-5-chicago-news",
+    "name": "NBC 5 Chicago News",
+    "region": "us",
+    "topic": "news",
+    "publisher": "NBC Local / Xumo Play",
+    "page": "https://www.nbcchicago.com/live/",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "XUMO_99951165",
+    "streams": [
+      "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/4cd4ce56-cd96-47eb-9fb3-e26d8c819031/0.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "nbc-bay-area-news",
+    "name": "NBC Bay Area News",
+    "region": "us",
+    "topic": "news",
+    "publisher": "NBC Local / Xumo Play",
+    "page": "https://www.nbcbayarea.com/live/",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "XUMO_99951162",
+    "streams": [
+      "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/aab92ad9-25b8-4a53-9457-436a9e2fa0e6/0.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "nbc-4-washington-news",
+    "name": "NBC 4 Washington News",
+    "region": "us",
+    "topic": "news",
+    "publisher": "NBC Local / Xumo Play",
+    "page": "https://www.nbcwashington.com/live/",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "XUMO_99951181",
+    "streams": [
+      "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/477194fd-228e-4ce7-bacb-49bb4433767c/0.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "nbc-10-boston-news",
+    "name": "NBC 10 Boston News",
+    "region": "us",
+    "topic": "news",
+    "publisher": "NBC Local / Xumo Play",
+    "page": "https://www.nbcboston.com/live/",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "XUMO_99951168",
+    "streams": [
+      "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/8e9a9087-2e68-45a0-9064-cce26bdadfb5/0.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "nbc-10-philadelphia-news",
+    "name": "NBC 10 Philadelphia News",
+    "region": "us",
+    "topic": "news",
+    "publisher": "NBC Local / Xumo Play",
+    "page": "https://www.nbcphiladelphia.com/live/",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "XUMO_99951166",
+    "streams": [
+      "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/38ce9b5d-f870-4b94-aa8b-ff2db60ab814/0.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "nbc-4-los-angeles-news",
+    "name": "NBC 4 Los Angeles News",
+    "region": "us",
+    "topic": "news",
+    "publisher": "NBC Local / Xumo Play",
+    "page": "https://www.nbclosangeles.com/live/",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "XUMO_99951164",
+    "streams": [
+      "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/56cf6ca2-62a8-44bc-a3c4-8c7f0453dc61/0.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "nbc-connecticut-news",
+    "name": "NBC Connecticut News",
+    "region": "us",
+    "topic": "news",
+    "publisher": "NBC Local / Xumo Play",
+    "page": "https://www.nbcconnecticut.com/live/",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "XUMO_99951183",
+    "streams": [
+      "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/d622dbc9-bb24-4189-bf5f-abb722c1c33b/0.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "nbc-7-san-diego-news",
+    "name": "NBC 7 San Diego News",
+    "region": "us",
+    "topic": "news",
+    "publisher": "NBC Local / Xumo Play",
+    "page": "https://www.nbcsandiego.com/live/",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "XUMO_99951185",
+    "streams": [
+      "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/67e70caf-0636-4014-b055-baedbe2ed721/0.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "courttv",
+    "name": "Court TV",
+    "region": "us",
+    "topic": "news",
+    "publisher": "Court TV",
+    "page": "https://www.courttv.com/title/court-tv-live-stream-web/",
+    "section": "us",
+    "local_lineup": true,
+    "streams": [
+      "https://amg01438-ewscrippscompan-courttv-tablo-nbcc7.amagi.tv/ts-us-w2-n2/playlist/amg01438-ewscrippscompan-courttv-tablo/cb573d1f7a6c608b84c83e63cef04382e15527c30b2fdc2b68b4558561944a0ad6bfa391bf56ba3d59cc02df605c6c4c5534c31bc37a54c6dd7aa1073d75467c93face41e6a1eddaecf23d5954a14f6d09a75044f21a6910f8da6ac301a0d7036132fb006f2c52c7dd5bb94e8af2a10e19fb2e43ffac1110dc871390580389d0449e8ea20414c70ff9e0421fcd7e1c8da278f38759f9dccb5380449877d324b7a2aab8d2168436a0da4ea75a5239b7776e40261b0d095b59c9688c6b5f/166/640x360_791841/index.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "nbc-sports-now",
+    "name": "NBC Sports NOW",
+    "region": "us",
+    "topic": "sports",
+    "publisher": "NBC Sports",
+    "page": "https://www.nbcsports.com/now",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "NBCSportsNOW.us",
+    "streams": [
+      "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/d0b22578-f0ab-47aa-bc27-6f4ea1eff3bc/0.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "espn8-the-ocho",
+    "name": "ESPN8: The Ocho",
+    "region": "us",
+    "topic": "sports",
+    "publisher": "ESPN",
+    "page": "https://espnpressroom.com/feature/espn-8-the-ocho-turns-10/",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "ESPN8TheOcho.us",
+    "streams": [
+      "https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "pga-tour",
+    "name": "PGA TOUR",
+    "region": "us",
+    "topic": "sports",
+    "publisher": "PGA TOUR",
+    "page": "https://www.pgatour.com/products/fast-channels",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "PGATour.us",
+    "streams": [
+      "https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "womens-sports-network",
+    "name": "Women's Sports Network",
+    "region": "us",
+    "topic": "sports",
+    "publisher": "Women’s Sports Network",
+    "page": "https://womenssports.com/",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "WomensSportsNetwork.us",
+    "streams": [
+      "https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "outside-tv",
+    "name": "Outside TV",
+    "region": "us",
+    "topic": "sports",
+    "publisher": "Outside",
+    "page": "https://watch.outsideonline.com/",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "OutsideTV.us",
+    "streams": [
+      "https://outsidetv-firetv.amagi.tv/480p-en-cc/index.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "fox-sports-fast",
+    "name": "FOX Sports FAST",
+    "region": "us",
+    "topic": "sports",
+    "publisher": "Xumo Play",
+    "page": "https://play.xumo.com/live-guide/fox-sports",
+    "section": "us",
+    "local_lineup": true,
+    "streams": [
+      "https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports480p.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "bowling-tv",
+    "name": "Bowling TV",
+    "region": "us",
+    "topic": "sports",
+    "publisher": "Bowling TV",
+    "page": "https://www.watchbowling.tv/live",
+    "section": "us",
+    "local_lineup": true,
+    "streams": [
+      "https://bbb-bowl-streamstak.otteravision.com/bbb/bowl/bowl.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "pbs-kids",
+    "name": "PBS KIDS",
+    "region": "us",
+    "topic": "family",
+    "publisher": "PBS",
+    "page": "https://pbskids.org/videos/live-tv",
+    "streams": [
+      "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est_3.m3u8"
+    ],
+    "network": "direct",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "PBSKids.us"
+  },
+  {
+    "id": "pbs-antiques-roadshow",
+    "name": "PBS Antiques Roadshow",
+    "region": "us",
+    "topic": "culture",
+    "publisher": "PBS / Iowa PBS",
+    "page": "https://www.iowapbs.org/article/11323/public-media-fast-channels",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "XUMO_99951206",
+    "streams": [
+      "https://amg00953-pbsusa-antiroadshow-xumo-x6ud5.amagi.tv/480p-cc/index.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "nasa",
+    "name": "NASA+",
+    "region": "us",
+    "topic": "education",
+    "publisher": "NASA",
+    "page": "https://plus.nasa.gov/",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "NASAPlus.us",
+    "streams": [
+      "https://ee119c17e6ed643893ff6ae377fe0693.7wzuvg.channel-assembly.mediatailor.us-east-1.amazonaws.com/v1/channel/NASAPrime/NASAPlus/5.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "outdoor-america",
+    "name": "Outdoor America",
+    "region": "us",
+    "topic": "lifestyle",
+    "publisher": "Outdoor America",
+    "page": "https://www.outdooramerica.com/live",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "OutdoorAmerica.us",
+    "streams": [
+      "https://d1e354daam8g5r.cloudfront.net/playlist.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "nbc-today",
+    "name": "TODAY All Day",
+    "region": "us",
+    "topic": "lifestyle",
+    "publisher": "NBC News",
+    "page": "https://www.today.com/allday",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "TODAYAllDay.us",
+    "streams": [
+      "https://d37kx062o4ii0p.cloudfront.net/master.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "dateline-24-7",
+    "name": "Dateline 24/7",
+    "region": "us",
+    "topic": "documentary",
+    "publisher": "NBC News",
+    "page": "https://www.nbcnews.com/dateline",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "Dateline247.us",
+    "streams": [
+      "https://d1si3n1st4nkgb.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_samsungtvplus-xumo/ab3f49ec-a3f4-49e7-b9fe-db4dafec98e2/0.m3u8",
+      "https://dz59iptwz5rxs.cloudfront.net/live/master_1.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "the-design-network",
+    "name": "The Design Network",
+    "region": "us",
+    "topic": "lifestyle",
+    "publisher": "The Design Network",
+    "page": "https://www.tdn.tv/",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "TheDesignNetwork.us",
+    "streams": [
+      "https://d4483wsd7yl91.cloudfront.net/480p-en-webvtt/index.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "homeful",
+    "name": "Homeful",
+    "region": "us",
+    "topic": "lifestyle",
+    "publisher": "Xumo Play",
+    "page": "https://play.xumo.com/live-guide/homeful",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "XUMO_99991693",
+    "streams": [
+      "https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/2eb17dd4-c9d8-4543-a7b9-55050eb86447/2.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "cnn-originals",
+    "name": "CNN Originals",
+    "region": "us",
+    "topic": "documentary",
+    "publisher": "Xumo Play",
+    "page": "https://play.xumo.com/live-guide/cnn-originals",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "XUMO_99951387",
+    "streams": [
+      "https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/fe70e8cb-1a94-4e7c-87b5-9c235cad64f6/2.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "this-old-house",
+    "name": "This Old House",
+    "region": "us",
+    "topic": "lifestyle",
+    "publisher": "This Old House",
+    "page": "https://www.thisoldhouse.com/watch/ways-to-watch-on-the-roku-channel",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "99991293",
+    "streams": [
+      "https://live-content.xumo.com/283/content/XM0W79FVR42OKR/26093242/3.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "abc-20-20",
+    "name": "ABC 20/20",
+    "region": "us",
+    "topic": "documentary",
+    "publisher": "ABC",
+    "page": "https://abc.com/shows/2020",
+    "section": "us",
+    "local_lineup": true,
+    "streams": [
+      "https://d4bq78o8d5tf5.cloudfront.net/ABC_2020.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "nbc-lx-home",
+    "name": "NBC LX Home",
+    "region": "us",
+    "topic": "lifestyle",
+    "publisher": "NBCUniversal / Xumo Play",
+    "page": "https://www.nbcuniversal.com/article/nbcuniversal-launches-entertainment-news-spanish-language-and-sports-fast-channel-offerings",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "NBCLXHome.us",
+    "streams": [
+      "https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "the-pet-collective",
+    "name": "The Pet Collective",
+    "region": "us",
+    "topic": "lifestyle",
+    "publisher": "Xumo Play",
+    "page": "https://play.xumo.com/live-guide/the-pet-collective",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "99991174",
+    "streams": [
+      "https://live-content.xumo.com/115/content/XM0JOD2XSN0R71/22472767/master.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "top-gear",
+    "name": "Top Gear",
+    "region": "us",
+    "topic": "lifestyle",
+    "publisher": "BBC Studios / Xumo Play",
+    "page": "https://play.xumo.com/live-guide/top-gear",
+    "section": "us",
+    "local_lineup": true,
+    "streams": [
+      "https://amg00793-amg00793c5-xumo-us-2664.playouts.now.amagi.tv/bbcstudios-bbctopgear8min-all/720p-en-cc/index.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "hallmark-romance",
+    "name": "Hallmark Romance",
+    "region": "us",
+    "topic": "movies",
+    "publisher": "Hallmark Media",
+    "page": "https://www.hallmarkplus.com/",
+    "section": "us",
+    "local_lineup": true,
+    "streams": [
+      "https://crwn-nsrc.akamaized.net/hls/playlist_3.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "hallmark-christmas",
+    "name": "Hallmark Christmas",
+    "region": "us",
+    "topic": "movies",
+    "publisher": "Hallmark Media",
+    "page": "https://www.hallmarkplus.com/",
+    "section": "us",
+    "local_lineup": true,
+    "streams": [
+      "https://crwn-christmas.akamaized.net/hls/playlist_3.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "comet",
+    "name": "Comet",
+    "region": "us",
+    "topic": "movies",
+    "publisher": "Sinclair",
+    "page": "https://comettv.com/watch-live/",
+    "streams": [
+      "https://fast-channels.sinclairstoryline.com/COMET/index_3.m3u8"
+    ],
+    "network": "direct",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "Comet.us"
+  },
+  {
+    "id": "hallmark-hits",
+    "name": "Hallmark Hits",
+    "region": "us",
+    "topic": "movies",
+    "publisher": "Hallmark Media",
+    "page": "https://www.hallmarkplus.com/",
+    "section": "us",
+    "local_lineup": true,
+    "streams": [
+      "https://crwn-hits.akamaized.net/hls/playlist_3.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "cw-forever",
+    "name": "CW FOREVER",
+    "region": "us",
+    "topic": "entertainment",
+    "publisher": "The CW",
+    "page": "https://www.cwtv.com/",
+    "section": "us",
+    "local_lineup": true,
+    "streams": [
+      "https://d1sknsnbkyvie.cloudfront.net/playlist.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "cw-gold",
+    "name": "CW Gold",
+    "region": "us",
+    "topic": "entertainment",
+    "publisher": "The CW",
+    "page": "https://www.cwtv.com/",
+    "section": "us",
+    "local_lineup": true,
+    "streams": [
+      "https://d1d726ny1vain2.cloudfront.net/playlist.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "universal-action",
+    "name": "Universal Action",
+    "region": "us",
+    "topic": "movies",
+    "publisher": "Xumo Play",
+    "page": "https://play.xumo.com/live-guide/",
+    "section": "us",
+    "local_lineup": true,
+    "tvg": "99951254"
+  },
+  {
+    "id": "roar",
+    "name": "Roar",
+    "region": "us",
+    "topic": "movies",
+    "publisher": "Sinclair",
+    "page": "https://watchroar.com/",
+    "streams": [
+      "https://fast-channels.sinclairstoryline.com/TBD/index_3.m3u8"
+    ],
+    "network": "direct",
+    "section": "us",
+    "local_lineup": true
+  },
+  {
+    "id": "buzzr",
+    "name": "BUZZR",
+    "region": "us",
+    "topic": "entertainment",
+    "publisher": "Fremantle / BUZZR",
+    "page": "https://buzzrtv.com/watch",
+    "section": "us",
+    "local_lineup": true,
+    "streams": [
+      "https://buzzrota-ono.amagi.tv/playlist720p.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "et",
+    "name": "Entertainment Tonight 24/7",
+    "region": "us",
+    "topic": "entertainment",
+    "publisher": "CBS Media Ventures",
+    "page": "https://www.etonline.com/live",
+    "streams": [
+      "https://enterbcef94b.airspace-cdn.cbsivideo.com/master_1.m3u8"
+    ],
+    "network": "direct",
+    "section": "us",
+    "local_lineup": true
+  },
+  {
+    "id": "pbs",
+    "name": "PBS Live TV",
+    "region": "us",
+    "topic": "general",
+    "publisher": "PBS",
+    "page": "https://www.pbs.org/livestream/",
+    "section": "us"
+  },
+  {
+    "id": "cna",
+    "name": "CNA",
+    "region": "apac",
+    "topic": "news",
+    "publisher": "Mediacorp",
+    "page": "https://www.channelnewsasia.com/watch",
+    "streams": [
+      "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8",
+      "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8"
+    ],
+    "network": "direct",
+    "section": "apac",
+    "local_lineup": true,
+    "tvg": "CNA.sg"
+  },
+  {
+    "id": "nhk",
+    "name": "NHK World-Japan",
+    "region": "apac",
+    "topic": "news",
+    "publisher": "NHK",
+    "page": "https://www3.nhk.or.jp/nhkworld/en/live/",
+    "streams": [
+      "https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8"
+    ],
+    "network": "direct",
+    "section": "apac",
+    "local_lineup": true
+  },
+  {
+    "id": "arirang-tv",
+    "name": "Arirang TV",
+    "region": "apac",
+    "topic": "news",
+    "publisher": "Arirang",
+    "page": "https://www.arirang.com/live",
+    "section": "apac",
+    "local_lineup": true,
+    "streams": [
+      "https://amdlive-ch01-g-ctnd-com.akamaized.net/arirang_1gch/smil:arirang_1gch.smil/chunklist_b1256000_sleng.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "abc-au",
+    "name": "ABC News Australia",
+    "region": "apac",
+    "topic": "news",
+    "publisher": "Australian Broadcasting Corporation",
+    "page": "https://www.abc.net.au/news/newschannel/",
+    "streams": [
+      "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_7.m3u8"
+    ],
+    "network": "direct",
+    "section": "apac",
+    "local_lineup": true
+  },
+  {
+    "id": "bloomberg-asia",
+    "name": "Bloomberg Television Asia",
+    "region": "apac",
+    "topic": "business",
+    "publisher": "Bloomberg",
+    "page": "https://www.bloomberg.com/live/asia",
+    "section": "apac",
+    "local_lineup": true,
+    "note": "历史本机可用线路需要代理。上游页面可用性随网络和地区变化。"
+  },
+  {
+    "id": "cna-originals",
+    "name": "CNA Originals",
+    "region": "apac",
+    "topic": "documentary",
+    "publisher": "Mediacorp",
+    "page": "https://www.channelnewsasia.com/watch",
+    "section": "apac",
+    "local_lineup": true,
+    "tvg": "CNAOriginals.sg",
+    "streams": [
+      "https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "mediacorp-5",
+    "name": "Channel 5",
+    "region": "apac",
+    "topic": "general",
+    "publisher": "Mediacorp",
+    "page": "https://www.mewatch.sg/channels/Channel-5",
+    "section": "apac"
+  },
+  {
+    "id": "bbc",
+    "name": "BBC News",
+    "region": "international",
+    "topic": "news",
+    "publisher": "BBC",
+    "page": "https://help.bbc.com/hc/en-us/articles/42343579768851-Can-I-watch-the-BBC-News-channel-online-via-BBC-com-and-or-BBC-app",
+    "section": "international",
+    "local_lineup": true,
+    "tvg": "BBCNews.uk",
+    "streams": [
+      "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "france-24",
+    "name": "France 24 English",
+    "region": "international",
+    "topic": "news",
+    "publisher": "France Médias Monde",
+    "page": "https://www.france24.com/en/live",
+    "streams": [
+      "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8",
+      "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8"
+    ],
+    "network": "direct",
+    "section": "international",
+    "local_lineup": true,
+    "tvg": "France24.fr"
+  },
+  {
+    "id": "al-jazeera",
+    "name": "Al Jazeera English",
+    "region": "international",
+    "topic": "news",
+    "publisher": "Al Jazeera Media Network",
+    "page": "https://www.aljazeera.com/video/live",
+    "streams": [
+      "https://live-hls-apps-aje-fa.getaj.net/AJE/03.m3u8"
+    ],
+    "network": "direct",
+    "section": "international",
+    "local_lineup": true,
+    "tvg": "AlJazeera.qa"
+  },
+  {
+    "id": "trt-world",
+    "name": "TRT World",
+    "region": "international",
+    "topic": "news",
+    "publisher": "TRT World",
+    "page": "https://www.trtworld.com/live",
+    "section": "international",
+    "local_lineup": true,
+    "note": "历史本机可用线路需要代理。上游页面可用性随网络和地区变化。",
+    "tvg": "TRTWorld.tr"
+  },
+  {
+    "id": "sky-news",
+    "name": "Sky News",
+    "region": "international",
+    "topic": "news",
+    "publisher": "Sky News",
+    "page": "https://news.sky.com/watch-live",
+    "section": "international",
+    "local_lineup": true,
+    "tvg": "XUMO_99951223",
+    "streams": [
+      "https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/c38d369f-a87e-4b1a-aaa2-22434542ee4a/0.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "euronews",
+    "name": "Euronews English",
+    "region": "international",
+    "topic": "news",
+    "publisher": "Euronews",
+    "page": "https://www.euronews.com/live",
+    "section": "international",
+    "local_lineup": true,
+    "tvg": "EuronewsEnglish.fr",
+    "streams": [
+      "https://cdn-euronews.akamaized.net/live/eds/euronews-en/25031/euronews-en-avc1_360000=13-mp4a_143200_eng=2.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "intravel",
+    "name": "InTravel",
+    "region": "international",
+    "topic": "travel",
+    "publisher": "Rakuten TV",
+    "page": "https://www.rakuten.tv/uk/live_channels",
+    "section": "international",
+    "local_lineup": true,
+    "tvg": "InTravel.uk",
+    "streams": [
+      "https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/1080p/index.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "hells-kitchen",
+    "name": "Hell's Kitchen",
+    "region": "international",
+    "topic": "travel",
+    "publisher": "ITV / Rakuten TV",
+    "page": "https://www.itv.com/watch/hells-kitchen/2a3401",
+    "section": "international",
+    "local_lineup": true,
+    "tvg": "HellsKitchen.us",
+    "streams": [
+      "https://itv-hellskitchen-rakuten.amagi.tv/480p-vtt/index.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "tastemade-uk",
+    "name": "Tastemade (UK)",
+    "region": "international",
+    "topic": "travel",
+    "publisher": "Tastemade",
+    "page": "https://help.tastemade.com/hc/en-us/articles/14862708328205-Where-can-I-watch-Tastemade-s-streaming-channels",
+    "section": "international",
+    "local_lineup": true,
+    "tvg": "Tastemade.us",
+    "streams": [
+      "https://tastemade-tdint-rakuten.amagi.tv/480p-cc/index.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "wildearth",
+    "name": "WildEarth",
+    "region": "international",
+    "topic": "documentary",
+    "publisher": "WildEarth",
+    "page": "https://wildearth.tv/channel-playout/",
+    "section": "international",
+    "local_lineup": true,
+    "tvg": "WildEarth.za",
+    "streams": [
+      "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "history-hit",
+    "name": "History Hit",
+    "region": "international",
+    "topic": "documentary",
+    "publisher": "History Hit",
+    "page": "https://www.historyhit.com/",
+    "section": "international",
+    "local_lineup": true,
+    "streams": [
+      "https://lds-timeline-rakuten.amagi.tv/1080p-cc/index.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "naturetime",
+    "name": "NatureTime",
+    "region": "international",
+    "topic": "documentary",
+    "publisher": "Blue Ant Media",
+    "page": "https://blueantmedia.com/global-channels/",
+    "section": "international",
+    "local_lineup": true,
+    "tvg": "NatureTime.ca",
+    "streams": [
+      "https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "bbc-earth",
+    "name": "BBC Earth",
+    "region": "international",
+    "topic": "documentary",
+    "publisher": "BBC Studios / Xumo Play",
+    "page": "https://play.xumo.com/live-guide/bbc-earth",
+    "section": "international",
+    "local_lineup": true,
+    "streams": [
+      "https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "graham-norton",
+    "name": "Graham Norton",
+    "region": "international",
+    "topic": "entertainment",
+    "publisher": "ITV Studios",
+    "page": "https://www.itv.com/presscentre/presscentre/presscentre/media-releases/roku-partners-itv-studios-launch-four-new-fast-channels-including-graham-norton-show",
+    "section": "international",
+    "local_lineup": true,
+    "streams": [
+      "https://amg00654-itv-amg00654c35-rakuten-gb-7598.playouts.now.amagi.tv/playlist1080_p.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "mystery-tv",
+    "name": "Mystery TV",
+    "region": "international",
+    "topic": "movies",
+    "publisher": "Hearst Networks",
+    "page": "https://www.hearstnetworks.com/news/ae-networks-emea-launches-fast-channels-rakuten-tv",
+    "section": "international",
+    "local_lineup": true,
+    "streams": [
+      "https://aenetworks-mysterytv-rakuten.amagi.tv/1080p-vtt/index.m3u8"
+    ],
+    "network": "direct"
+  },
+  {
+    "id": "dw",
+    "name": "DW English",
+    "region": "international",
+    "topic": "news",
+    "publisher": "Deutsche Welle",
+    "page": "https://www.dw.com/en/live-tv/channel-english",
+    "section": "international"
+  }
+]

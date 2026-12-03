@@ -1,0 +1,20 @@
+name: 频道建议或播放问题
+description: 提交官方入口，或报告错台、断流与地区限制
+body:
+  - type: input
+    id: channel
+    attributes:
+      label: 频道名称
+    validations:
+      required: true
+  - type: input
+    id: official
+    attributes:
+      label: 发行方的公开入口
+  - type: textarea
+    id: details
+    attributes:
+      label: 详情
+      description: 故障请说明地区、播放器、日期和直连或代理。请勿张贴私人订阅、令牌或账户信息。
+    validations:
+      required: true
