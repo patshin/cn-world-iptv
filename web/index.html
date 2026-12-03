@@ -46,7 +46,7 @@
         <div class="signal-data">
           <div><strong>{{channels}}</strong><span>频道索引</span></div>
           <div><strong>{{m3u}}</strong><span>M3U 实测</span></div>
-          <div><strong>{{web}}</strong><span>网页入口</span></div>
+          <div><strong>{{onsite}}</strong><span>站内播放</span></div>
         </div>
         <a class="signal-foot" href="#method"><span>最近音画检测</span><time datetime="{{verified}}">{{verified}}</time><span aria-hidden="true">↗</span></a>
       </div>
@@ -71,7 +71,7 @@
     <section class="catalog" id="catalog" aria-labelledby="catalog-title">
       <div class="section-head">
         <div><p class="overline">CHANNEL INDEX</p><h2 id="catalog-title">频道目录</h2></div>
-        <p>带 M3U 标签的频道可在播放器里直接订阅。网页入口包括直播页、节目表和平台指南。</p>
+        <p>点「网页播放」或「官方播放器」可在本站观看。M3U 可导入电视应用；「去官网」打开电视台直播页、节目表或平台指南。</p>
       </div>
       <div class="filters" id="filters" hidden>
         <div class="region-buttons" role="group" aria-label="地区筛选">
@@ -86,7 +86,7 @@
           <label><span class="sr-only">搜频道或发行方</span><input id="search" type="search" placeholder="搜频道或发行方"></label>
           <label><span class="sr-only">频道分组</span><select id="section"><option value="all">所有分组</option>{{sections}}</select></label>
           <label><span class="sr-only">节目类型</span><select id="topic"><option value="all">所有节目类型</option>{{topics}}</select></label>
-          <label class="playlist-only"><input id="playlist-only" type="checkbox"> 仅 M3U</label>
+          <label class="playlist-only"><input id="playlist-only" type="checkbox"> 仅 M3U</label><label class="playlist-only" hidden><input id="onsite-only" type="checkbox"> 仅站内播放</label>
           <span class="counter" id="count" role="status">{{channels}} 个频道</span>
         </div>
       </div>

@@ -46,7 +46,7 @@ def relative(source, target):
 def link(href, label):
     return f'<a href="{escape(href)}">{escape(label)}</a>'
 
-def render_row(c, feed, en, date, network, topics, regions, permalink):
+def render_row(c, feed, en, date, network, topics, regions, permalink, player):
     name = c.get('name_en', c['name']) if en else c['name']
     subtitle = c['publisher']
     if en and name != c['name']:
@@ -64,9 +64,13 @@ def render_row(c, feed, en, date, network, topics, regions, permalink):
         mode = network if en else {'direct':'直连模式','proxy':'代理模式'}[network]
         metric = (f'<small class="line-meta">{mode} · {feed["width"]}×{feed["height"]} · '
                   f'{feed["startup"]:g} s · {date}</small>')
-    source = 'Publisher ↗' if en else '来源入口 ↗'
+    source = 'Official site ↗' if en else '去官网 ↗'
+    action = ''
+    if player:
+        label = ('Official player' if en else '官方播放器') if player[0] == 'embed' else ('Watch here' if en else '网页播放')
+        action = f'<button type="button" hidden class="watch-button" data-player="{player[0]}" data-url="{escape(player[1])}" aria-haspopup="dialog">{label}</button>'
     return f'''<li class="channel" id="{key}" data-region="{c['region']}" data-section="{c['section']}" data-topic="{c['topic']}" data-kind="{kind}">
-<div class="channel-name"><strong>{link(permalink, name)}</strong><small>{escape(subtitle)}</small></div>
+<div class="channel-name"><strong>{link(permalink, name)}</strong><small>{escape(subtitle)}</small>{action}</div>
 <span class="channel-region">{escape(regions[c['region']][en])}</span><span class="channel-topic">{escape(topics[c['topic']][en])}</span>
 <div class="channel-access"><span class="type type-{kind}">{status}</span>{metric}</div><a class="channel-link" href="{escape(c['page'])}">{source}</a></li>'''
 
@@ -85,7 +89,7 @@ def guide(key, en, sub, mirror):
         return ''.join('<p>'+line[en]+'</p>' for line in text)+'<pre><code>python3 tools/atlas.py refresh --network direct --workers 6</code></pre>'
     return ''
 
-def publish(channels, report, out, base, repo, subscription, date, sections, topics, regions, web, write):
+def publish(channels, report, out, base, repo, subscription, date, sections, topics, regions, web, write, players):
     keys = ['', *sections, *GUIDES]
     urls = ET.Element('urlset', xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
     feeds = report['feeds']
@@ -105,8 +109,8 @@ def publish(channels, report, out, base, repo, subscription, date, sections, top
             n=len(indices)
             m=sum(c['id'] in feeds for c in indices)
             label=labels.get(key,'China and world live TV' if en else '中外电视直播实测')
-            scope = (f'{n} channels · {m} in M3U · {n-m} source pages only' if en else f'收录 {n} 台 · M3U 实测 {m} 台 · 仅来源入口 {n-m} 台')
-            heading=label if m else label+(' — official viewing links' if en else ' · 官方观看入口')
+            scope = (f'{n} channels · {m} in M3U · {sum(c["id"] in players for c in indices)} with in-page playback' if en else f'收录 {n} 台 · M3U 实测 {m} 台 · 站内播放 {sum(c["id"] in players for c in indices)} 台')
+            heading=label if m or any(c['id'] in players for c in indices) else label+(' — official viewing links' if en else ' · 官方观看入口')
             title=heading+' | CN World IPTV'
             summary=f'{label}. {scope}. Playback check {date}.' if en else f'{label}。{scope}。最近音画检测 {date}。'
             lang='en' if en else 'zh-CN'
@@ -124,11 +128,11 @@ def publish(channels, report, out, base, repo, subscription, date, sections, top
                 schema['dateModified']=date
             meta+='<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace('<',r'\u003c')+'</script>'
             browse='<nav class="browse" aria-label="'+('Browse topics' if en else '分组与指南')+'">'+' '.join(link(route(k),v) for k,v in labels.items() if k!=key)+'</nav>'
-            rows='\n'.join(render_row(c,feeds.get(c['id']),en,date,report['network'],topics,regions,route(c['section'])+'#'+c['id']) for c in indices) if key not in ('verification','import-m3u') else ''
+            rows='\n'.join(render_row(c,feeds.get(c['id']),en,date,report['network'],topics,regions,route(c['section'])+'#'+c['id'],players.get(c['id'])) for c in indices) if key not in ('verification','import-m3u') else ''
             if not key:
                 def options(items):
                     return ''.join(f'<option value="{k}">{escape(v)}</option>' for k,v in items)
-                values=dict(channels=n,m3u=m,web=n-m,verified=date,title=escape(title),description=escape(summary),subscription=escape(sub),repository=escape(repo),meta=meta,browse=browse,rows=rows,
+                values=dict(channels=n,onsite=len(players),m3u=m,web=n-m,verified=date,title=escape(title),description=escape(summary),subscription=escape(sub),repository=escape(repo),meta=meta,browse=browse,rows=rows,
                             sections=options((k,labels[k]) for k in sections),topics=options((k,v[en]) for k,v in topics.items()),regions='<button type="button" data-filter="all" aria-pressed="true">All</button>'+''.join(f'<button type="button" data-filter="{k}" aria-pressed="false">{escape(v[en])}</button>' for k,v in regions.items()))
                 template=(web/('index.en.html' if en else 'index.html')).read_text()
                 page=re.sub(r'\{\{(\w+)\}\}',lambda m:str(values[m[1]]),template)
@@ -136,10 +140,13 @@ def publish(channels, report, out, base, repo, subscription, date, sections, top
                 home=link(route(''),'CN World IPTV')
                 other=link(route(key,not en),'中文' if en else 'English')
                 evidence=repo+'/blob/main/'+('tools/atlas.py' if key=='verification' else 'data/verification.json' if key=='us-news' else 'data/channels.json')
-                sources=link(evidence,'Evidence on GitHub' if en else '在 GitHub 查看依据')+' · '+link(local('verification.json'),'Playback report' if en else '实测数据')+' · '+link(sub,'M3U')
+                sources=link(evidence,'Evidence on GitHub' if en else '在 GitHub 查看依据')+' · '+link(local('verification.json'),'Playback report' if en else '实测数据')+' · '+link(local('browser-check.json'),'Browser playback checks' if en else '网页播放实测')+' · '+link(sub,'M3U')
                 body=guide(key,en,sub,local('live.m3u'))
                 legend=('Feed details show network mode, frame size, startup time and test date.' if en else '线路数据依次为网络模式、画面尺寸、起播耗时和检测日期。') if m and rows else ''
                 page=f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{escape(title)}</title><meta name="description" content="{escape(summary)}">{meta}<link rel="stylesheet" href="{local('styles.css')}"><link rel="icon" href="{local('mark.png')}"></head><body><header class="masthead wrap">{home}<nav>{other} {link(repo,'GitHub ↗')}</nav></header><main class="wrap edition"><h1>{escape(heading)}</h1><p class="scope-count">{scope} · <time>{date}</time></p><p>{INTRO[key][en]}</p>{body}<p>{sources}</p><p>{legend}</p><ul class="channel-list">{rows}</ul>{browse}</main></body></html>'''
+            if rows:
+                script = f'<script src="{local("player.js")}" defer></script>'
+                page = page.replace('</head>', script + '</head>')
             dest=out/path/'index.html'
             dest.parent.mkdir(parents=True,exist_ok=True)
             write(dest,page)

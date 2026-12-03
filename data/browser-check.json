@@ -1,0 +1,866 @@
+{
+  "checked_at": "2026-12-03T04:18:36.915Z",
+  "origin": "https://patshin.github.io",
+  "results": {
+    "abc-20-20": {
+      "frames": 0,
+      "height": 0,
+      "result": "fragParsingError",
+      "seconds": 0,
+      "stalls": 0,
+      "startup": null,
+      "url": "https://d4bq78o8d5tf5.cloudfront.net/ABC_2020.m3u8",
+      "width": 0
+    },
+    "abc-au": {
+      "frames": 1132,
+      "height": 360,
+      "result": "passed",
+      "seconds": 45.09,
+      "stalls": 0,
+      "startup": 1.46,
+      "url": "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_7.m3u8",
+      "width": 640
+    },
+    "al-jazeera": {
+      "frames": 1151,
+      "height": 480,
+      "result": "passed",
+      "seconds": 45,
+      "stalls": 0,
+      "startup": 1.04,
+      "url": "https://live-hls-apps-aje-fa.getaj.net/AJE/03.m3u8",
+      "width": 854
+    },
+    "arirang-tv": {
+      "frames": 1357,
+      "height": 540,
+      "result": "passed",
+      "seconds": 45.1,
+      "stalls": 0,
+      "startup": 2.46,
+      "url": "https://amdlive-ch01-g-ctnd-com.akamaized.net/arirang_1gch/smil:arirang_1gch.smil/chunklist_b1256000_sleng.m3u8",
+      "width": 960
+    },
+    "bbc": {
+      "frames": 2436,
+      "height": 720,
+      "result": "passed",
+      "seconds": 45.28,
+      "stalls": 0,
+      "startup": 1.78,
+      "url": "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8",
+      "width": 1280
+    },
+    "bbc-earth": {
+      "frames": 1418,
+      "height": 240,
+      "result": "passed",
+      "seconds": 45.13,
+      "stalls": 0,
+      "startup": 3.93,
+      "url": "https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8",
+      "width": 426
+    },
+    "bon-appetit": {
+      "frames": 1359,
+      "height": 480,
+      "result": "passed",
+      "seconds": 45.2,
+      "stalls": 0,
+      "startup": 2.88,
+      "url": "https://bonappetit-samsung.amagi.tv/480p-vtt/index.m3u8",
+      "width": 848
+    },
+    "bowling-tv": {
+      "frames": 1394,
+      "height": 360,
+      "result": "passed",
+      "seconds": 45.28,
+      "stalls": 0,
+      "startup": 2.77,
+      "url": "https://bbb-bowl-streamstak.otteravision.com/bbb/bowl/bowl.m3u8",
+      "width": 640
+    },
+    "buzzr": {
+      "frames": 1369,
+      "height": 720,
+      "result": "passed",
+      "seconds": 45.47,
+      "stalls": 0,
+      "startup": 3.11,
+      "url": "https://buzzrota-ono.amagi.tv/playlist720p.m3u8",
+      "width": 1517
+    },
+    "cgtn-business": {
+      "frames": 1369,
+      "height": 360,
+      "result": "passed",
+      "seconds": 45.45,
+      "stalls": 0,
+      "startup": 0.6,
+      "url": "https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8",
+      "width": 640
+    },
+    "cgtn-documentary": {
+      "frames": 1179,
+      "height": 180,
+      "result": "passed",
+      "seconds": 45.23,
+      "stalls": 1,
+      "startup": 0.74,
+      "url": "https://english-livebkali.cgtn.com/live/doccgtn.m3u8",
+      "width": 320
+    },
+    "cgtn-english": {
+      "frames": 1184,
+      "height": 180,
+      "result": "passed",
+      "seconds": 45.19,
+      "stalls": 0,
+      "startup": 0.87,
+      "url": "https://english-livebkali.cgtn.com/live/encgtn.m3u8",
+      "width": 320
+    },
+    "cheddar-news": {
+      "frames": 1391,
+      "height": 480,
+      "result": "passed",
+      "seconds": 45.22,
+      "stalls": 0,
+      "startup": 4.87,
+      "url": "https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/918e26b3-21a2-4d90-acde-daa6fef26e9a/2.m3u8",
+      "width": 854
+    },
+    "china-travel": {
+      "frames": 1365,
+      "height": 360,
+      "result": "passed",
+      "seconds": 45.33,
+      "stalls": 0,
+      "startup": 2.23,
+      "url": "https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8",
+      "width": 640
+    },
+    "cna": {
+      "frames": 1133,
+      "height": 1080,
+      "result": "passed",
+      "seconds": 45.16,
+      "stalls": 0,
+      "startup": 0.9,
+      "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8",
+      "width": 1920
+    },
+    "cna-originals": {
+      "frames": 1387,
+      "height": 240,
+      "result": "passed",
+      "seconds": 45.07,
+      "stalls": 0,
+      "startup": 2.48,
+      "url": "https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8",
+      "width": 426
+    },
+    "cnn-originals": {
+      "frames": 1387,
+      "height": 576,
+      "result": "passed",
+      "seconds": 45.09,
+      "stalls": 0,
+      "startup": 2.46,
+      "url": "https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/fe70e8cb-1a94-4e7c-87b5-9c235cad64f6/2.m3u8",
+      "width": 1024
+    },
+    "cw-forever": {
+      "frames": 1363,
+      "height": 216,
+      "result": "passed",
+      "seconds": 45.27,
+      "stalls": 0,
+      "startup": 1.27,
+      "url": "https://d1sknsnbkyvie.cloudfront.net/playlist.m3u8",
+      "width": 384
+    },
+    "cw-gold": {
+      "frames": 1359,
+      "height": 216,
+      "result": "passed",
+      "seconds": 45.15,
+      "stalls": 0,
+      "startup": 1.4,
+      "url": "https://d1d726ny1vain2.cloudfront.net/playlist.m3u8",
+      "width": 384
+    },
+    "dateline-24-7": {
+      "frames": 1360,
+      "height": 432,
+      "result": "passed",
+      "seconds": 45.15,
+      "stalls": 0,
+      "startup": 2.92,
+      "url": "https://dz59iptwz5rxs.cloudfront.net/live/master_1.m3u8",
+      "width": 768
+    },
+    "discovering-china": {
+      "frames": 1362,
+      "height": 360,
+      "result": "passed",
+      "seconds": 45.26,
+      "stalls": 0,
+      "startup": 1.8,
+      "url": "https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8",
+      "width": 640
+    },
+    "dongguan-news": {
+      "frames": 1132,
+      "height": 720,
+      "result": "passed",
+      "seconds": 45.09,
+      "stalls": 0,
+      "startup": 6,
+      "url": "https://stream.sun0769.com/dgrtv1/mp4tv1/index.m3u8",
+      "width": 1280
+    },
+    "espn8-the-ocho": {
+      "frames": 0,
+      "height": 0,
+      "result": "fragParsingError",
+      "seconds": 0,
+      "stalls": 0,
+      "startup": null,
+      "url": "https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8",
+      "width": 0
+    },
+    "et": {
+      "frames": 1388,
+      "height": 224,
+      "result": "passed",
+      "seconds": 45.13,
+      "stalls": 0,
+      "startup": 1.92,
+      "url": "https://enterbcef94b.airspace-cdn.cbsivideo.com/master_1.m3u8",
+      "width": 400
+    },
+    "euronews": {
+      "frames": 1140,
+      "height": 360,
+      "result": "passed",
+      "seconds": 45.37,
+      "stalls": 0,
+      "startup": 2.68,
+      "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-en/25031/euronews-en-avc1_360000=13-mp4a_143200_eng=2.m3u8",
+      "width": 640
+    },
+    "fox-livenow": {
+      "frames": 0,
+      "height": 0,
+      "result": "manifestLoadError",
+      "seconds": 0,
+      "stalls": 0,
+      "startup": null,
+      "url": "https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8",
+      "width": 0
+    },
+    "fox-sports-fast": {
+      "frames": 1394,
+      "height": 480,
+      "result": "passed",
+      "seconds": 45.31,
+      "stalls": 0,
+      "startup": 1.26,
+      "url": "https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports480p.m3u8",
+      "width": 854
+    },
+    "france-24": {
+      "frames": 1132,
+      "height": 1080,
+      "result": "passed",
+      "seconds": 45.06,
+      "stalls": 0,
+      "startup": 4.51,
+      "url": "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8",
+      "width": 1920
+    },
+    "gansu": {
+      "frames": 1139,
+      "height": 720,
+      "result": "passed",
+      "seconds": 45.36,
+      "stalls": 0,
+      "startup": 0.69,
+      "url": "https://live.gstv.com.cn/live/oxfhvoy.m3u8",
+      "width": 1280
+    },
+    "graham-norton": {
+      "frames": 1136,
+      "height": 1080,
+      "result": "passed",
+      "seconds": 45.27,
+      "stalls": 0,
+      "startup": 2.79,
+      "url": "https://amg00654-itv-amg00654c35-rakuten-gb-7598.playouts.now.amagi.tv/playlist1080_p.m3u8",
+      "width": 1920
+    },
+    "hallmark-christmas": {
+      "frames": 1358,
+      "height": 576,
+      "result": "passed",
+      "seconds": 45.13,
+      "stalls": 0,
+      "startup": 3.92,
+      "url": "https://crwn-christmas.akamaized.net/hls/playlist_3.m3u8",
+      "width": 1024
+    },
+    "hallmark-romance": {
+      "frames": 1357,
+      "height": 576,
+      "result": "passed",
+      "seconds": 45.1,
+      "stalls": 0,
+      "startup": 3.45,
+      "url": "https://crwn-nsrc.akamaized.net/hls/playlist_3.m3u8",
+      "width": 1024
+    },
+    "harbin-film": {
+      "frames": 1163,
+      "height": 480,
+      "result": "passed",
+      "seconds": 45.4,
+      "stalls": 0,
+      "startup": 1.19,
+      "url": "https://stream.hrbtv.net/yspd/playlist.m3u8",
+      "width": 640
+    },
+    "hebei": {
+      "frames": 1142,
+      "height": 2160,
+      "result": "passed",
+      "seconds": 45.43,
+      "stalls": 0,
+      "startup": 1.13,
+      "url": "https://event.pull.hebtv.com/live/live101.m3u8",
+      "width": 3840
+    },
+    "hells-kitchen": {
+      "frames": 1361,
+      "height": 480,
+      "result": "passed",
+      "seconds": 45.22,
+      "stalls": 0,
+      "startup": 2.34,
+      "url": "https://itv-hellskitchen-rakuten.amagi.tv/480p-vtt/index.m3u8",
+      "width": 848
+    },
+    "history-hit": {
+      "frames": 0,
+      "height": 0,
+      "result": "manifestLoadError",
+      "seconds": 0,
+      "stalls": 0,
+      "startup": null,
+      "url": "https://lds-timeline-rakuten.amagi.tv/1080p-cc/index.m3u8",
+      "width": 0
+    },
+    "homeful": {
+      "frames": 1368,
+      "height": 480,
+      "result": "passed",
+      "seconds": 45.5,
+      "stalls": 0,
+      "startup": 2.55,
+      "url": "https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/2eb17dd4-c9d8-4543-a7b9-55050eb86447/2.m3u8",
+      "width": 848
+    },
+    "hunan": {
+      "frames": 0,
+      "height": 0,
+      "result": "manifestLoadError",
+      "seconds": 0,
+      "stalls": 0,
+      "startup": null,
+      "url": "https://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+      "width": 0
+    },
+    "intravel": {
+      "frames": 1140,
+      "height": 1080,
+      "result": "passed",
+      "seconds": 45.4,
+      "stalls": 0,
+      "startup": 2.65,
+      "url": "https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/1080p/index.m3u8",
+      "width": 1920
+    },
+    "jiangsu-public-news": {
+      "frames": 1359,
+      "height": 480,
+      "result": "passed",
+      "seconds": 45.1,
+      "stalls": 0,
+      "startup": 0.98,
+      "url": "https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8",
+      "width": 720
+    },
+    "jilin": {
+      "result": "http",
+      "url": "http://stream4.jlntv.cn:80/jlwshd/playlist.m3u8"
+    },
+    "luoyang-culture": {
+      "frames": 1134,
+      "height": 1080,
+      "result": "passed",
+      "seconds": 45.14,
+      "stalls": 0,
+      "startup": 0.45,
+      "url": "https://live.lytv.com.cn/live/LYTV3.m3u8",
+      "width": 1920
+    },
+    "luoyang-news": {
+      "frames": 1138,
+      "height": 1080,
+      "result": "passed",
+      "seconds": 45.31,
+      "stalls": 0,
+      "startup": 0.78,
+      "url": "https://live.lytv.com.cn/live/LYTV1.m3u8",
+      "width": 1920
+    },
+    "mystery-tv": {
+      "frames": 1140,
+      "height": 1080,
+      "result": "passed",
+      "seconds": 45.42,
+      "stalls": 0,
+      "startup": 2.67,
+      "url": "https://aenetworks-mysterytv-rakuten.amagi.tv/1080p-vtt/index.m3u8",
+      "width": 1920
+    },
+    "nasa": {
+      "frames": 0,
+      "height": 0,
+      "result": "fragLoadError",
+      "seconds": 0,
+      "stalls": 0,
+      "startup": null,
+      "url": "https://ee119c17e6ed643893ff6ae377fe0693.7wzuvg.channel-assembly.mediatailor.us-east-1.amazonaws.com/v1/channel/NASAPrime/NASAPlus/5.m3u8",
+      "width": 0
+    },
+    "naturetime": {
+      "frames": 1131,
+      "height": 360,
+      "result": "passed",
+      "seconds": 45.06,
+      "stalls": 0,
+      "startup": 3.5,
+      "url": "https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8",
+      "width": 640
+    },
+    "nbc-10-boston-news": {
+      "frames": 1364,
+      "height": 432,
+      "result": "passed",
+      "seconds": 45.3,
+      "stalls": 0,
+      "startup": 2.78,
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/8e9a9087-2e68-45a0-9064-cce26bdadfb5/0.m3u8",
+      "width": 768
+    },
+    "nbc-10-philadelphia-news": {
+      "frames": 1363,
+      "height": 432,
+      "result": "passed",
+      "seconds": 45.26,
+      "stalls": 0,
+      "startup": 2.32,
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/38ce9b5d-f870-4b94-aa8b-ff2db60ab814/0.m3u8",
+      "width": 768
+    },
+    "nbc-4-los-angeles-news": {
+      "frames": 1367,
+      "height": 432,
+      "result": "passed",
+      "seconds": 45.35,
+      "stalls": 0,
+      "startup": 2.73,
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/56cf6ca2-62a8-44bc-a3c4-8c7f0453dc61/0.m3u8",
+      "width": 768
+    },
+    "nbc-4-new-york-news": {
+      "frames": 1359,
+      "height": 432,
+      "result": "passed",
+      "seconds": 45.16,
+      "stalls": 0,
+      "startup": 2.94,
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/389bcc54-f15b-4970-97a2-2ed72385d8c9/0.m3u8",
+      "width": 768
+    },
+    "nbc-4-washington-news": {
+      "frames": 1365,
+      "height": 432,
+      "result": "passed",
+      "seconds": 45.27,
+      "stalls": 0,
+      "startup": 2.81,
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/477194fd-228e-4ce7-bacb-49bb4433767c/0.m3u8",
+      "width": 768
+    },
+    "nbc-5-chicago-news": {
+      "frames": 1364,
+      "height": 432,
+      "result": "passed",
+      "seconds": 45.33,
+      "stalls": 0,
+      "startup": 2.75,
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/4cd4ce56-cd96-47eb-9fb3-e26d8c819031/0.m3u8",
+      "width": 768
+    },
+    "nbc-5-dallas-fort-worth-news": {
+      "frames": 1357,
+      "height": 432,
+      "result": "passed",
+      "seconds": 45.06,
+      "stalls": 0,
+      "startup": 3.04,
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/ac540701-f02e-4c80-8ad4-91b6cbed85ff/0.m3u8",
+      "width": 768
+    },
+    "nbc-6-south-florida-news": {
+      "frames": 1363,
+      "height": 432,
+      "result": "passed",
+      "seconds": 45.24,
+      "stalls": 0,
+      "startup": 2.86,
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/06db7e28-5572-4161-a258-2212df814d06/0.m3u8",
+      "width": 768
+    },
+    "nbc-7-san-diego-news": {
+      "frames": 1367,
+      "height": 432,
+      "result": "passed",
+      "seconds": 45.37,
+      "stalls": 0,
+      "startup": 2.7,
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/67e70caf-0636-4014-b055-baedbe2ed721/0.m3u8",
+      "width": 768
+    },
+    "nbc-bay-area-news": {
+      "frames": 1363,
+      "height": 432,
+      "result": "passed",
+      "seconds": 45.27,
+      "stalls": 0,
+      "startup": 2.82,
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/aab92ad9-25b8-4a53-9457-436a9e2fa0e6/0.m3u8",
+      "width": 768
+    },
+    "nbc-connecticut-news": {
+      "frames": 1361,
+      "height": 432,
+      "result": "passed",
+      "seconds": 45.15,
+      "stalls": 0,
+      "startup": 2.91,
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/d622dbc9-bb24-4189-bf5f-abb722c1c33b/0.m3u8",
+      "width": 768
+    },
+    "nbc-lx-home": {
+      "frames": 1366,
+      "height": 1080,
+      "result": "passed",
+      "seconds": 45.33,
+      "stalls": 0,
+      "startup": 3.21,
+      "url": "https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8",
+      "width": 1920
+    },
+    "nbc-sports-now": {
+      "frames": 1362,
+      "height": 432,
+      "result": "passed",
+      "seconds": 45.22,
+      "stalls": 0,
+      "startup": 2.86,
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/d0b22578-f0ab-47aa-bc27-6f4ea1eff3bc/0.m3u8",
+      "width": 768
+    },
+    "nbc-today": {
+      "frames": 1368,
+      "height": 240,
+      "result": "passed",
+      "seconds": 45.4,
+      "stalls": 0,
+      "startup": 2.15,
+      "url": "https://d37kx062o4ii0p.cloudfront.net/master.m3u8",
+      "width": 426
+    },
+    "neimenggu": {
+      "frames": 1133,
+      "height": 1080,
+      "result": "passed",
+      "seconds": 45.2,
+      "stalls": 0,
+      "startup": 1.39,
+      "url": "https://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+      "width": 1920
+    },
+    "newsmax-2": {
+      "frames": 1391,
+      "height": 480,
+      "result": "passed",
+      "seconds": 45.19,
+      "stalls": 0,
+      "startup": 2.91,
+      "url": "https://amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv/playlist480P.m3u8",
+      "width": 854
+    },
+    "newsmax-tv": {
+      "frames": 1397,
+      "height": 360,
+      "result": "passed",
+      "seconds": 45.43,
+      "stalls": 0,
+      "startup": 1.66,
+      "url": "https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/1.m3u8",
+      "width": 640
+    },
+    "nhk": {
+      "frames": 1369,
+      "height": 720,
+      "result": "passed",
+      "seconds": 45.49,
+      "stalls": 0,
+      "startup": 2.08,
+      "url": "https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8",
+      "width": 1280
+    },
+    "outdoor-america": {
+      "frames": 1356,
+      "height": 216,
+      "result": "passed",
+      "seconds": 45.05,
+      "stalls": 0,
+      "startup": 1.5,
+      "url": "https://d1e354daam8g5r.cloudfront.net/playlist.m3u8",
+      "width": 384
+    },
+    "outside-tv": {
+      "frames": 1362,
+      "height": 480,
+      "result": "passed",
+      "seconds": 45.23,
+      "stalls": 0,
+      "startup": 2.82,
+      "url": "https://outsidetv-firetv.amagi.tv/480p-en-cc/index.m3u8",
+      "width": 848
+    },
+    "pbs-antiques-roadshow": {
+      "frames": 1361,
+      "height": 480,
+      "result": "passed",
+      "seconds": 45.2,
+      "stalls": 0,
+      "startup": 2.87,
+      "url": "https://amg00953-pbsusa-antiroadshow-xumo-x6ud5.amagi.tv/480p-cc/index.m3u8",
+      "width": 848
+    },
+    "pga-tour": {
+      "frames": 1356,
+      "height": 216,
+      "result": "passed",
+      "seconds": 45.05,
+      "stalls": 0,
+      "startup": 1.02,
+      "url": "https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8",
+      "width": 384
+    },
+    "reuters-tv": {
+      "frames": 1387,
+      "height": 576,
+      "result": "passed",
+      "seconds": 45.09,
+      "stalls": 0,
+      "startup": 2.99,
+      "url": "https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist576P.m3u8",
+      "width": 1024
+    },
+    "shaanxi": {
+      "result": "http",
+      "url": "http://by4.nty.tv189.cn/live/tm-yssxws-4000k.m3u8"
+    },
+    "shandong-education": {
+      "frames": 0,
+      "height": 0,
+      "result": "manifestLoadError",
+      "seconds": 0,
+      "stalls": 0,
+      "startup": null,
+      "url": "https://livewai.sdetv.com.cn/live/da4ebbb91ee8468db5a9d230a535391f_transios/playlist.m3u8",
+      "width": 0
+    },
+    "shanghai": {
+      "result": "http",
+      "url": "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8"
+    },
+    "sky-news": {
+      "frames": 1361,
+      "height": 432,
+      "result": "passed",
+      "seconds": 45.17,
+      "stalls": 0,
+      "startup": 2.38,
+      "url": "https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/c38d369f-a87e-4b1a-aaa2-22434542ee4a/0.m3u8",
+      "width": 768
+    },
+    "tastemade-uk": {
+      "frames": 1361,
+      "height": 480,
+      "result": "passed",
+      "seconds": 45.24,
+      "stalls": 0,
+      "startup": 2.82,
+      "url": "https://tastemade-tdint-rakuten.amagi.tv/480p-cc/index.m3u8",
+      "width": 848
+    },
+    "the-design-network": {
+      "frames": 1426,
+      "height": 480,
+      "result": "passed",
+      "seconds": 45.42,
+      "stalls": 0,
+      "startup": 1.62,
+      "url": "https://d4483wsd7yl91.cloudfront.net/480p-en-webvtt/index.m3u8",
+      "width": 848
+    },
+    "the-pet-collective": {
+      "frames": 1359,
+      "height": 144,
+      "result": "passed",
+      "seconds": 45.15,
+      "stalls": 0,
+      "startup": 0.91,
+      "url": "https://live-content.xumo.com/115/content/XM0JOD2XSN0R71/22472767/master.m3u8",
+      "width": 256
+    },
+    "this-old-house": {
+      "frames": 1366,
+      "height": 540,
+      "result": "passed",
+      "seconds": 45.41,
+      "stalls": 0,
+      "startup": 1.13,
+      "url": "https://live-content.xumo.com/283/content/XM0W79FVR42OKR/26093242/3.m3u8",
+      "width": 960
+    },
+    "top-gear": {
+      "frames": 1421,
+      "height": 720,
+      "result": "passed",
+      "seconds": 45.25,
+      "stalls": 0,
+      "startup": 3.31,
+      "url": "https://amg00793-amg00793c5-xumo-us-2664.playouts.now.amagi.tv/bbcstudios-bbctopgear8min-all/720p-en-cc/index.m3u8",
+      "width": 1280
+    },
+    "weathernation": {
+      "frames": 1363,
+      "height": 720,
+      "result": "passed",
+      "seconds": 45.27,
+      "stalls": 0,
+      "startup": 3.33,
+      "url": "https://d2ferbiwcx1539.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/487c9da6-f060-478c-a9dc-f88442f8dd3e/0.m3u8",
+      "width": 1280
+    },
+    "wildearth": {
+      "frames": 1388,
+      "height": 360,
+      "result": "passed",
+      "seconds": 45.12,
+      "stalls": 0,
+      "startup": 1.43,
+      "url": "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8",
+      "width": 640
+    },
+    "womens-sports-network": {
+      "frames": 1389,
+      "height": 360,
+      "result": "passed",
+      "seconds": 45.12,
+      "stalls": 0,
+      "startup": 2.95,
+      "url": "https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8",
+      "width": 640
+    },
+    "wujiang-news": {
+      "frames": 1175,
+      "height": 720,
+      "result": "passed",
+      "seconds": 45.22,
+      "stalls": 0,
+      "startup": 0.86,
+      "url": "https://ctlive2.wjdaily.com/wjtv/ch1.m3u8",
+      "width": 1280
+    },
+    "yanbian": {
+      "frames": 1155,
+      "height": 1080,
+      "result": "passed",
+      "seconds": 45.06,
+      "stalls": 0,
+      "startup": 1.03,
+      "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
+      "width": 1920
+    },
+    "zhejiang": {
+      "result": "http",
+      "url": "http://ali-xwl.cztv.com/live/channel4k2160p.m3u8"
+    }
+  },
+  "method": "Chrome via hls.js 1.5.18, muted playback, one continuous played range of at least 45 seconds with decoded video frames. This uses the browser’s current network.",
+  "embeds": {
+    "macao-lotus": {
+      "url": "https://cloud.quklive.com/cloud/a/embed/1793853943346050",
+      "source": "http://www.lotustv.mo/",
+      "result": "passed",
+      "seconds": 49.96,
+      "frames": 1255,
+      "width": 1920
+    },
+    "cbs-news-24-7": {
+      "source": "https://www.cbsnews.com/live/",
+      "result": "publisher_denied_embedding"
+    },
+    "daai1": {
+      "source": "https://www.daai.tv/channel/1",
+      "url": "https://www.youtube.com/embed/pM-1ytfQhos",
+      "result": "sign_in_required_in_test_browser",
+      "alternate_test": {
+        "url": "https://www.youtube.com/embed/oV_i3Hsl_zg",
+        "result": "region_restricted"
+      }
+    },
+    "dw": {
+      "source": "https://www.dw.com/en/live-tv/channel-english",
+      "url": "https://www.youtube.com/embed/LuKwFajn37U",
+      "result": "sign_in_required_in_test_browser"
+    },
+    "nbc-now": {
+      "source": "https://www.nbcnews.com/now",
+      "url": "https://www.youtube.com/embed/ZYmuT63cguU",
+      "result": "sign_in_required_in_test_browser"
+    },
+    "trt-world": {
+      "source": "https://www.trtworld.com/live",
+      "url": "https://www.youtube.com/embed/inJSphFFhaw",
+      "result": "sign_in_required_in_test_browser"
+    },
+    "daai2": {
+      "source": "https://www.daai.tv/channel/1",
+      "url": "https://www.youtube.com/embed/QDxRJP-wfeI",
+      "result": "sign_in_required_in_test_browser"
+    }
+  }
+}

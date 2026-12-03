@@ -27,6 +27,13 @@ def check():
     report = json.loads((DOCS / 'verification.json').read_text())
     channels = catalog['channels']
     selected = set(report['feeds'])
+    browser = json.loads((DOCS / 'browser-check.json').read_text())
+    players = {c['id']: c['browser_player'] for c in channels if 'browser_player' in c}
+    for key, mode in players.items():
+        record = browser['results' if mode == 'hls' else 'embeds'][key]
+        assert record['result'] == 'passed' and record['seconds'] >= 45 and record['frames'] > 0
+        if mode == 'hls':
+            assert record['url'] == report['feeds'][key]['url']
     assert catalog['checked_at'] == report['checked_at']
     assert {c['id'] for c in channels if c['watch'] == 'm3u'} == selected
     for name in ['live.m3u', 'by-genre.m3u']:
@@ -55,6 +62,16 @@ def check():
         else:
             expected = {c['id'] for c in channels}
         assert {a['id'] for a in nodes} == expected
+        actions = [a for a in page.elements('button') if 'data-player' in a]
+        expected_actions = {(players[k], browser['results' if players[k] == 'hls' else 'embeds'][k]['url'])
+                            for k in expected if k in players}
+        assert {(a['data-player'], a['data-url']) for a in actions} == expected_actions
+        assert all(a['data-url'].startswith('https://') for a in actions)
+        publisher_links = [a for a in page.elements('a') if a.get('class') == 'channel-link']
+        assert len(publisher_links) == len(expected)
+        for script in page.elements('script'):
+            if 'src' in script:
+                assert (path.parent / script['src']).is_file()
     sitemap = ElementTree.parse(DOCS / 'sitemap.xml')
     assert {e.text for e in sitemap.findall('.//{*}loc')} == set(pages) and len(pages) == 24
     for url, page in pages.items():

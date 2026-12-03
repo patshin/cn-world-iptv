@@ -235,15 +235,33 @@ def build(channels, report, destination, base, repository, subscription):
     public_url(repository)
     if subscription:
         public_url(subscription)
+    browser = read_json(DATA / 'browser-check.json')
+    players = {}
+    for key, feed in feeds.items():
+        rec = browser['results'].get(key, {})
+        if (rec.get('url') == feed['url'] and feed['url'].startswith('https://')
+                and rec.get('result') == 'passed' and rec['seconds'] >= 45 and rec['frames'] > 0):
+            players[key] = ('hls', feed['url'])
+    for c in channels:
+        embed = browser['embeds'].get(c['id'], {})
+        if (embed.get('result') == 'passed' and embed['source'] == c['page']
+                and embed['seconds'] >= 45 and embed['frames'] > 0):
+            public_url(embed['url'])
+            if not embed['url'].startswith('https://'):
+                raise ValueError('Official embeds require HTTPS')
+            players[c['id']] = ('embed', embed['url'])
     public_channels = []
     for c in channels:
         public = {k: v for k, v in c.items() if k not in ('streams', 'network')}
         public['watch'] = 'm3u' if c['id'] in feeds else 'web'
         if c['id'] in feeds:
             public['verification'] = {k: v for k, v in feeds[c['id']].items() if k != 'url'}
+        if c['id'] in players:
+            public['browser_player'] = players[c['id']][0]
         public_channels.append(public)
     publish_edition(channels, report, destination, base, repository, subscription, date,
-                    SECTIONS, TOPICS, REGIONS, web, atomic_text)
+                    SECTIONS, TOPICS, REGIONS, web, atomic_text, players)
+    atomic_text(destination / 'browser-check.json', encoded(browser))
     atomic_text(destination / 'live.m3u', m3u(channels, feeds, SECTIONS, 'section'))
     atomic_text(destination / 'by-genre.m3u', m3u(channels, feeds, {k: v[0] for k, v in TOPICS.items()}, 'topic'))
     atomic_text(destination / 'verification.json', encoded(report))
@@ -258,9 +276,10 @@ def build(channels, report, destination, base, repository, subscription):
         for lang, name in [('zh', 'README.md'), ('en', 'README.en.md')]:
             template = (web / f'readme.{lang}.md').read_text(encoding='utf-8')
             atomic_text(ROOT / name, re.sub(r'\{\{(\w+)\}\}', lambda m: str(readme_values[m[1]]), template))
-    for asset in ('styles.css', 'app.js', 'mark.png'):
+    for asset in ('styles.css', 'app.js', 'player.js', 'mark.png'):
         if (web / asset).exists():
             shutil.copyfile(web / asset, destination / asset)
+    shutil.copytree(web / 'vendor', destination / 'vendor', dirs_exist_ok=True)
     cover = ROOT / 'assets' / 'cover.png'
     if cover.exists():
         shutil.copyfile(cover, destination / 'cover.png')

@@ -407,7 +407,8 @@
         "fps": 25.0,
         "audio_samples": 2030592,
         "frames": 1150
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "cgtn-business",
@@ -429,7 +430,8 @@
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "cgtn-english",
@@ -453,7 +455,8 @@
         "fps": 25.0,
         "audio_samples": 2030592,
         "frames": 1150
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "china-travel",
@@ -475,7 +478,8 @@
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "discovering-china",
@@ -498,7 +502,8 @@
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "zhejiang",
@@ -544,7 +549,8 @@
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1146
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "shanghai",
@@ -590,7 +596,8 @@
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1149
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "heilongjiang",
@@ -678,7 +685,8 @@
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1148
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "shaanxi",
@@ -1176,7 +1184,8 @@
         "fps": 25.0,
         "audio_samples": 2030592,
         "frames": 1146
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "greater-bay-international",
@@ -1273,7 +1282,8 @@
         "fps": 30.0,
         "audio_samples": 2209792,
         "frames": 1380
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "suzhou",
@@ -1349,7 +1359,8 @@
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1150
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "luoyang-culture",
@@ -1373,7 +1384,8 @@
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1150
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "harbin-news",
@@ -1409,7 +1421,8 @@
         "fps": 25.0,
         "audio_samples": 2204672,
         "frames": 1149
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "guangzhou-general",
@@ -1496,7 +1509,8 @@
         "fps": 25.0,
         "audio_samples": 1472512,
         "frames": 1150
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "chongqing-news",
@@ -1556,7 +1570,8 @@
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1181
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "hunan-jingshi",
@@ -2006,7 +2021,8 @@
       "market": "澳门",
       "tvg": "LotusTV.mo",
       "name_en": "Macao Lotus",
-      "watch": "web"
+      "watch": "web",
+      "browser_player": "embed"
     },
     {
       "id": "rthk31",
@@ -2096,7 +2112,8 @@
         "fps": 29.97,
         "audio_samples": 2208768,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "cheddar-news",
@@ -2119,7 +2136,8 @@
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "bon-appetit",
@@ -2141,7 +2159,8 @@
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "fox-livenow",
@@ -2215,7 +2234,8 @@
         "fps": 29.97,
         "audio_samples": 2208768,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "weathernation",
@@ -2238,7 +2258,8 @@
         "fps": 30.0,
         "audio_samples": 2209792,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "newsmax-tv",
@@ -2261,7 +2282,8 @@
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "nbc-5-dallas-fort-worth-news",
@@ -2284,7 +2306,8 @@
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "nbc-6-south-florida-news",
@@ -2307,7 +2330,8 @@
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "nbc-4-new-york-news",
@@ -2330,7 +2354,8 @@
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "nbc-5-chicago-news",
@@ -2353,7 +2378,8 @@
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "nbc-bay-area-news",
@@ -2376,7 +2402,8 @@
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "nbc-4-washington-news",
@@ -2399,7 +2426,8 @@
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "nbc-10-boston-news",
@@ -2422,7 +2450,8 @@
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "nbc-10-philadelphia-news",
@@ -2445,7 +2474,8 @@
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "nbc-4-los-angeles-news",
@@ -2468,7 +2498,8 @@
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "nbc-connecticut-news",
@@ -2491,7 +2522,8 @@
         "fps": 30.0,
         "audio_samples": 2209792,
         "frames": 1380
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "nbc-7-san-diego-news",
@@ -2514,7 +2546,8 @@
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "courttv",
@@ -2549,7 +2582,8 @@
         "fps": 30.0,
         "audio_samples": 2209792,
         "frames": 1380
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "espn8-the-ocho",
@@ -2593,7 +2627,8 @@
         "fps": 29.97,
         "audio_samples": 2208768,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "womens-sports-network",
@@ -2615,7 +2650,8 @@
         "fps": 29.97,
         "audio_samples": 2208768,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "outside-tv",
@@ -2637,7 +2673,8 @@
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "fox-sports-fast",
@@ -2658,7 +2695,8 @@
         "fps": 29.97,
         "audio_samples": 2208768,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "bowling-tv",
@@ -2679,7 +2717,8 @@
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "pbs-kids",
@@ -2713,7 +2752,8 @@
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "nasa",
@@ -2757,7 +2797,8 @@
         "fps": 29.97,
         "audio_samples": 2208768,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "nbc-today",
@@ -2779,7 +2820,8 @@
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "dateline-24-7",
@@ -2801,7 +2843,8 @@
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "the-design-network",
@@ -2823,7 +2866,8 @@
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "homeful",
@@ -2845,7 +2889,8 @@
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "cnn-originals",
@@ -2867,7 +2912,8 @@
         "fps": 29.97,
         "audio_samples": 2208768,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "this-old-house",
@@ -2889,7 +2935,8 @@
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "abc-20-20",
@@ -2932,7 +2979,8 @@
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "the-pet-collective",
@@ -2954,7 +3002,8 @@
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "top-gear",
@@ -2975,7 +3024,8 @@
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "hallmark-romance",
@@ -2996,7 +3046,8 @@
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "hallmark-christmas",
@@ -3017,7 +3068,8 @@
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "comet",
@@ -3061,7 +3113,8 @@
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "cw-gold",
@@ -3082,7 +3135,8 @@
         "fps": 29.97,
         "audio_samples": 2208768,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "universal-action",
@@ -3126,7 +3180,8 @@
         "fps": 30.0,
         "audio_samples": 2209792,
         "frames": 1380
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "et",
@@ -3147,7 +3202,8 @@
         "fps": 29.97,
         "audio_samples": 2208768,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "pbs",
@@ -3180,7 +3236,8 @@
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1150
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "nhk",
@@ -3202,7 +3259,8 @@
         "fps": 29.97,
         "audio_samples": 2208768,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "arirang-tv",
@@ -3223,7 +3281,8 @@
         "fps": 29.97,
         "audio_samples": 2030592,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "abc-au",
@@ -3245,7 +3304,8 @@
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1150
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "bloomberg-asia",
@@ -3281,7 +3341,8 @@
         "fps": 29.97,
         "audio_samples": 2208768,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "mediacorp-5",
@@ -3313,7 +3374,8 @@
         "fps": 50.0,
         "audio_samples": 2209792,
         "frames": 2300
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "france-24",
@@ -3335,7 +3397,8 @@
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1150
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "al-jazeera",
@@ -3357,7 +3420,8 @@
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1150
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "trt-world",
@@ -3393,7 +3457,8 @@
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "euronews",
@@ -3415,7 +3480,8 @@
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1150
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "intravel",
@@ -3437,7 +3503,8 @@
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1149
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "hells-kitchen",
@@ -3459,7 +3526,8 @@
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "tastemade-uk",
@@ -3481,7 +3549,8 @@
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "wildearth",
@@ -3503,7 +3572,8 @@
         "fps": 29.97,
         "audio_samples": 2208768,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "history-hit",
@@ -3546,7 +3616,8 @@
         "fps": 25.0,
         "audio_samples": 2208768,
         "frames": 1150
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "bbc-earth",
@@ -3567,7 +3638,8 @@
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "graham-norton",
@@ -3588,7 +3660,8 @@
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1150
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "mystery-tv",
@@ -3609,7 +3682,8 @@
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1150
-      }
+      },
+      "browser_player": "hls"
     },
     {
       "id": "dw",

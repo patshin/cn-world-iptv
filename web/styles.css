@@ -171,3 +171,18 @@ h1 span { color: var(--accent); }
   .edition .channel .line-meta { display:block; }
   .edition .channel-access { flex-direction:column; align-items:flex-start; max-width:10rem; }
 }
+
+.watch-button { display:block; margin:.35rem 0; padding:.3rem .55rem; background:var(--ink); color:var(--paper); border:0; border-radius:2px; font:600 .85rem/1.4 var(--font-text); cursor:pointer; }
+.watch-button:hover { background:var(--accent-dark); }
+.watch-button[hidden], .playlist-only[hidden] { display:none; }
+.live-dialog { width:min(48rem,94vw); max-height:94dvh; padding:0; border:1px solid var(--line); background:var(--paper); color:var(--ink); }
+.live-dialog::backdrop { background:rgba(20,19,17,.82); }
+.live-dialog header,.live-dialog footer,.live-dialog p { padding:.8rem 1rem; }
+.live-dialog header { display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+.live-dialog h2 { font-size:clamp(1.2rem,3vw,1.65rem); margin:0; }
+.live-dialog button { padding:.4rem .8rem; cursor:pointer; }
+.live-dialog p { margin:0; }
+.live-dialog p:empty,.live-screen:empty { display:none; }
+.live-screen { aspect-ratio:16/9; background:#10100e; }
+.live-screen video,.live-screen iframe { width:100%;height:100%;border:0;display:block; }
+.channel-name .watch-button { justify-self:start; }
