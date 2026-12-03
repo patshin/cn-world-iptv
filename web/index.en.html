@@ -1,18 +1,46 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{title}}</title><meta name="description" content="{{description}}">{{meta}}
-<link rel="icon" href="../mark.png"><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{title}}</title><meta name="description" content="{{description}}">{{meta}}
+  <link rel="icon" href="../mark.png"><link rel="stylesheet" href="../styles.css">
+  <script src="../app.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#catalog">Skip to channels</a>
-<header class="masthead wrap"><a class="wordmark" href="./"><img src="../mark.png" width="25" height="25" alt="">CN WORLD IPTV</a><nav aria-label="Main navigation"><a href="#catalog">Channels</a><a href="../" lang="zh-CN">中文</a><a href="{{repository}}">GitHub ↗</a></nav></header>
-<main class="wrap"><section class="hero"><div><p class="overline">LIVE TV DIRECTORY</p><h1>TV from China<br>&amp; the world<span>.</span></h1><p class="lede">Find a broadcaster, check the playback evidence, and add verified channels to your IPTV player.</p><div class="hero-actions"><a class="button primary" href="#use">Get the playlist ↓</a><a class="button secondary" href="#catalog">Browse channels</a></div></div>
-<div class="signal"><div class="signal-top">CN WORLD IPTV <span>M3U / HLS</span></div><div class="scope" aria-hidden="true"><div class="scope-window window-three"></div><div class="scope-window window-two"></div><div class="scope-window window-one"></div><div class="beam"></div></div><div class="signal-data"><div><strong>{{channels}}</strong><span>Listed channels</span></div><div><strong>{{m3u}}</strong><span>Tested in M3U</span></div><div><strong>{{onsite}}</strong><span>Watch on site</span></div></div><a class="signal-foot" href="guides/verification/">Last playback check <time>{{verified}}</time></a></div></section>
-<section class="subscribe" id="use"><div><h2>Add the playlist to your player</h2><p>Use a player that accepts remote M3U playlists and HLS streams.</p><p class="subscribe-alternatives"><a href="../live.m3u" download>Download M3U</a><a href="../by-genre.m3u" download>Group by genre</a></p></div><div class="copy-area"><div class="copy-bar"><input id="subscription" aria-label="Playlist URL" value="{{subscription}}" readonly><button id="copy-link" hidden>Copy URL</button></div><span class="copy-status" id="copy-status" role="status"></span></div></section>
-{{browse}}
-<section class="catalog" id="catalog"><div class="section-head"><h2>Channel directory</h2><p>Select Watch here or Official player to watch on this site. M3U feeds can also be opened in a TV app. Official sites may offer a live player, schedule or viewing guide.</p></div>
-<div class="filters" id="filters" hidden><div class="region-buttons" role="group" aria-label="Filter by region">{{regions}}</div><div class="search-row"><input id="search" type="search" placeholder="Channel or broadcaster" aria-label="Search channels"><select id="section" aria-label="Channel group"><option value="all">All groups</option>{{sections}}</select><select id="topic" aria-label="Genre"><option value="all">All genres</option>{{topics}}</select><label><input type="checkbox" id="playlist-only"> M3U only</label><label class="playlist-only" hidden><input id="onsite-only" type="checkbox"> Watch on site</label><span id="count" role="status">{{channels}} channels</span></div></div>
-<ul id="channels" class="channel-list">{{rows}}</ul><div id="empty" hidden>No matching channels. <button id="reset">Clear filters</button></div></section></main>
-<footer class="footer wrap"><a href="{{repository}}">Project on GitHub ↗</a><a href="../verification.json">Playback data</a><a href="../catalog.json">Channel data</a></footer></body></html>
+<header class="masthead wrap">
+  <span class="brand"><img src="../mark.png" width="28" height="28" alt="">CN World IPTV</span>
+  <nav aria-label="Site navigation">
+    <details class="group-menu"><summary>Browse</summary>{{browse}}</details>
+    <details class="subscription" id="use"><summary>Get M3U</summary>
+      <div class="subscribe-panel">
+        <label for="subscription">Playlist URL</label>
+        <div class="copy-bar"><input id="subscription" value="{{subscription}}" readonly><button id="copy-link" type="button" hidden>Copy</button></div>
+        <span id="copy-status" role="status"></span>
+        <div class="download-links"><a href="../live.m3u" download>Download by region</a><a href="../by-genre.m3u" download>Download by genre</a><a href="guides/import-m3u/">Import guide</a></div>
+      </div>
+    </details>
+    <a href="../" lang="zh-CN">中文</a>
+  </nav>
+</header>
+<main class="wrap" id="catalog">
+  <div class="directory-title"><div><h1>TV channels</h1>
+    <p class="scope-count">{{channels}} channels · {{onsite}} playable here</p></div>
+    <a class="date" href="guides/verification/">Last tested <time>{{verified}}</time></a></div>
+  <div class="filters" id="filters" hidden>
+    <div class="search-row">
+      <label class="search-field"><span aria-hidden="true"></span><input id="search" type="search" aria-label="Search channels or broadcasters" placeholder="Search channels or broadcasters"></label>
+      <select id="region" aria-label="Region"><option value="all">All regions</option>{{regions}}</select>
+      <select id="section" aria-label="Channel group"><option value="all">All groups</option>{{sections}}</select>
+      <select id="topic" aria-label="Genre"><option value="all">All genres</option>{{topics}}</select>
+    </div>
+    <div class="filter-line"><label hidden><input id="onsite-only" type="checkbox"> Watch on site</label>
+      <label><input id="playlist-only" type="checkbox"> M3U only</label>
+      <span id="count" role="status"></span></div>
+  </div>
+  <div class="list-head" aria-hidden="true"><span>Channel / broadcaster</span><span>Region / genre</span><span>Playlist</span><span>Watch</span></div>
+  <ul class="channel-list" id="channels" aria-label="Channel directory">{{rows}}</ul>
+  <div class="empty" id="empty" hidden>No matching channels. <button id="reset" type="button">Clear filters</button></div>
+</main>
+<footer class="footer wrap" id="method"><a href="{{repository}}">GitHub ↗</a><a href="../catalog.json">Channel data</a><a href="../browser-check.json">Browser tests</a><a href="../verification.json">Playlist tests</a></footer>
+</body></html>

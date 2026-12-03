@@ -62,13 +62,14 @@ def check():
         else:
             expected = {c['id'] for c in channels}
         assert {a['id'] for a in nodes} == expected
-        actions = [a for a in page.elements('button') if 'data-player' in a]
+        actions = [a for a in page.elements('a') if 'data-player' in a]
         expected_actions = {(players[k], browser['results' if players[k] == 'hls' else 'embeds'][k]['url'])
                             for k in expected if k in players}
         assert {(a['data-player'], a['data-url']) for a in actions} == expected_actions
         assert all(a['data-url'].startswith('https://') for a in actions)
         publisher_links = [a for a in page.elements('a') if a.get('class') == 'channel-link']
         assert len(publisher_links) == len(expected)
+        assert [a['href'] for a in publisher_links] == [next(c['page'] for c in channels if c['id'] == node['id']) for node in nodes]
         for script in page.elements('script'):
             if 'src' in script:
                 assert (path.parent / script['src']).is_file()

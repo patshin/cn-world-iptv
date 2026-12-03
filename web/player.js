@@ -1,6 +1,6 @@
 (() => {
-  const buttons = document.querySelectorAll('button[data-player]');
-  if (!buttons.length || typeof HTMLDialogElement === 'undefined') return;
+  const links = document.querySelectorAll('a[data-player]');
+  if (!links.length || typeof HTMLDialogElement === 'undefined') return;
   const en = document.documentElement.lang === 'en';
   const text = (zh, english) => en ? english : zh;
   const library = new URL('vendor/hls-1.5.18.min.js', document.currentScript.src);
@@ -26,7 +26,7 @@
   const status = dialog.querySelector('[role="status"]');
   const source = dialog.querySelector('.official-link');
   close.textContent = text('关闭', 'Close');
-  source.textContent = text('打开电视台或发行方页面 ↗', 'Open the publisher’s page ↗');
+  source.textContent = text('去官网 ↗', 'Official site ↗');
   source.target = '_blank';
   source.rel = 'noopener';
   let hls, timer, opener, generation = 0;
@@ -53,7 +53,7 @@
     const row = button.closest('.channel');
     const name = row.querySelector('strong').textContent;
     dialog.querySelector('h2').textContent = name;
-    source.href = row.querySelector('.channel-link').href;
+    source.href = button.dataset.source;
     dialog.showModal();
     if (button.dataset.player === 'embed') {
       const frame = document.createElement('iframe');
@@ -63,7 +63,7 @@
       frame.referrerPolicy = 'strict-origin-when-cross-origin';
       frame.src = button.dataset.url;
       screen.append(frame);
-      status.textContent = text('点官方播放器内的播放键。若提示地区限制或无法加载，可打开来源页。', 'Press play in the official player. If access is restricted or the player stays blank, open the publisher’s page.');
+      status.textContent = text('点击播放器开始观看。', 'Press play to watch.');
       return;
     }
     const video = document.createElement('video');
@@ -110,9 +110,18 @@
     }
   }
 
-  for (const button of buttons) {
-    button.hidden = false;
+  for (const link of links) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'channel-link watch-button';
+    Object.assign(button.dataset, link.dataset, { source: link.href });
+    button.setAttribute('aria-haspopup', 'dialog');
+    button.setAttribute('aria-label', link.dataset.label + ' · ' + link.querySelector('strong').textContent);
+    button.append(...link.childNodes);
+    button.querySelector('.row-action i').textContent = '▶';
+    button.querySelector('.row-action span').textContent = link.dataset.label;
     button.addEventListener('click', () => openPlayer(button));
+    link.replaceWith(button);
   }
   const filter = document.querySelector('#onsite-only');
   if (filter) filter.closest('label').hidden = false;

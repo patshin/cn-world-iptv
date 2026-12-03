@@ -1,116 +1,46 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{title}}</title>
-  <meta name="description" content="{{description}}">
-  <meta name="theme-color" content="#f5f1e7">
-  <link rel="icon" href="mark.png" type="image/png">
-  {{meta}}
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{title}}</title><meta name="description" content="{{description}}">{{meta}}
+  <link rel="icon" href="mark.png"><link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#catalog">跳到频道目录</a>
-  <header class="masthead wrap">
-    <a class="wordmark" href="./"><img src="mark.png" width="25" height="25" alt=""><span>CN WORLD IPTV</span></a>
-    <nav aria-label="站点导航">
-      <a href="#catalog">频道</a>
-      <a href="en/" lang="en">English</a>
-      <a class="repo" href="{{repository}}">GitHub ↗</a>
-    </nav>
-  </header>
-
-  <main class="wrap">
-    <section class="hero" aria-labelledby="title">
-      <div class="hero-copy">
-        <p class="overline"><span class="signal-dot"></span> 公开电视直播索引 <span class="sep"></span> IPTV / M3U</p>
-        <h1 id="title">中外电视<br>直播实测<span>。</span></h1>
-        <p class="lede">从央视和省级卫视，到港澳台、美国和国际频道。可订阅的线路，先过 45 秒音画解码。</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#use">获取 M3U 订阅 <span aria-hidden="true">↓</span></a>
-          <a class="button secondary" href="#catalog">浏览频道 <span aria-hidden="true">↴</span></a>
-        </div>
+<a class="skip" href="#catalog">跳到频道</a>
+<header class="masthead wrap">
+  <span class="brand"><img src="mark.png" width="28" height="28" alt="">CN World IPTV</span>
+  <nav aria-label="站点导航">
+    <details class="group-menu"><summary>分组</summary>{{browse}}</details>
+    <details class="subscription" id="use"><summary>M3U 订阅</summary>
+      <div class="subscribe-panel">
+        <label for="subscription">播放器订阅地址</label>
+        <div class="copy-bar"><input id="subscription" value="{{subscription}}" readonly><button id="copy-link" type="button" hidden>复制</button></div>
+        <span id="copy-status" role="status"></span>
+        <div class="download-links"><a href="live.m3u" download>按地区下载</a><a href="by-genre.m3u" download>按类型下载</a><a href="guides/import-m3u/">导入指南</a></div>
       </div>
-
-      <div class="signal" aria-label="信号图旁列出当前目录和订阅规模">
-        <div class="signal-top"><span>CN WORLD IPTV</span><span><span class="signal-dot"></span> M3U / HLS</span></div>
-        <div class="scope" aria-hidden="true">
-          <div class="scope-window window-three"></div>
-          <div class="scope-window window-two"></div>
-          <div class="scope-window window-one"></div>
-          <div class="beam"></div>
-          <div class="scope-pin a"></div><div class="scope-pin b"></div><div class="scope-pin c"></div>
-        </div>
-        <div class="signal-data">
-          <div><strong>{{channels}}</strong><span>频道索引</span></div>
-          <div><strong>{{m3u}}</strong><span>M3U 实测</span></div>
-          <div><strong>{{onsite}}</strong><span>站内播放</span></div>
-        </div>
-        <a class="signal-foot" href="#method"><span>最近音画检测</span><time datetime="{{verified}}">{{verified}}</time><span aria-hidden="true">↗</span></a>
-      </div>
-    </section>
-
-    <section class="subscribe" id="use" aria-labelledby="use-title">
-      <div>
-        <h2 id="use-title">把订阅地址粘贴到播放器</h2>
-        <p>支持远程 M3U 和 HLS 的播放器均可导入，包括电视盒子和手机上的 IPTV 应用。</p>
-        <p class="subscribe-alternatives"><a href="live.m3u" download>下载 M3U 文件 ↓</a><a href="by-genre.m3u" download>按节目类型分组 ↓</a></p>
-      </div>
-      <div class="copy-area">
-        <div class="copy-bar">
-          <input id="subscription" aria-label="M3U 订阅地址" value="{{subscription}}" readonly>
-          <button type="button" id="copy-link" hidden>复制链接 <span aria-hidden="true">↗</span></button>
-        </div>
-        <span class="copy-status" id="copy-status" role="status"></span>
-      </div>
-    </section>
-
-    {{browse}}
-    <section class="catalog" id="catalog" aria-labelledby="catalog-title">
-      <div class="section-head">
-        <div><p class="overline">CHANNEL INDEX</p><h2 id="catalog-title">频道目录</h2></div>
-        <p>点「网页播放」或「官方播放器」可在本站观看。M3U 可导入电视应用；「去官网」打开电视台直播页、节目表或平台指南。</p>
-      </div>
-      <div class="filters" id="filters" hidden>
-        <div class="region-buttons" role="group" aria-label="地区筛选">
-          <button type="button" data-filter="all" aria-pressed="true">全部</button>
-          <button type="button" data-filter="mainland" aria-pressed="false">中国大陆</button>
-          <button type="button" data-filter="hmt" aria-pressed="false">港澳台</button>
-          <button type="button" data-filter="us" aria-pressed="false">美国</button>
-          <button type="button" data-filter="apac" aria-pressed="false">亚太</button>
-          <button type="button" data-filter="international" aria-pressed="false">国际</button>
-        </div>
-        <div class="search-row">
-          <label><span class="sr-only">搜频道或发行方</span><input id="search" type="search" placeholder="搜频道或发行方"></label>
-          <label><span class="sr-only">频道分组</span><select id="section"><option value="all">所有分组</option>{{sections}}</select></label>
-          <label><span class="sr-only">节目类型</span><select id="topic"><option value="all">所有节目类型</option>{{topics}}</select></label>
-          <label class="playlist-only"><input id="playlist-only" type="checkbox"> 仅 M3U</label><label class="playlist-only" hidden><input id="onsite-only" type="checkbox"> 仅站内播放</label>
-          <span class="counter" id="count" role="status">{{channels}} 个频道</span>
-        </div>
-      </div>
-      <div class="table-head" aria-hidden="true"><span>频道 / 发行方</span><span>地区</span><span>分类</span><span>观看方式</span><span>来源</span></div>
-      <ul class="channel-list" id="channels" aria-label="频道目录">
-        {{rows}}
-      </ul>
-      <div class="empty" id="empty" hidden>没有符合条件的频道。<button type="button" id="reset">重置筛选</button></div>
-    </section>
-
-    <section class="method" id="method" aria-labelledby="method-title">
-      <div><p class="overline">PLAYBACK CHECK</p><h2 id="method-title">我们怎么测</h2></div>
-      <div>
-        <p>同一网络下用 FFmpeg 解码至少 45 秒，确认视频帧和音频样本，并记录首个解码进度、分辨率和最长进度间隔。检测日期与结果可下载。赛事时段、地区和线路变化会影响实际播放。</p>
-        <a href="verification.json">解码结果 JSON ↗</a>
-        <a href="catalog.json">频道目录 JSON ↗</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer wrap">
-    <a class="wordmark" href="./"><img src="mark.png" width="25" height="25" alt=""><span>CN WORLD IPTV</span></a>
-    <p>节目由各电视台和发行方提供。项目发布导航与订阅文件。</p>
-    <a class="repo" href="{{repository}}">GitHub ↗</a>
-  </footer>
-</body>
-</html>
+    </details>
+    <a href="en/" lang="en">English</a>
+  </nav>
+</header>
+<main class="wrap" id="catalog">
+  <div class="directory-title"><div><h1>电视频道</h1>
+    <p class="scope-count">共 {{channels}} 个频道 · {{onsite}} 个可在网页播放</p></div>
+    <a class="date" href="guides/verification/">最近实测 <time>{{verified}}</time></a></div>
+  <div class="filters" id="filters" hidden>
+    <div class="search-row">
+      <label class="search-field"><span aria-hidden="true"></span><input id="search" type="search" aria-label="搜索频道或电视台" placeholder="搜索频道或电视台"></label>
+      <select id="region" aria-label="地区"><option value="all">所有地区</option>{{regions}}</select>
+      <select id="section" aria-label="频道分组"><option value="all">所有分组</option>{{sections}}</select>
+      <select id="topic" aria-label="节目类型"><option value="all">所有类型</option>{{topics}}</select>
+    </div>
+    <div class="filter-line"><label hidden><input id="onsite-only" type="checkbox"> 仅站内播放</label>
+      <label><input id="playlist-only" type="checkbox"> 仅 M3U</label>
+      <span id="count" role="status"></span></div>
+  </div>
+  <div class="list-head" aria-hidden="true"><span>频道 / 电视台</span><span>地区 / 类型</span><span>订阅</span><span>观看</span></div>
+  <ul class="channel-list" id="channels" aria-label="频道目录">{{rows}}</ul>
+  <div class="empty" id="empty" hidden>没有找到频道。 <button id="reset" type="button">清除筛选</button></div>
+</main>
+<footer class="footer wrap" id="method"><a href="{{repository}}">GitHub ↗</a><a href="catalog.json">频道数据</a><a href="browser-check.json">网页实播记录</a><a href="verification.json">订阅实测记录</a></footer>
+</body></html>

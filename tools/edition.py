@@ -11,27 +11,6 @@ SECTIONS_EN = dict(cctv='CCTV and CGTN', provincial='Chinese provincial satellit
 GUIDES = {'us-news': ('美国英语新闻', 'US news in English'),
           'import-m3u': ('如何导入 M3U 订阅', 'Import an M3U playlist'),
           'verification': ('如何验证直播源', 'How playback is verified')}
-INTRO = {
- 'cctv': ('按台号查找体育、纪录、新闻频道及 CGTN。央视的不同频道各有自己的观看入口和实测状态。',
-          'Look up a CCTV channel by number or find a CGTN service. Each entry identifies its viewing source and whether it qualified for the public playlist.'),
- 'provincial': ('可按台名查找湖南卫视、东方卫视、浙江卫视等。下方列出首个解码进度及画面尺寸，便于选择线路。',
-                'Find Hunan TV, Dragon TV from Shanghai and other provincial broadcasters. Compare measured startup times and video sizes for the feeds that passed.'),
- 'local': ('按城市或台名查找苏州、吴江、湖南、广东等地的频道。有些电视台通过自家应用提供直播。',
-           'Look up local broadcasters in Suzhou, Wujiang, Hunan, Guangdong and other areas. Some stations direct viewers to their own apps.'),
- 'specialty': ('教育、电影、文化与专业频道按播出平台列出。免费时段、账号和订阅要求以发行方说明为准。',
-               'Find education, film, arts and specialist channels by distributor. Check the provider for free viewing windows, login and subscription requirements.'),
- 'hmt': ('从港台电视、澳视澳门和台湾公视等入口查找对应频道。共用观看页可能需要手动选台。',
-         'Find RTHK, TDM and Taiwan Public Television Service among the broadcaster links below. Shared players may ask you to choose a channel.'),
- 'us': ('查找美国新闻、体育、娱乐与地方新闻。频道名称会区分 NBC Sports NOW 等免费流媒体服务与相关电视品牌。',
-        'Browse US news, sports and entertainment, including local news feeds. Use the full service name to distinguish streaming channels such as NBC Sports NOW from related networks.'),
- 'apac': ('本组包含新加坡 CNA、日本 NHK World-Japan、韩国 Arirang TV 及澳大利亚新闻频道。',
-          'Find services from Singapore, Japan, South Korea and Australia, including CNA and NHK World-Japan.'),
- 'international': ('查找跨国新闻、纪录片、美食和旅游节目。可从每台的来源页核对地区限制。',
-                   'Explore international news, documentaries, food and travel. Follow the publisher link to check availability in your region.'),
- 'us-news': ('按频道语言筛选美国新闻和财经频道，同时列出地方新闻与全国性服务。',
-             'Compare English-language US news and business services, including national outlets and local NBC newsrooms.'),
- 'import-m3u': ('电视、手机和电脑都可以使用支持远程 M3U 与 HLS 的播放器。', 'Use a TV, phone or desktop player that supports remote M3U playlists and HLS.'),
- 'verification': ('查看每条入选线路的测量依据，并在自己的网络上重跑检测。','Read the measurements behind each selected feed and repeat the check on your own network.')}
 def path_for(key, en):
     prefix = 'en/' if en else ''
     if not key:
@@ -46,33 +25,36 @@ def relative(source, target):
 def link(href, label):
     return f'<a href="{escape(href)}">{escape(label)}</a>'
 
-def render_row(c, feed, en, date, network, topics, regions, permalink, player):
+def render_row(c, feed, en, date, network, topics, regions, player, detailed):
     name = c.get('name_en', c['name']) if en else c['name']
-    subtitle = c['publisher']
-    if en and name != c['name']:
-        subtitle = c['name'] + ' · ' + subtitle
-    note = c.get('note_en' if en else 'note')
-    if note:
-        subtitle += ' · ' + note
-    if c.get('language') == 'en':
-        subtitle += ' · ' + ('English audio' if en else '英语节目')
     key = c['id']
+    info = [c['publisher']]
+    if en and name != c['name']:
+        info.append(c['name'])
+    region = regions[c['region']][en]
+    topic = topics[c['topic']][en]
     kind = 'm3u' if feed else 'web'
-    status = 'M3U' if feed else ('Source page' if en else '网页入口')
-    metric = ''
-    if feed:
-        mode = network if en else {'direct':'直连模式','proxy':'代理模式'}[network]
-        metric = (f'<small class="line-meta">{mode} · {feed["width"]}×{feed["height"]} · '
-                  f'{feed["startup"]:g} s · {date}</small>')
-    source = 'Official site ↗' if en else '去官网 ↗'
-    action = ''
+    detail = ''
+    if detailed:
+        note = c.get('note_en' if en else 'note')
+        if note:
+            info.append(note)
+        if feed:
+            mode = network if en else {'direct': '直连', 'proxy': '代理'}[network]
+            startup = f'{feed["startup"]:g} s to start' if en else f'{feed["startup"]:g} 秒起播'
+            detail = f'<small class="measurement">M3U · {mode} · {feed["width"]}×{feed["height"]} · {startup} · {date}</small>'
+    mobile_format = '<span class="mobile-format"> · M3U</span>' if feed and not detailed else ''
+    source = 'Official site' if en else '去官网'
+    config = ''
     if player:
-        label = ('Official player' if en else '官方播放器') if player[0] == 'embed' else ('Watch here' if en else '网页播放')
-        action = f'<button type="button" hidden class="watch-button" data-player="{player[0]}" data-url="{escape(player[1])}" aria-haspopup="dialog">{label}</button>'
+        play_label = ('Official player' if en else '官方播放') if player[0] == 'embed' else ('Play' if en else '播放')
+        config = f' data-player="{player[0]}" data-url="{escape(player[1])}" data-label="{play_label}"'
     return f'''<li class="channel" id="{key}" data-region="{c['region']}" data-section="{c['section']}" data-topic="{c['topic']}" data-kind="{kind}">
-<div class="channel-name"><strong>{link(permalink, name)}</strong><small>{escape(subtitle)}</small>{action}</div>
-<span class="channel-region">{escape(regions[c['region']][en])}</span><span class="channel-topic">{escape(topics[c['topic']][en])}</span>
-<div class="channel-access"><span class="type type-{kind}">{status}</span>{metric}</div><a class="channel-link" href="{escape(c['page'])}">{source}</a></li>'''
+<a class="channel-link" href="{escape(c['page'])}"{config} aria-label="{escape(name)} · {source}">
+<span class="channel-name"><strong>{escape(name)}</strong><small>{escape(' · '.join(info))}{mobile_format}</small>{detail}</span>
+<span class="channel-category">{escape(region)} <span>· {escape(topic)}</span></span>
+<span class="channel-format">{'M3U' if feed else '—'}</span>
+<span class="row-action"><i aria-hidden="true">↗</i><span>{source}</span></span></a></li>'''
 
 def guide(key, en, sub, mirror):
     if key == 'import-m3u':
@@ -106,6 +88,8 @@ def publish(channels, report, out, base, repo, subscription, date, sections, top
                 indices = [c for c in channels if c['section']==key]
             elif key=='us-news':
                 indices = [c for c in channels if c['section']=='us' and c['topic'] in ('news','business') and c.get('language')=='en']
+            if not key:
+                indices = sorted(indices, key=lambda c: c['id'] not in players)
             n=len(indices)
             m=sum(c['id'] in feeds for c in indices)
             label=labels.get(key,'China and world live TV' if en else '中外电视直播实测')
@@ -128,22 +112,25 @@ def publish(channels, report, out, base, repo, subscription, date, sections, top
                 schema['dateModified']=date
             meta+='<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace('<',r'\u003c')+'</script>'
             browse='<nav class="browse" aria-label="'+('Browse topics' if en else '分组与指南')+'">'+' '.join(link(route(k),v) for k,v in labels.items() if k!=key)+'</nav>'
-            rows='\n'.join(render_row(c,feeds.get(c['id']),en,date,report['network'],topics,regions,route(c['section'])+'#'+c['id'],players.get(c['id'])) for c in indices) if key not in ('verification','import-m3u') else ''
+            rows='\n'.join(render_row(c,feeds.get(c['id']),en,date,report['network'],topics,regions,players.get(c['id']),bool(key)) for c in indices) if key not in ('verification','import-m3u') else ''
             if not key:
                 def options(items):
                     return ''.join(f'<option value="{k}">{escape(v)}</option>' for k,v in items)
                 values=dict(channels=n,onsite=len(players),m3u=m,web=n-m,verified=date,title=escape(title),description=escape(summary),subscription=escape(sub),repository=escape(repo),meta=meta,browse=browse,rows=rows,
-                            sections=options((k,labels[k]) for k in sections),topics=options((k,v[en]) for k,v in topics.items()),regions='<button type="button" data-filter="all" aria-pressed="true">All</button>'+''.join(f'<button type="button" data-filter="{k}" aria-pressed="false">{escape(v[en])}</button>' for k,v in regions.items()))
+                            sections=options((k,labels[k]) for k in sections),topics=options((k,v[en]) for k,v in topics.items()),regions=options((k,v[en]) for k,v in regions.items()))
                 template=(web/('index.en.html' if en else 'index.html')).read_text()
                 page=re.sub(r'\{\{(\w+)\}\}',lambda m:str(values[m[1]]),template)
             else:
-                home=link(route(''),'CN World IPTV')
                 other=link(route(key,not en),'中文' if en else 'English')
                 evidence=repo+'/blob/main/'+('tools/atlas.py' if key=='verification' else 'data/verification.json' if key=='us-news' else 'data/channels.json')
                 sources=link(evidence,'Evidence on GitHub' if en else '在 GitHub 查看依据')+' · '+link(local('verification.json'),'Playback report' if en else '实测数据')+' · '+link(local('browser-check.json'),'Browser playback checks' if en else '网页播放实测')+' · '+link(sub,'M3U')
                 body=guide(key,en,sub,local('live.m3u'))
-                legend=('Feed details show network mode, frame size, startup time and test date.' if en else '线路数据依次为网络模式、画面尺寸、起播耗时和检测日期。') if m and rows else ''
-                page=f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{escape(title)}</title><meta name="description" content="{escape(summary)}">{meta}<link rel="stylesheet" href="{local('styles.css')}"><link rel="icon" href="{local('mark.png')}"></head><body><header class="masthead wrap">{home}<nav>{other} {link(repo,'GitHub ↗')}</nav></header><main class="wrap edition"><h1>{escape(heading)}</h1><p class="scope-count">{scope} · <time>{date}</time></p><p>{INTRO[key][en]}</p>{body}<p>{sources}</p><p>{legend}</p><ul class="channel-list">{rows}</ul>{browse}</main></body></html>'''
+                content = f'<ul class="channel-list">{rows}</ul>' if rows else body
+                navigation = 'All channels' if en else '全部频道'
+                page_scope = f'<p class="scope-count">{scope} · <time>{date}</time></p>' if rows else ''
+                page=f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{escape(title)}</title><meta name="description" content="{escape(summary)}">{meta}<link rel="stylesheet" href="{local('styles.css')}"><link rel="icon" href="{local('mark.png')}"></head><body>
+<header class="masthead wrap"><a class="brand" href="{route('')}"><img src="{local('mark.png')}" alt="" width="28" height="28">CN World IPTV</a><nav>{other} {link(repo,'GitHub ↗')}</nav></header>
+<main class="wrap edition"><a class="back" href="{route('')}">← {navigation}</a><h1>{escape(label)}</h1>{page_scope}{content}<p class="resources">{sources}</p>{browse}</main></body></html>'''
             if rows:
                 script = f'<script src="{local("player.js")}" defer></script>'
                 page = page.replace('</head>', script + '</head>')

@@ -2,7 +2,7 @@
 
 Which TV channels can you add to a player today, and which ones have a broadcaster viewing page? Browse Chinese and international television with dated audio and video measurements for every feed in the public M3U.
 
-Select **Watch here** or **Official player** in the directory for in-page playback. Each channel also links to its publisher. [Browser playback checks](docs/browser-check.json)
+Select a channel name to watch. **Play** and **Official player** open a player in the directory. **Official site** opens the broadcaster’s website. [Browser playback checks](docs/browser-check.json)
 
 ```text
 https://raw.githubusercontent.com/patshin/cn-world-iptv/main/docs/live.m3u

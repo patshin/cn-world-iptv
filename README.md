@@ -2,7 +2,7 @@
 
 查一台电视有没有可订阅的公开线路、上次什么时候测过，以及去哪里看电视台的官方说明。把下方 M3U 粘贴到支持远程播放列表和 HLS 的播放器即可订阅。
 
-频道目录中的「网页播放」和「官方播放器」可直接在站内观看。「去官网」打开电视台或发行方的页面。[浏览器实播记录](docs/browser-check.json)
+点频道名称即可观看。行末的「播放」或「官方播放」会打开站内播放器，「去官网」会打开电视台或发行方网站。[浏览器实播记录](docs/browser-check.json)
 
 ```text
 https://raw.githubusercontent.com/patshin/cn-world-iptv/main/docs/live.m3u
