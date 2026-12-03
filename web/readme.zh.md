@@ -1,0 +1,33 @@
+# 中外电视直播实测 · CN World IPTV
+
+查一台电视有没有可订阅的公开线路、上次什么时候测过，以及去哪里看电视台的官方说明。把下方 M3U 粘贴到支持远程播放列表和 HLS 的播放器即可订阅。
+
+```text
+{{subscription}}
+```
+
+[按地区找台]({{home}}) · [国内卫视]({{home}}channels/provincial/) · [央视与 CGTN]({{home}}channels/cctv/) · [美国英语新闻]({{home}}guides/us-news/) · [English](README.en.md)
+
+**{{date}} 音画检测**。目录收录 {{count}} 台，公开订阅中有 {{passed}} 台，另有 {{web}} 台提供来源入口。FFmpeg 检查了 {{tested}} 条候选线路，每条入选线路通过至少 {{seconds}} 秒音画解码。[逐台实测记录](docs/verification.json)可核对网络模式、起播耗时和解码时长。
+
+[播放器导入指南]({{home}}guides/import-m3u/) · [按节目类型订阅]({{home}}by-genre.m3u) · [Pages 备用订阅]({{home}}live.m3u) · [检测方法]({{home}}guides/verification/) · [部署自己的副本](#部署与更新)
+
+[![中外电视直播实测频道目录](assets/cover.png)]({{home}})
+
+## 部署与更新
+
+仓库的 `docs/` 是完整静态站。Fork 后在 **Settings → Pages** 里选择 **Deploy from a branch**，分支选 `main`、目录选 `/docs`。其他静态托管也可以直接发布此目录。Python 3.10+ 用于构建，FFmpeg 用于重新检测。
+
+```bash
+python3 tools/atlas.py check
+python3 tools/atlas.py build --output docs \
+  --base-url https://YOUR-ACCOUNT.github.io/YOUR-REPO/ \
+  --repository-url https://github.com/YOUR-ACCOUNT/YOUR-REPO \
+  --subscription-url https://raw.githubusercontent.com/YOUR-ACCOUNT/YOUR-REPO/main/docs/live.m3u
+```
+
+在目标网络上运行 `python3 tools/atlas.py refresh --network direct --workers 6`，再构建并提交。FFmpeg 可以用 `--ffmpeg /path/to/ffmpeg` 指定。整批线路均未通过时，工具保留上一份验证结果。直连模式仅清理 FFmpeg 的代理环境变量，系统 VPN、网关和透明代理另由部署者确认。
+
+[提交来源或报告断流](CONTRIBUTING.md) · [MIT 代码许可](LICENSE)
+
+项目发布订阅索引、数据和工具。节目及品牌由对应的权利方管理。

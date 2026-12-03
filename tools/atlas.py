@@ -3,7 +3,6 @@
 import argparse
 import concurrent.futures
 import datetime as dt
-import html
 import json
 import os
 from pathlib import Path
@@ -14,7 +13,7 @@ import subprocess
 import tempfile
 import time
 from urllib.parse import urlsplit
-from xml.sax.saxutils import escape as xml_escape
+from edition import publish as publish_edition
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
@@ -222,38 +221,12 @@ def m3u(channels, feeds, groups, group_key):
     return '\n'.join(lines) + '\n'
 
 
-def row(channel, feed):
-    safe = html.escape
-    region, _ = REGIONS[channel['region']]
-    topic, _ = TOPICS[channel['topic']]
-    publisher = safe(channel['publisher'])
-    title = safe(channel['name'])
-    href = safe(channel['page'], quote=True)
-    note = channel.get('note')
-    subtitle = f'{publisher} · {safe(note)}' if note else publisher
-    label = safe(channel.get('market', region))
-    timing = ''
-    if feed:
-        timing = f'<span class="line-meta">{feed["height"]}p · {feed["startup"]:g} 秒</span>'
-    badge = 'M3U' if feed else '网页'
-    kind = 'm3u' if feed else 'web'
-    return f'''<li class="channel" data-region="{channel['region']}" data-section="{channel['section']}" data-topic="{channel['topic']}" data-kind="{kind}">
-  <div class="channel-name"><strong>{title}</strong><small>{subtitle}</small></div>
-  <span class="channel-region">{label}</span>
-  <span class="channel-topic">{topic}</span>
-  <div class="channel-access"><span class="type type-{kind}">{badge}</span>{timing}</div>
-  <a class="channel-link" href="{href}" aria-label="{title}来源入口">来源入口 ↗</a>
-</li>'''
-
-
 def build(channels, report, destination, base, repository, subscription):
     web = ROOT / 'web'
     destination.mkdir(parents=True, exist_ok=True)
     feeds = report['feeds']
     verified = dt.datetime.fromisoformat(report['checked_at'])
     date = verified.astimezone(dt.timezone(dt.timedelta(hours=8))).date().isoformat()
-    title = '中外电视直播实测 · CN World IPTV'
-    description = '中国大陆、港澳台、美国及国际电视直播。下载通过 45 秒音画检测的 M3U 订阅，或按地区查找电视台官方观看入口。'
     if base:
         public_url(base)
         if urlsplit(base).query or urlsplit(base).fragment:
@@ -262,34 +235,6 @@ def build(channels, report, destination, base, repository, subscription):
     public_url(repository)
     if subscription:
         public_url(subscription)
-    subscription = subscription or base + 'live.m3u'
-    directions = [
-        f'<meta property="og:title" content="{html.escape(title)}">',
-        f'<meta property="og:description" content="{html.escape(description)}">',
-        '<meta property="og:type" content="website">',
-        '<meta name="twitter:card" content="summary_large_image">',
-    ]
-    if base:
-        directions.extend([f'<link rel="canonical" href="{html.escape(base)}">',
-                           f'<meta property="og:url" content="{html.escape(base)}">',
-                           f'<meta property="og:image" content="{html.escape(base)}cover.png">',
-                           '<meta property="og:image:alt" content="中外电视直播实测 · CN World IPTV">'])
-    schema = {
-        '@context': 'https://schema.org', '@type': 'Dataset', 'name': title,
-        'alternateName': 'CN World IPTV · Verified China and world live TV',
-        'description': description, 'dateModified': date, 'inLanguage': ['zh-CN', 'en'],
-        'isBasedOn': repository,
-        'keywords': ['IPTV', 'M3U', 'CCTV', 'VLC', 'Kodi', '电视直播', '卫视'],
-        'distribution': [{'@type': 'DataDownload', 'name': 'M3U',
-                          'encodingFormat': 'audio/x-mpegurl', 'contentUrl': subscription},
-                         {'@type': 'DataDownload', 'name': 'Channel catalog',
-                          'encodingFormat': 'application/json', 'contentUrl': base + 'catalog.json'}],
-    }
-    if base:
-        schema['url'] = base
-    directions.append('<script type="application/ld+json">' +
-                      json.dumps(schema, ensure_ascii=False).replace('<', '\\u003c') +
-                      '</script>')
     public_channels = []
     for c in channels:
         public = {k: v for k, v in c.items() if k not in ('streams', 'network')}
@@ -297,17 +242,8 @@ def build(channels, report, destination, base, repository, subscription):
         if c['id'] in feeds:
             public['verification'] = {k: v for k, v in feeds[c['id']].items() if k != 'url'}
         public_channels.append(public)
-    media_host = {
-        'channels': len(channels), 'm3u': len(feeds), 'web': len(channels) - len(feeds),
-        'verified': date, 'subscription': html.escape(subscription), 'repository': html.escape(repository),
-        'meta': '\n'.join(directions),
-        'sections': '\n'.join(f'<option value="{key}">{label}</option>' for key, label in SECTIONS.items()),
-        'topics': '\n'.join(f'<option value="{key}">{label}</option>' for key, (label, _) in TOPICS.items()),
-        'rows': '\n'.join(row(c, feeds.get(c['id'])) for c in channels),
-    }
-    source = (web / 'index.html').read_text(encoding='utf-8')
-    source = re.sub(r'\{\{(\w+)\}\}', lambda match: str(media_host[match[1]]), source)
-    atomic_text(destination / 'index.html', source)
+    publish_edition(channels, report, destination, base, repository, subscription, date,
+                    SECTIONS, TOPICS, REGIONS, web, atomic_text)
     atomic_text(destination / 'live.m3u', m3u(channels, feeds, SECTIONS, 'section'))
     atomic_text(destination / 'by-genre.m3u', m3u(channels, feeds, {k: v[0] for k, v in TOPICS.items()}, 'topic'))
     atomic_text(destination / 'verification.json', encoded(report))
@@ -315,6 +251,13 @@ def build(channels, report, destination, base, repository, subscription):
         'checked_at': report['checked_at'], 'regions': REGIONS, 'sections': SECTIONS, 'topics': TOPICS,
         'channels': public_channels,
     }))
+    if destination.resolve() == ROOT / 'docs' and base:
+        readme_values = dict(home=base, subscription=subscription or base + 'live.m3u',
+                             date=date, count=len(channels), passed=len(feeds),
+                             web=len(channels)-len(feeds), tested=report['tested'], seconds=report['seconds'])
+        for lang, name in [('zh', 'README.md'), ('en', 'README.en.md')]:
+            template = (web / f'readme.{lang}.md').read_text(encoding='utf-8')
+            atomic_text(ROOT / name, re.sub(r'\{\{(\w+)\}\}', lambda m: str(readme_values[m[1]]), template))
     for asset in ('styles.css', 'app.js', 'mark.png'):
         if (web / asset).exists():
             shutil.copyfile(web / asset, destination / asset)
@@ -323,9 +266,6 @@ def build(channels, report, destination, base, repository, subscription):
         shutil.copyfile(cover, destination / 'cover.png')
     atomic_text(destination / '.nojekyll', '')
     if base:
-        atomic_text(destination / 'sitemap.xml',
-                    '<?xml version="1.0" encoding="UTF-8"?>\n'
-                    f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{xml_escape(base)}</loc></url></urlset>\n')
         if urlsplit(base).path == '/':
             atomic_text(destination / 'robots.txt', f'User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n')
 

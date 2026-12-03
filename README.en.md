@@ -1,24 +1,18 @@
 # CN World IPTV
 
-Browse live TV channels from Mainland China, Hong Kong, Macao, Taiwan, the United States and elsewhere. Use this public URL in an app that supports remote M3U playlists and HLS, including IPTV apps on TVs, media boxes, phones and desktop computers.
+Which TV channels can you add to a player today, and which ones have a broadcaster viewing page? Browse Chinese and international television with dated audio and video measurements for every feed in the public M3U.
 
 ```text
 https://raw.githubusercontent.com/patshin/cn-world-iptv/main/docs/live.m3u
 ```
 
-[Channel directory](https://patshin.github.io/cn-world-iptv/#catalog) · [Playlist by genre](https://raw.githubusercontent.com/patshin/cn-world-iptv/main/docs/by-genre.m3u) · [Pages mirror](https://patshin.github.io/cn-world-iptv/live.m3u) · [简体中文](README.md)
+[Browse all channels](https://patshin.github.io/cn-world-iptv/en/) · [US news in English](https://patshin.github.io/cn-world-iptv/en/guides/us-news/) · [Chinese satellite TV](https://patshin.github.io/cn-world-iptv/en/channels/provincial/) · [CCTV and CGTN](https://patshin.github.io/cn-world-iptv/en/channels/cctv/) · [简体中文](README.md)
 
-[![CN World IPTV · verified M3U and broadcaster directory](assets/cover.png)](https://patshin.github.io/cn-world-iptv/)
+**Playback check · 2026-12-03** — 212 channels indexed, 84 in the public playlist, 128 listed with a publisher page only. FFmpeg checked 96 candidate feeds against a 45-second audio and video threshold. The [report](docs/verification.json) records the network mode, startup time and decoded media for each selected feed.
 
-## Subscribe
+[Import in VLC, Kodi or an IPTV app](https://patshin.github.io/cn-world-iptv/en/guides/import-m3u/) · [Playlist by genre](https://patshin.github.io/cn-world-iptv/by-genre.m3u) · [Pages playlist mirror](https://patshin.github.io/cn-world-iptv/live.m3u) · [How verification works](https://patshin.github.io/cn-world-iptv/en/guides/verification/) · [Deploy your copy](#deploy)
 
-In an IPTV app, add the public URL as a remote M3U playlist. In VLC, open it as a network stream or download the M3U and open the file. Kodi users can add it via [IPTV Simple Client](https://kodi.wiki/view/Add-on%3APVR_IPTV_Simple_Client).
-
-The directory includes CCTV, provincial and local TV in China, Hong Kong, Macao and Taiwan entries, plus American and international channels. Filter by region, lineup, genre or M3U availability. Web listings can lead to live players, schedules or distributor guides. Broadcasters set any location or account requirements.
-
-The December 3, 2026 launch indexes 212 channels. The public M3U includes 84 channels, with source pages available for the other 128.
-
-Every feed in the playlist passed at least 45 seconds of audio and video decoding, at playback speed, from the publishing network. See the [full verification report](docs/verification.json) and the [machine-readable channel index](docs/catalog.json). The genre and standard playlists contain the same channels.
+[![CN World IPTV channel directory](assets/cover.png)](https://patshin.github.io/cn-world-iptv/en/)
 
 ## Deploy
 

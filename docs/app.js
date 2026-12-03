@@ -1,3 +1,4 @@
+const english = document.documentElement.lang === 'en';
 const input = document.querySelector('#subscription');
 const copy = document.querySelector('#copy-link');
 const status = document.querySelector('#copy-status');
@@ -6,11 +7,11 @@ copy.hidden = false;
 copy.addEventListener('click', async () => {
   try {
     await navigator.clipboard.writeText(input.value);
-    status.textContent = '已复制订阅地址';
+    status.textContent = english ? 'Playlist URL copied' : '已复制订阅地址';
   } catch {
     input.focus();
     input.select();
-    status.textContent = '按 ⌘/Ctrl+C 复制地址';
+    status.textContent = english ? 'Press ⌘/Ctrl+C to copy' : '按 ⌘/Ctrl+C 复制地址';
   }
 });
 
@@ -45,7 +46,7 @@ function filterChannels() {
       || !query.every(term => text.includes(term));
     if (!element.hidden) visible += 1;
   }
-  count.textContent = `${visible} 个频道`;
+  count.textContent = `${visible} ${english ? 'channels' : '个频道'}`;
   empty.hidden = visible > 0;
 }
 
