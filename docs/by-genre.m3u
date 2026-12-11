@@ -77,8 +77,6 @@ https://live-hls-apps-aje-fa.getaj.net/AJE/03.m3u8
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/c38d369f-a87e-4b1a-aaa2-22434542ee4a/0.m3u8
 #EXTINF:-1 tvg-id="EuronewsEnglish.fr" tvg-name="Euronews English" group-title="新闻",Euronews English
 https://cdn-euronews.akamaized.net/live/eds/euronews-en/25031/euronews-en-avc1_360000=13-mp4a_143200_eng=2.m3u8
-#EXTINF:-1 tvg-id="CGTNGlobalBiz.cn" tvg-name="CGTN Global Business" group-title="财经",CGTN Global Business
-https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
 #EXTINF:-1 tvg-id="XUMO_99991220" tvg-name="Cheddar News" group-title="财经",Cheddar News
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/918e26b3-21a2-4d90-acde-daa6fef26e9a/2.m3u8
 #EXTINF:-1 tvg-id="NBCSportsNOW.us" tvg-name="NBC Sports NOW" group-title="体育",NBC Sports NOW
@@ -105,8 +103,6 @@ https://dz59iptwz5rxs.cloudfront.net/live/master_1.m3u8
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/fe70e8cb-1a94-4e7c-87b5-9c235cad64f6/2.m3u8
 #EXTINF:-1 tvg-id="abc-20-20" tvg-name="ABC 20/20" group-title="纪录片",ABC 20/20
 https://d4bq78o8d5tf5.cloudfront.net/ABC_2020.m3u8
-#EXTINF:-1 tvg-id="CNAOriginals.sg" tvg-name="CNA Originals" group-title="纪录片",CNA Originals
-https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="WildEarth.za" tvg-name="WildEarth" group-title="纪录片",WildEarth
 https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
 #EXTINF:-1 tvg-id="history-hit" tvg-name="History Hit" group-title="纪录片",History Hit
@@ -117,10 +113,6 @@ https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
 https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
 #EXTINF:-1 tvg-id="HarbinMovieChannel.cn" tvg-name="哈尔滨影视" group-title="电影剧集",哈尔滨影视
 https://stream.hrbtv.net/yspd/playlist.m3u8
-#EXTINF:-1 tvg-id="hallmark-romance" tvg-name="Hallmark Romance" group-title="电影剧集",Hallmark Romance
-https://crwn-nsrc.akamaized.net/hls/playlist_3.m3u8
-#EXTINF:-1 tvg-id="hallmark-christmas" tvg-name="Hallmark Christmas" group-title="电影剧集",Hallmark Christmas
-https://crwn-christmas.akamaized.net/hls/playlist_3.m3u8
 #EXTINF:-1 tvg-id="mystery-tv" tvg-name="Mystery TV" group-title="电影剧集",Mystery TV
 https://aenetworks-mysterytv-rakuten.amagi.tv/1080p-vtt/index.m3u8
 #EXTINF:-1 tvg-id="cw-forever" tvg-name="CW FOREVER" group-title="综艺娱乐",CW FOREVER

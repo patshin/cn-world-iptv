@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="CGTNDocumentary.cn" tvg-name="CGTN Documentary" group-title="央视与 CGTN",CGTN Documentary
 https://english-livebkali.cgtn.com/live/doccgtn.m3u8
-#EXTINF:-1 tvg-id="CGTNGlobalBiz.cn" tvg-name="CGTN Global Business" group-title="央视与 CGTN",CGTN Global Business
-https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
 #EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN 环球新闻" group-title="央视与 CGTN",CGTN 环球新闻
 https://english-livebkali.cgtn.com/live/encgtn.m3u8
 #EXTINF:-1 tvg-id="ChinaTravel.cn" tvg-name="China Travel" group-title="央视与 CGTN",China Travel
@@ -117,10 +115,6 @@ https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8
 https://live-content.xumo.com/115/content/XM0JOD2XSN0R71/22472767/master.m3u8
 #EXTINF:-1 tvg-id="top-gear" tvg-name="Top Gear" group-title="美国",Top Gear
 https://amg00793-amg00793c5-xumo-us-2664.playouts.now.amagi.tv/bbcstudios-bbctopgear8min-all/720p-en-cc/index.m3u8
-#EXTINF:-1 tvg-id="hallmark-romance" tvg-name="Hallmark Romance" group-title="美国",Hallmark Romance
-https://crwn-nsrc.akamaized.net/hls/playlist_3.m3u8
-#EXTINF:-1 tvg-id="hallmark-christmas" tvg-name="Hallmark Christmas" group-title="美国",Hallmark Christmas
-https://crwn-christmas.akamaized.net/hls/playlist_3.m3u8
 #EXTINF:-1 tvg-id="cw-forever" tvg-name="CW FOREVER" group-title="美国",CW FOREVER
 https://d1sknsnbkyvie.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="cw-gold" tvg-name="CW Gold" group-title="美国",CW Gold
@@ -137,8 +131,6 @@ https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 https://amdlive-ch01-g-ctnd-com.akamaized.net/arirang_1gch/smil:arirang_1gch.smil/chunklist_b1256000_sleng.m3u8
 #EXTINF:-1 tvg-id="abc-au" tvg-name="ABC News Australia" group-title="亚太",ABC News Australia
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_7.m3u8
-#EXTINF:-1 tvg-id="CNAOriginals.sg" tvg-name="CNA Originals" group-title="亚太",CNA Originals
-https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" group-title="国际",BBC News
 https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
 #EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24 English" group-title="国际",France 24 English

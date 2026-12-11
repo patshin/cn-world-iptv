@@ -24,8 +24,8 @@
   </nav>
 </header>
 <main class="wrap" id="catalog">
-  <div class="directory-title"><div><h1>电视频道</h1>
-    <p class="scope-count">共 {{channels}} 个频道 · {{onsite}} 个可在网页播放</p></div>
+  <div class="directory-title"><div><h1>IPTV 直播频道</h1>
+    <p class="scope-count">共 {{channels}} 台 · {{m3u}} 台可订阅 · {{onsite}} 台可网页播放</p></div>
     <a class="date" href="guides/verification/">最近实测 <time>{{verified}}</time></a></div>
   <div class="filters" id="filters" hidden>
     <div class="search-row">
@@ -36,11 +36,12 @@
     </div>
     <div class="filter-line"><label hidden><input id="onsite-only" type="checkbox"> 仅站内播放</label>
       <label><input id="playlist-only" type="checkbox"> 仅 M3U</label>
+{{repeat_filter}}
       <span id="count" role="status"></span></div>
   </div>
   <div class="list-head" aria-hidden="true"><span>频道 / 电视台</span><span>地区 / 类型</span><span>订阅</span><span>观看</span></div>
   <ul class="channel-list" id="channels" aria-label="频道目录">{{rows}}</ul>
   <div class="empty" id="empty" hidden>没有找到频道。 <button id="reset" type="button">清除筛选</button></div>
 </main>
-<footer class="footer wrap" id="method"><a href="{{repository}}">GitHub ↗</a><a href="catalog.json">频道数据</a><a href="browser-check.json">网页实播记录</a><a href="verification.json">订阅实测记录</a></footer>
+<footer class="footer wrap" id="method"><a href="{{repository}}">GitHub ↗</a><a href="{{repository}}/tree/main/skills/cn-world-iptv">频道查询 Skill</a><a href="catalog.json">频道数据</a><a href="browser-check.json">网页实播记录</a><a href="verification.json">订阅实测记录</a></footer>
 </body></html>

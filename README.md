@@ -1,20 +1,24 @@
-# 中外电视直播实测 · CN World IPTV
+# CN World IPTV · 中外 IPTV 直播源实测
 
-查一台电视有没有可订阅的公开线路、上次什么时候测过，以及去哪里看电视台的官方说明。把下方 M3U 粘贴到支持远程播放列表和 HLS 的播放器即可订阅。
+找能播的直播源，先看实测。每个入选频道都公开起播耗时、音画解码时长和最长进度间隔，可逐台核对后再订阅。
 
-点频道名称即可观看。行末的「播放」或「官方播放」会打开站内播放器，「去官网」会打开电视台或发行方网站。[浏览器实播记录](docs/browser-check.json)
+**2026-12-11** · 80 个可订阅频道 · 起播中位数 3.88 秒 · 每条至少实测 45 秒。[查看本期实测](https://patshin.github.io/cn-world-iptv/guides/verification/)
 
 ```text
 https://raw.githubusercontent.com/patshin/cn-world-iptv/main/docs/live.m3u
 ```
 
-[按地区找台](https://patshin.github.io/cn-world-iptv/) · [国内卫视](https://patshin.github.io/cn-world-iptv/channels/provincial/) · [央视与 CGTN](https://patshin.github.io/cn-world-iptv/channels/cctv/) · [美国英语新闻](https://patshin.github.io/cn-world-iptv/guides/us-news/) · [English](README.en.md)
+[两次实测均通过的频道](https://patshin.github.io/cn-world-iptv/guides/repeat-tested/) · [按地区找台](https://patshin.github.io/cn-world-iptv/) · [国内卫视](https://patshin.github.io/cn-world-iptv/channels/provincial/) · [央视与 CGTN](https://patshin.github.io/cn-world-iptv/channels/cctv/) · [美国英语新闻](https://patshin.github.io/cn-world-iptv/guides/us-news/) · [English](README.en.md)
 
-**2026-12-03 音画检测**。目录收录 212 台，公开订阅中有 84 台，另有 128 台提供来源入口。FFmpeg 检查了 96 条候选线路，每条入选线路通过至少 45 秒音画解码。[逐台实测记录](docs/verification.json)可核对网络模式、起播耗时和解码时长。
+目录共 212 台，其中 132 台提供订阅以外的观看入口。播放器与浏览器分别检测。[音画解码记录](docs/verification.json) · [浏览器实播记录](docs/browser-check.json) · [给 AI 助手安装频道查询 Skill](skills/cn-world-iptv/SKILL.md)
 
 [播放器导入指南](https://patshin.github.io/cn-world-iptv/guides/import-m3u/) · [按节目类型订阅](https://patshin.github.io/cn-world-iptv/by-genre.m3u) · [Pages 备用订阅](https://patshin.github.io/cn-world-iptv/live.m3u) · [检测方法](https://patshin.github.io/cn-world-iptv/guides/verification/) · [部署自己的副本](#部署与更新)
 
 [![中外电视直播实测频道目录](assets/cover.png)](https://patshin.github.io/cn-world-iptv/)
+
+两次实测专题只收录在两个日期、相同网络模式下均通过的同一线路。记录反映测试期间的表现；本地运营商、时段和播放器都会影响观看体验。
+
+如果这些实测帮你找到能播的频道，可以在 GitHub 给项目一颗 Star。
 
 ## 部署与更新
 

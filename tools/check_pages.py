@@ -34,6 +34,17 @@ def check():
         assert record['result'] == 'passed' and record['seconds'] >= 45 and record['frames'] > 0
         if mode == 'hls':
             assert record['url'] == report['feeds'][key]['url']
+    assert catalog['network'] == report['network']
+    repeated = {c['id']: c['previous_pass_date'] for c in channels if 'previous_pass_date' in c}
+    if repeated:
+        previous = json.loads((ROOT / 'data/previous-verification.json').read_text())
+        assert previous['network'] == report['network']
+        for key in repeated:
+            assert previous['feeds'][key]['url'] == report['feeds'][key]['url']
+    if 'outcomes' in report:
+        assert sum(sum(counts.values()) for counts in report['outcomes'].values()) == report['tested']
+        assert sum(counts.get('passed', 0) for counts in report['outcomes'].values()) == report['passed']
+        assert {k for k,v in report['outcomes'].items() if v.get('passed')} == selected
     assert catalog['checked_at'] == report['checked_at']
     assert {c['id'] for c in channels if c['watch'] == 'm3u'} == selected
     for name in ['live.m3u', 'by-genre.m3u']:
@@ -49,12 +60,15 @@ def check():
         pages[canonical] = page
         nodes = [a for a in page.elements('li') if 'data-kind' in a]
         for a in nodes:
+            assert a.get('data-previous-pass') == repeated.get(a['id'])
             assert (a['data-kind'] == 'm3u') == (a['id'] in selected)
         ids = [a['id'] for _, a in page.attrs if 'id' in a]
         assert len(ids) == len(set(ids))
         section = path.parent.name
         if section in catalog['sections']:
             expected = {c['id'] for c in channels if c['section'] == section}
+        elif section == 'repeat-tested':
+            expected = set(repeated)
         elif section == 'us-news':
             expected = {c['id'] for c in channels if c['section'] == 'us' and c['topic'] in ('news','business') and c.get('language') == 'en'}
         elif section in ('verification', 'import-m3u'):
@@ -74,7 +88,7 @@ def check():
             if 'src' in script:
                 assert (path.parent / script['src']).is_file()
     sitemap = ElementTree.parse(DOCS / 'sitemap.xml')
-    assert {e.text for e in sitemap.findall('.//{*}loc')} == set(pages) and len(pages) == 24
+    assert {e.text for e in sitemap.findall('.//{*}loc')} == set(pages) and len(pages) == 26
     for url, page in pages.items():
         alternates = {a['hreflang']: a['href'] for a in page.elements('link') if 'hreflang' in a}
         assert set(alternates) == {'en', 'zh-CN', 'x-default'}

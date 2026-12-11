@@ -1,20 +1,24 @@
-# CN World IPTV
+# CN World IPTV · Playback-tested M3U playlists
 
-Which TV channels can you add to a player today, and which ones have a broadcaster viewing page? Browse Chinese and international television with dated audio and video measurements for every feed in the public M3U.
+Find a feed that actually played. Compare time to first decoded frames, seconds of audio and video, and the longest pause in decoder progress for each channel.
 
-Select a channel name to watch. **Play** and **Official player** open a player in the directory. **Official site** opens the broadcaster’s website. [Browser playback checks](docs/browser-check.json)
+**{{date}}** · {{passed}} channels in the M3U · {{median_start}} s median startup · {{seconds}} s minimum audio and video test. [Playback measurements]({{home}}en/guides/verification/)
 
 ```text
 {{subscription}}
 ```
 
-[Browse all channels]({{home}}en/) · [US news in English]({{home}}en/guides/us-news/) · [Chinese satellite TV]({{home}}en/channels/provincial/) · [CCTV and CGTN]({{home}}en/channels/cctv/) · [简体中文](README.md)
+[Channels that passed both tests]({{home}}en/guides/repeat-tested/) · [Browse all channels]({{home}}en/) · [US news in English]({{home}}en/guides/us-news/) · [Chinese satellite TV]({{home}}en/channels/provincial/) · [CCTV and CGTN]({{home}}en/channels/cctv/) · [简体中文](README.md)
 
-**Playback check · {{date}}** — {{count}} channels indexed, {{passed}} in the public playlist, {{web}} outside the M3U with publisher links. FFmpeg checked {{tested}} candidate feeds against a {{seconds}}-second audio and video threshold. The [report](docs/verification.json) records the network mode, startup time and decoded media for each selected feed.
+The directory covers {{count}} channels. {{web}} have publisher links outside the playlist. Compare [decoder measurements](docs/verification.json) with the separate [browser tests](docs/browser-check.json). [Get the channel lookup skill](skills/cn-world-iptv/SKILL.md).
 
 [Import in VLC, Kodi or an IPTV app]({{home}}en/guides/import-m3u/) · [Playlist by genre]({{home}}by-genre.m3u) · [Pages playlist mirror]({{home}}live.m3u) · [How verification works]({{home}}en/guides/verification/) · [Deploy your copy](#deploy)
 
 [![CN World IPTV channel directory](assets/cover.png)]({{home}}en/)
+
+The repeat-tested list compares the same feed URL in the same network mode on two dates. Your ISP, viewing time and player can affect playback.
+
+If these measurements helped you find a working feed, you can star the project on GitHub.
 
 ## Deploy
 

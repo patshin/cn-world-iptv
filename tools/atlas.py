@@ -7,6 +7,7 @@ import json
 import os
 from pathlib import Path
 import re
+import statistics
 import selectors
 import shutil
 import subprocess
@@ -41,6 +42,10 @@ SECTIONS = {
 
 def read_json(path):
     return json.loads(path.read_text(encoding='utf-8'))
+
+
+def checked_date(stamp):
+    return dt.datetime.fromisoformat(stamp).astimezone(dt.timezone(dt.timedelta(hours=8))).date().isoformat()
 
 
 def encoded(value):
@@ -171,6 +176,7 @@ def refresh(channels, args):
     if not candidates:
         raise ValueError('No candidates for this network profile')
     results = {}
+    outcomes = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
         jobs = {pool.submit(verify_stream, ffmpeg, url, seconds=args.seconds,
                             network=args.network): (channel, url) for channel, url in candidates}
@@ -178,6 +184,9 @@ def refresh(channels, args):
             channel, url = jobs[job]
             result, error = job.result()
             print(f"{channel['name']} · {error or str(result['seconds'])+'s'}", flush=True)
+            counts = outcomes.setdefault(channel['id'], {})
+            outcome = error or 'passed'
+            counts[outcome] = counts.get(outcome, 0) + 1
             if result:
                 results.setdefault(channel['id'], []).append(dict(url=url, **result))
     if not results:
@@ -187,8 +196,13 @@ def refresh(channels, args):
     verified = dict(checked_at=dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
                     method='ffmpeg decode: video and audio', network=args.network,
                     seconds=args.seconds, tested=len(candidates),
-                    passed=sum(map(len, results.values())), feeds=selected)
-    atomic_text(DATA / 'verification.json', encoded(verified))
+                    passed=sum(map(len, results.values())), feeds=selected, outcomes=outcomes)
+    current = DATA / 'verification.json'
+    if current.exists():
+        prior = read_json(current)
+        if prior['network'] == verified['network'] and checked_date(prior['checked_at']) < checked_date(verified['checked_at']):
+            atomic_text(DATA / 'previous-verification.json', encoded(prior))
+    atomic_text(current, encoded(verified))
 
 
 def checked_release(channels):
@@ -225,8 +239,7 @@ def build(channels, report, destination, base, repository, subscription):
     web = ROOT / 'web'
     destination.mkdir(parents=True, exist_ok=True)
     feeds = report['feeds']
-    verified = dt.datetime.fromisoformat(report['checked_at'])
-    date = verified.astimezone(dt.timezone(dt.timedelta(hours=8))).date().isoformat()
+    date = checked_date(report['checked_at'])
     if base:
         public_url(base)
         if urlsplit(base).query or urlsplit(base).fragment:
@@ -250,28 +263,47 @@ def build(channels, report, destination, base, repository, subscription):
             if not embed['url'].startswith('https://'):
                 raise ValueError('Official embeds require HTTPS')
             players[c['id']] = ('embed', embed['url'])
+    previous_file = DATA / 'previous-verification.json'
+    previous = read_json(previous_file) if previous_file.exists() else {}
+    repeat = {}
+    if (previous.get('network') == report['network'] and previous.get('seconds', 0) >= 45
+            and checked_date(previous['checked_at']) < checked_date(report['checked_at'])):
+        for key, feed in feeds.items():
+            if previous['feeds'].get(key, {}).get('url') == feed['url']:
+                repeat[key] = checked_date(previous['checked_at'])
+    median_start = round(statistics.median(feed['startup'] for feed in feeds.values()), 2)
     public_channels = []
     for c in channels:
         public = {k: v for k, v in c.items() if k not in ('streams', 'network')}
         public['watch'] = 'm3u' if c['id'] in feeds else 'web'
         if c['id'] in feeds:
             public['verification'] = {k: v for k, v in feeds[c['id']].items() if k != 'url'}
+        if c['id'] in report.get('outcomes', {}):
+            public['test_outcomes'] = report['outcomes'][c['id']]
+        if c['id'] in repeat:
+            public['previous_pass_date'] = repeat[c['id']]
         if c['id'] in players:
             public['browser_player'] = players[c['id']][0]
+            if public['browser_player'] == 'hls':
+                public['browser_checked_at'] = browser['checked_at']
+            else:
+                embed_date = browser['embeds'][c['id']].get('checked_at')
+                if embed_date:
+                    public['browser_checked_at'] = embed_date
         public_channels.append(public)
     publish_edition(channels, report, destination, base, repository, subscription, date,
-                    SECTIONS, TOPICS, REGIONS, web, atomic_text, players)
+                    SECTIONS, TOPICS, REGIONS, web, atomic_text, players, repeat, median_start)
     atomic_text(destination / 'browser-check.json', encoded(browser))
     atomic_text(destination / 'live.m3u', m3u(channels, feeds, SECTIONS, 'section'))
     atomic_text(destination / 'by-genre.m3u', m3u(channels, feeds, {k: v[0] for k, v in TOPICS.items()}, 'topic'))
     atomic_text(destination / 'verification.json', encoded(report))
     atomic_text(destination / 'catalog.json', encoded({
-        'checked_at': report['checked_at'], 'regions': REGIONS, 'sections': SECTIONS, 'topics': TOPICS,
+        'checked_at': report['checked_at'], 'network': report['network'], 'regions': REGIONS, 'sections': SECTIONS, 'topics': TOPICS,
         'channels': public_channels,
     }))
     if destination.resolve() == ROOT / 'docs' and base:
         readme_values = dict(home=base, subscription=subscription or base + 'live.m3u',
-                             date=date, count=len(channels), passed=len(feeds),
+                             median_start=median_start, repeat=len(repeat), date=date, count=len(channels), passed=len(feeds),
                              web=len(channels)-len(feeds), tested=report['tested'], seconds=report['seconds'])
         for lang, name in [('zh', 'README.md'), ('en', 'README.en.md')]:
             template = (web / f'readme.{lang}.md').read_text(encoding='utf-8')

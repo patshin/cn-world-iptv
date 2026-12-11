@@ -22,6 +22,7 @@ const section = document.querySelector('#section');
 const topic = document.querySelector('#topic');
 const m3u = document.querySelector('#playlist-only');
 const onsite = document.querySelector('#onsite-only');
+const repeat = document.querySelector('#repeat-only');
 const count = document.querySelector('#count');
 const empty = document.querySelector('#empty');
 const reset = document.querySelector('#reset');
@@ -43,6 +44,7 @@ function filterChannels() {
     const inSection = section.value === 'all' || element.dataset.section === section.value;
     const inTopic = topic.value === 'all' || element.dataset.topic === topic.value;
     element.hidden = !inRegion || !inSection || !inTopic || (m3u.checked && element.dataset.kind !== 'm3u')
+      || (repeat?.checked && !element.dataset.previousPass)
       || (onsite.checked && !element.querySelector('[data-player]')) || !query.every(term => text.includes(term));
     if (!element.hidden) visible += 1;
   }
@@ -56,12 +58,14 @@ search.addEventListener('input', filterChannels);
 section.addEventListener('change', filterChannels);
 topic.addEventListener('change', filterChannels);
 onsite.addEventListener('change', filterChannels);
+repeat?.addEventListener('change', filterChannels);
 m3u.addEventListener('change', filterChannels);
 reset.addEventListener('click', () => {
   search.value = '';
   section.value = 'all';
   topic.value = 'all';
   m3u.checked = false;
+  if (repeat) repeat.checked = false;
   onsite.checked = false;
   region.value = 'all';
   filterChannels();

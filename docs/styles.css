@@ -116,3 +116,8 @@ input[type=checkbox] {width:16px;height:16px;accent-color:var(--accent)}
   .masthead>nav {gap:9px}
   .row-action {font-size:.78rem}
 }
+
+.sample {border-collapse:collapse;width:100%;max-width:75ch;font-size:.9rem;margin-block:1.5rem}
+.sample caption {text-align:start;font-weight:700;margin-bottom:.5rem}
+.sample th,.sample td {padding:.5em .3em;border-bottom:1px solid var(--line);text-align:end;font-variant-numeric:tabular-nums}
+.sample th:first-child {text-align:start;overflow-wrap:anywhere}

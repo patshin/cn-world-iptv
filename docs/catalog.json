@@ -1,5 +1,6 @@
 {
-  "checked_at": "2026-12-03T02:23:49+00:00",
+  "checked_at": "2026-12-11T06:43:17+00:00",
+  "network": "direct",
   "regions": {
     "mainland": [
       "中国大陆",
@@ -400,15 +401,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 4.52,
-        "longest_gap": 0.26,
+        "startup": 5.43,
+        "longest_gap": 0.51,
         "width": 1920,
         "height": 1080,
         "fps": 25.0,
-        "audio_samples": 2030592,
+        "audio_samples": 2029568,
         "frames": 1150
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "cgtn-business",
@@ -420,18 +426,10 @@
       "section": "cctv",
       "local_lineup": true,
       "tvg": "CGTNGlobalBiz.cn",
-      "watch": "m3u",
-      "verification": {
-        "seconds": 46.01,
-        "startup": 6.45,
-        "longest_gap": 2.28,
-        "width": 1920,
-        "height": 1080,
-        "fps": 29.97,
-        "audio_samples": 2209792,
-        "frames": 1379
-      },
-      "browser_player": "hls"
+      "watch": "web",
+      "test_outcomes": {
+        "timeout": 1
+      }
     },
     {
       "id": "cgtn-english",
@@ -448,7 +446,7 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 3.81,
+        "startup": 5.19,
         "longest_gap": 0.51,
         "width": 1920,
         "height": 1080,
@@ -456,7 +454,12 @@
         "audio_samples": 2030592,
         "frames": 1150
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "china-travel",
@@ -471,15 +474,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 6.43,
-        "longest_gap": 2.04,
+        "startup": 9.3,
+        "longest_gap": 2.79,
         "width": 1920,
         "height": 1080,
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "discovering-china",
@@ -495,15 +503,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 6.85,
-        "longest_gap": 2.29,
+        "startup": 10.02,
+        "longest_gap": 2.54,
         "width": 1920,
         "height": 1080,
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "zhejiang",
@@ -519,14 +532,18 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 0.64,
+        "startup": 1.26,
         "longest_gap": 0.26,
         "width": 3840,
         "height": 2160,
         "fps": 50.0,
         "audio_samples": 2209792,
         "frames": 2300
-      }
+      },
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03"
     },
     {
       "id": "hebei",
@@ -542,15 +559,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.0,
-        "startup": 1.67,
-        "longest_gap": 0.51,
+        "startup": 2.7,
+        "longest_gap": 4.07,
         "width": 3840,
         "height": 2160,
         "fps": 25.0,
-        "audio_samples": 2209792,
-        "frames": 1146
+        "audio_samples": 1625088,
+        "frames": 842
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "shanghai",
@@ -566,14 +588,18 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.0,
-        "startup": 0.92,
-        "longest_gap": 1.02,
+        "startup": 6.81,
+        "longest_gap": 3.05,
         "width": 1920,
         "height": 1080,
         "fps": 25.0,
-        "audio_samples": 2030592,
-        "frames": 1147
-      }
+        "audio_samples": 1495040,
+        "frames": 843
+      },
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03"
     },
     {
       "id": "gansu",
@@ -589,7 +615,7 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.0,
-        "startup": 1.57,
+        "startup": 1.6,
         "longest_gap": 0.51,
         "width": 1280,
         "height": 720,
@@ -597,7 +623,12 @@
         "audio_samples": 2209792,
         "frames": 1149
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "heilongjiang",
@@ -610,7 +641,10 @@
       "local_lineup": true,
       "tvg": "HeilongjiangTV.cn",
       "name_en": "Heilongjiang TV",
-      "watch": "web"
+      "watch": "web",
+      "test_outcomes": {
+        "timeout": 1
+      }
     },
     {
       "id": "hainan",
@@ -678,15 +712,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.0,
-        "startup": 1.76,
-        "longest_gap": 0.77,
+        "startup": 1.52,
+        "longest_gap": 0.51,
         "width": 1920,
         "height": 1080,
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1148
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "shaanxi",
@@ -701,15 +740,19 @@
       "name_en": "Shaanxi TV",
       "watch": "m3u",
       "verification": {
-        "seconds": 46.0,
-        "startup": 1.57,
-        "longest_gap": 0.51,
+        "seconds": 46.01,
+        "startup": 1.29,
+        "longest_gap": 0.26,
         "width": 720,
         "height": 404,
         "fps": 25.0,
         "audio_samples": 1473536,
         "frames": 1150
-      }
+      },
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03"
     },
     {
       "id": "jiangsu",
@@ -751,14 +794,18 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.0,
-        "startup": 1.72,
-        "longest_gap": 0.26,
+        "startup": 1.69,
+        "longest_gap": 0.51,
         "width": 1280,
         "height": 720,
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1146
-      }
+      },
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03"
     },
     {
       "id": "xinjiang",
@@ -864,14 +911,18 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.0,
-        "startup": 1.53,
+        "startup": 11.94,
         "longest_gap": 0.26,
         "width": 1280,
         "height": 720,
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1148
-      }
+      },
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03"
     },
     {
       "id": "hunan",
@@ -886,15 +937,19 @@
       "name_en": "Hunan TV",
       "watch": "m3u",
       "verification": {
-        "seconds": 46.0,
-        "startup": 1.1,
-        "longest_gap": 0.26,
+        "seconds": 46.02,
+        "startup": 1.24,
+        "longest_gap": 0.76,
         "width": 3840,
         "height": 2160,
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1150
-      }
+      },
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03"
     },
     {
       "id": "eagle-cartoon",
@@ -1177,7 +1232,7 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.0,
-        "startup": 1.5,
+        "startup": 1.84,
         "longest_gap": 0.51,
         "width": 1920,
         "height": 1080,
@@ -1185,7 +1240,12 @@
         "audio_samples": 2030592,
         "frames": 1146
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "greater-bay-international",
@@ -1275,7 +1335,7 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.0,
-        "startup": 1.43,
+        "startup": 1.44,
         "longest_gap": 0.51,
         "width": 720,
         "height": 480,
@@ -1283,7 +1343,12 @@
         "audio_samples": 2209792,
         "frames": 1380
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "suzhou",
@@ -1351,8 +1416,8 @@
       "note_en": "The broadcaster also offers live TV in the Kan Luo app.",
       "watch": "m3u",
       "verification": {
-        "seconds": 46.0,
-        "startup": 2.11,
+        "seconds": 46.01,
+        "startup": 2.25,
         "longest_gap": 0.51,
         "width": 1920,
         "height": 1080,
@@ -1360,7 +1425,12 @@
         "audio_samples": 2209792,
         "frames": 1150
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "luoyang-culture",
@@ -1377,15 +1447,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.0,
-        "startup": 1.92,
-        "longest_gap": 0.26,
+        "startup": 2.29,
+        "longest_gap": 0.51,
         "width": 1920,
         "height": 1080,
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1150
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "harbin-news",
@@ -1414,15 +1489,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.0,
-        "startup": 2.7,
-        "longest_gap": 0.76,
+        "startup": 2.64,
+        "longest_gap": 0.26,
         "width": 640,
         "height": 480,
         "fps": 25.0,
-        "audio_samples": 2204672,
+        "audio_samples": 2209792,
         "frames": 1149
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "guangzhou-general",
@@ -1502,15 +1582,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 6.84,
+        "startup": 7.21,
         "longest_gap": 0.51,
         "width": 1280,
         "height": 720,
         "fps": 25.0,
-        "audio_samples": 1472512,
+        "audio_samples": 1473536,
         "frames": 1150
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "chongqing-news",
@@ -1563,15 +1648,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.0,
-        "startup": 1.34,
-        "longest_gap": 0.76,
+        "startup": 1.73,
+        "longest_gap": 0.51,
         "width": 1280,
         "height": 720,
         "fps": 25.0,
         "audio_samples": 2209792,
-        "frames": 1181
+        "frames": 1169
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "hunan-jingshi",
@@ -1977,7 +2067,10 @@
       "market": "香港",
       "tvg": "HKSTV.hk",
       "name_en": "Hong Kong Satellite TV",
-      "watch": "web"
+      "watch": "web",
+      "test_outcomes": {
+        "decode error": 1
+      }
     },
     {
       "id": "daai1",
@@ -1991,7 +2084,10 @@
       "market": "台湾",
       "tvg": "DaAi1.tw",
       "name_en": "Da Ai TV 1",
-      "watch": "web"
+      "watch": "web",
+      "test_outcomes": {
+        "decode error": 1
+      }
     },
     {
       "id": "daai2",
@@ -2007,7 +2103,10 @@
       "note": "大愛電視共用頻道直播頁，選擇大愛二臺。",
       "name_en": "Da Ai TV 2",
       "note_en": "Select Da Ai TV 2 in the shared player.",
-      "watch": "web"
+      "watch": "web",
+      "test_outcomes": {
+        "decode error": 1
+      }
     },
     {
       "id": "macao-lotus",
@@ -2105,15 +2204,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 5.33,
-        "longest_gap": 2.79,
+        "startup": 3.57,
+        "longest_gap": 2.54,
         "width": 1024,
         "height": 576,
         "fps": 29.97,
         "audio_samples": 2208768,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "cheddar-news",
@@ -2129,15 +2233,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.02,
-        "startup": 6.39,
-        "longest_gap": 1.27,
+        "startup": 5.96,
+        "longest_gap": 1.77,
         "width": 854,
         "height": 480,
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "bon-appetit",
@@ -2152,15 +2261,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 3.45,
-        "longest_gap": 1.78,
+        "startup": 3.63,
+        "longest_gap": 2.03,
         "width": 848,
         "height": 480,
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "fox-livenow",
@@ -2175,15 +2289,19 @@
       "language": "en",
       "watch": "m3u",
       "verification": {
-        "seconds": 46.0,
-        "startup": 8.77,
+        "seconds": 46.01,
+        "startup": 7.14,
         "longest_gap": 1.78,
         "width": 426,
         "height": 240,
         "fps": 30.0,
-        "audio_samples": 2209792,
+        "audio_samples": 2208768,
         "frames": 1380
-      }
+      },
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03"
     },
     {
       "id": "nbc-now",
@@ -2227,15 +2345,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 4.39,
-        "longest_gap": 2.79,
+        "startup": 3.18,
+        "longest_gap": 2.54,
         "width": 854,
         "height": 480,
         "fps": 29.97,
         "audio_samples": 2208768,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "weathernation",
@@ -2251,15 +2374,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.0,
-        "startup": 3.04,
-        "longest_gap": 1.53,
+        "startup": 3.02,
+        "longest_gap": 1.52,
         "width": 1280,
         "height": 720,
         "fps": 30.0,
         "audio_samples": 2209792,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "newsmax-tv",
@@ -2275,15 +2403,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 3.78,
-        "longest_gap": 1.02,
+        "startup": 3.34,
+        "longest_gap": 1.26,
         "width": 640,
         "height": 360,
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "nbc-5-dallas-fort-worth-news",
@@ -2298,8 +2431,8 @@
       "language": "en",
       "watch": "m3u",
       "verification": {
-        "seconds": 46.0,
-        "startup": 3.77,
+        "seconds": 46.01,
+        "startup": 4.51,
         "longest_gap": 2.79,
         "width": 768,
         "height": 432,
@@ -2307,7 +2440,12 @@
         "audio_samples": 2208768,
         "frames": 1380
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "nbc-6-south-florida-news",
@@ -2322,16 +2460,21 @@
       "language": "en",
       "watch": "m3u",
       "verification": {
-        "seconds": 46.01,
-        "startup": 4.04,
-        "longest_gap": 2.56,
+        "seconds": 46.0,
+        "startup": 3.64,
+        "longest_gap": 3.04,
         "width": 768,
         "height": 432,
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "nbc-4-new-york-news",
@@ -2346,16 +2489,21 @@
       "language": "en",
       "watch": "m3u",
       "verification": {
-        "seconds": 46.01,
-        "startup": 3.64,
-        "longest_gap": 2.79,
+        "seconds": 46.0,
+        "startup": 3.8,
+        "longest_gap": 2.78,
         "width": 768,
         "height": 432,
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "nbc-5-chicago-news",
@@ -2370,16 +2518,21 @@
       "language": "en",
       "watch": "m3u",
       "verification": {
-        "seconds": 46.0,
-        "startup": 3.15,
-        "longest_gap": 2.58,
+        "seconds": 46.01,
+        "startup": 4.23,
+        "longest_gap": 2.28,
         "width": 768,
         "height": 432,
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "nbc-bay-area-news",
@@ -2394,16 +2547,21 @@
       "language": "en",
       "watch": "m3u",
       "verification": {
-        "seconds": 46.01,
-        "startup": 4.35,
-        "longest_gap": 2.55,
+        "seconds": 46.0,
+        "startup": 4.89,
+        "longest_gap": 2.78,
         "width": 768,
         "height": 432,
         "fps": 30.0,
-        "audio_samples": 2208768,
+        "audio_samples": 2209792,
         "frames": 1380
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "nbc-4-washington-news",
@@ -2418,16 +2576,21 @@
       "language": "en",
       "watch": "m3u",
       "verification": {
-        "seconds": 46.01,
-        "startup": 3.78,
-        "longest_gap": 2.59,
+        "seconds": 46.0,
+        "startup": 4.15,
+        "longest_gap": 2.54,
         "width": 768,
         "height": 432,
         "fps": 30.0,
-        "audio_samples": 2208768,
+        "audio_samples": 2209792,
         "frames": 1380
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "nbc-10-boston-news",
@@ -2443,15 +2606,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 3.54,
-        "longest_gap": 2.56,
+        "startup": 4.8,
+        "longest_gap": 2.79,
         "width": 768,
         "height": 432,
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "nbc-10-philadelphia-news",
@@ -2466,16 +2634,21 @@
       "language": "en",
       "watch": "m3u",
       "verification": {
-        "seconds": 46.01,
-        "startup": 4.17,
-        "longest_gap": 2.56,
+        "seconds": 46.0,
+        "startup": 3.87,
+        "longest_gap": 2.79,
         "width": 768,
         "height": 432,
         "fps": 30.0,
-        "audio_samples": 2208768,
+        "audio_samples": 2209792,
         "frames": 1380
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "nbc-4-los-angeles-news",
@@ -2491,15 +2664,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.0,
-        "startup": 3.8,
-        "longest_gap": 2.82,
+        "startup": 3.31,
+        "longest_gap": 2.8,
         "width": 768,
         "height": 432,
         "fps": 30.0,
-        "audio_samples": 2208768,
+        "audio_samples": 2209792,
         "frames": 1380
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "nbc-connecticut-news",
@@ -2514,16 +2692,21 @@
       "language": "en",
       "watch": "m3u",
       "verification": {
-        "seconds": 46.0,
-        "startup": 3.25,
-        "longest_gap": 2.57,
+        "seconds": 46.01,
+        "startup": 3.48,
+        "longest_gap": 2.28,
         "width": 768,
         "height": 432,
         "fps": 30.0,
-        "audio_samples": 2209792,
+        "audio_samples": 2208768,
         "frames": 1380
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "nbc-7-san-diego-news",
@@ -2539,15 +2722,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.0,
-        "startup": 3.58,
-        "longest_gap": 2.56,
+        "startup": 4.2,
+        "longest_gap": 2.79,
         "width": 768,
         "height": 432,
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "courttv",
@@ -2559,7 +2747,10 @@
       "section": "us",
       "local_lineup": true,
       "language": "en",
-      "watch": "web"
+      "watch": "web",
+      "test_outcomes": {
+        "decode error": 1
+      }
     },
     {
       "id": "nbc-sports-now",
@@ -2575,15 +2766,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.0,
-        "startup": 1.87,
-        "longest_gap": 1.79,
+        "startup": 2.03,
+        "longest_gap": 1.27,
         "width": 768,
         "height": 432,
         "fps": 30.0,
         "audio_samples": 2209792,
         "frames": 1380
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "espn8-the-ocho",
@@ -2598,14 +2794,18 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.0,
-        "startup": 11.07,
-        "longest_gap": 2.31,
+        "startup": 11.55,
+        "longest_gap": 2.53,
         "width": 1280,
         "height": 720,
         "fps": 30.0,
         "audio_samples": 2209792,
         "frames": 1380
-      }
+      },
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03"
     },
     {
       "id": "pga-tour",
@@ -2620,15 +2820,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 6.18,
-        "longest_gap": 0.52,
+        "startup": 6.78,
+        "longest_gap": 0.51,
         "width": 1920,
         "height": 1080,
         "fps": 29.97,
-        "audio_samples": 2208768,
+        "audio_samples": 2209792,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "womens-sports-network",
@@ -2643,15 +2848,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 7.26,
-        "longest_gap": 1.55,
+        "startup": 8.15,
+        "longest_gap": 1.77,
         "width": 640,
         "height": 360,
         "fps": 29.97,
         "audio_samples": 2208768,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "outside-tv",
@@ -2666,15 +2876,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 3.42,
-        "longest_gap": 2.06,
+        "startup": 2.99,
+        "longest_gap": 1.53,
         "width": 848,
         "height": 480,
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "fox-sports-fast",
@@ -2688,15 +2903,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 2.09,
-        "longest_gap": 1.8,
+        "startup": 2.28,
+        "longest_gap": 1.78,
         "width": 854,
         "height": 480,
         "fps": 29.97,
         "audio_samples": 2208768,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "bowling-tv",
@@ -2709,16 +2929,21 @@
       "local_lineup": true,
       "watch": "m3u",
       "verification": {
-        "seconds": 46.01,
-        "startup": 7.42,
-        "longest_gap": 1.8,
+        "seconds": 46.0,
+        "startup": 8.46,
+        "longest_gap": 1.77,
         "width": 1280,
         "height": 720,
         "fps": 30.0,
-        "audio_samples": 2208768,
+        "audio_samples": 2209792,
         "frames": 1380
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "pbs-kids",
@@ -2730,7 +2955,10 @@
       "section": "us",
       "local_lineup": true,
       "tvg": "PBSKids.us",
-      "watch": "web"
+      "watch": "web",
+      "test_outcomes": {
+        "timeout": 1
+      }
     },
     {
       "id": "pbs-antiques-roadshow",
@@ -2745,15 +2973,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 3.41,
-        "longest_gap": 1.8,
+        "startup": 3.98,
+        "longest_gap": 1.78,
         "width": 848,
         "height": 480,
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "nasa",
@@ -2768,14 +3001,18 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 6.61,
-        "longest_gap": 2.06,
+        "startup": 6.42,
+        "longest_gap": 3.56,
         "width": 960,
         "height": 540,
         "fps": 29.97,
         "audio_samples": 2031616,
         "frames": 1379
-      }
+      },
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03"
     },
     {
       "id": "outdoor-america",
@@ -2789,16 +3026,21 @@
       "tvg": "OutdoorAmerica.us",
       "watch": "m3u",
       "verification": {
-        "seconds": 46.01,
-        "startup": 8.92,
-        "longest_gap": 0.52,
+        "seconds": 46.02,
+        "startup": 9.44,
+        "longest_gap": 1.52,
         "width": 1920,
         "height": 1080,
         "fps": 29.97,
         "audio_samples": 2208768,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "nbc-today",
@@ -2813,15 +3055,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 9.37,
-        "longest_gap": 1.55,
+        "startup": 11.06,
+        "longest_gap": 1.77,
         "width": 768,
         "height": 432,
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "dateline-24-7",
@@ -2835,16 +3082,22 @@
       "tvg": "Dateline247.us",
       "watch": "m3u",
       "verification": {
-        "seconds": 46.01,
-        "startup": 2.19,
-        "longest_gap": 2.32,
+        "seconds": 46.0,
+        "startup": 2.95,
+        "longest_gap": 2.28,
         "width": 768,
         "height": 432,
         "fps": 30.0,
-        "audio_samples": 2208768,
+        "audio_samples": 2209792,
         "frames": 1380
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "decode error": 1,
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "the-design-network",
@@ -2859,15 +3112,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 4.43,
-        "longest_gap": 1.79,
+        "startup": 2.1,
+        "longest_gap": 1.02,
         "width": 848,
         "height": 480,
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "homeful",
@@ -2882,15 +3140,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 3.69,
-        "longest_gap": 2.06,
+        "startup": 3.67,
+        "longest_gap": 1.78,
         "width": 848,
         "height": 480,
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "cnn-originals",
@@ -2905,15 +3168,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 3.52,
-        "longest_gap": 2.31,
+        "startup": 4.28,
+        "longest_gap": 2.8,
         "width": 1024,
         "height": 576,
         "fps": 29.97,
         "audio_samples": 2208768,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "this-old-house",
@@ -2928,15 +3196,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 1.21,
-        "longest_gap": 0.52,
+        "startup": 1.61,
+        "longest_gap": 0.51,
         "width": 960,
         "height": 540,
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "abc-20-20",
@@ -2950,14 +3223,18 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.0,
-        "startup": 10.35,
-        "longest_gap": 2.32,
+        "startup": 10.03,
+        "longest_gap": 2.29,
         "width": 1280,
         "height": 720,
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
-      }
+      },
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03"
     },
     {
       "id": "nbc-lx-home",
@@ -2971,16 +3248,21 @@
       "tvg": "NBCLXHome.us",
       "watch": "m3u",
       "verification": {
-        "seconds": 46.01,
-        "startup": 3.6,
-        "longest_gap": 2.05,
+        "seconds": 46.0,
+        "startup": 4.57,
+        "longest_gap": 2.29,
         "width": 1920,
         "height": 1080,
         "fps": 30.0,
         "audio_samples": 2208768,
         "frames": 1380
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "the-pet-collective",
@@ -2995,15 +3277,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 7.36,
-        "longest_gap": 0.26,
+        "startup": 8.18,
+        "longest_gap": 0.76,
         "width": 768,
         "height": 432,
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "top-gear",
@@ -3017,15 +3304,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 3.45,
-        "longest_gap": 1.55,
+        "startup": 3.4,
+        "longest_gap": 1.78,
         "width": 1280,
         "height": 720,
         "fps": 29.97,
         "audio_samples": 2209792,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "hallmark-romance",
@@ -3036,18 +3328,10 @@
       "page": "https://www.hallmarkplus.com/",
       "section": "us",
       "local_lineup": true,
-      "watch": "m3u",
-      "verification": {
-        "seconds": 46.01,
-        "startup": 5.97,
-        "longest_gap": 3.31,
-        "width": 1024,
-        "height": 576,
-        "fps": 29.97,
-        "audio_samples": 2209792,
-        "frames": 1379
-      },
-      "browser_player": "hls"
+      "watch": "web",
+      "test_outcomes": {
+        "timeout": 1
+      }
     },
     {
       "id": "hallmark-christmas",
@@ -3058,18 +3342,10 @@
       "page": "https://www.hallmarkplus.com/",
       "section": "us",
       "local_lineup": true,
-      "watch": "m3u",
-      "verification": {
-        "seconds": 46.01,
-        "startup": 5.54,
-        "longest_gap": 3.56,
-        "width": 1024,
-        "height": 576,
-        "fps": 29.97,
-        "audio_samples": 2209792,
-        "frames": 1379
-      },
-      "browser_player": "hls"
+      "watch": "web",
+      "test_outcomes": {
+        "timeout": 1
+      }
     },
     {
       "id": "comet",
@@ -3081,7 +3357,10 @@
       "section": "us",
       "local_lineup": true,
       "tvg": "Comet.us",
-      "watch": "web"
+      "watch": "web",
+      "test_outcomes": {
+        "timeout": 1
+      }
     },
     {
       "id": "hallmark-hits",
@@ -3092,7 +3371,10 @@
       "page": "https://www.hallmarkplus.com/",
       "section": "us",
       "local_lineup": true,
-      "watch": "web"
+      "watch": "web",
+      "test_outcomes": {
+        "timeout": 1
+      }
     },
     {
       "id": "cw-forever",
@@ -3106,15 +3388,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 7.84,
-        "longest_gap": 1.04,
+        "startup": 8.97,
+        "longest_gap": 1.01,
         "width": 1920,
         "height": 1080,
         "fps": 29.97,
-        "audio_samples": 2209792,
+        "audio_samples": 2208768,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "cw-gold",
@@ -3128,15 +3415,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 9.06,
-        "longest_gap": 1.29,
+        "startup": 8.81,
+        "longest_gap": 1.02,
         "width": 1920,
         "height": 1080,
         "fps": 29.97,
-        "audio_samples": 2208768,
+        "audio_samples": 2209792,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "universal-action",
@@ -3159,7 +3451,10 @@
       "page": "https://watchroar.com/",
       "section": "us",
       "local_lineup": true,
-      "watch": "web"
+      "watch": "web",
+      "test_outcomes": {
+        "timeout": 1
+      }
     },
     {
       "id": "buzzr",
@@ -3173,15 +3468,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.0,
-        "startup": 3.44,
-        "longest_gap": 2.83,
+        "startup": 3.63,
+        "longest_gap": 2.54,
         "width": 1280,
         "height": 720,
         "fps": 30.0,
         "audio_samples": 2209792,
         "frames": 1380
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "et",
@@ -3195,15 +3495,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 3.69,
-        "longest_gap": 2.57,
+        "startup": 4.5,
+        "longest_gap": 2.8,
         "width": 400,
         "height": 224,
         "fps": 29.97,
         "audio_samples": 2208768,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "pbs",
@@ -3228,16 +3533,22 @@
       "language": "en",
       "watch": "m3u",
       "verification": {
-        "seconds": 46.0,
-        "startup": 2.75,
-        "longest_gap": 2.54,
+        "seconds": 46.01,
+        "startup": 4.23,
+        "longest_gap": 2.28,
         "width": 1920,
         "height": 1080,
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1150
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1,
+        "timeout": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "nhk",
@@ -3251,16 +3562,21 @@
       "language": "en",
       "watch": "m3u",
       "verification": {
-        "seconds": 46.01,
-        "startup": 6.51,
-        "longest_gap": 0.76,
+        "seconds": 46.02,
+        "startup": 8.07,
+        "longest_gap": 1.02,
         "width": 1280,
         "height": 720,
         "fps": 29.97,
         "audio_samples": 2208768,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "arirang-tv",
@@ -3274,15 +3590,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 2.97,
-        "longest_gap": 1.02,
+        "startup": 3.88,
+        "longest_gap": 1.53,
         "width": 960,
         "height": 540,
         "fps": 29.97,
         "audio_samples": 2030592,
-        "frames": 1379
+        "frames": 1378
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "abc-au",
@@ -3297,15 +3618,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 6.16,
-        "longest_gap": 3.3,
+        "startup": 4.06,
+        "longest_gap": 2.79,
         "width": 640,
         "height": 360,
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1150
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "bloomberg-asia",
@@ -3331,18 +3657,10 @@
       "local_lineup": true,
       "tvg": "CNAOriginals.sg",
       "language": "en",
-      "watch": "m3u",
-      "verification": {
-        "seconds": 46.01,
-        "startup": 10.96,
-        "longest_gap": 1.52,
-        "width": 640,
-        "height": 360,
-        "fps": 29.97,
-        "audio_samples": 2208768,
-        "frames": 1379
-      },
-      "browser_player": "hls"
+      "watch": "web",
+      "test_outcomes": {
+        "timeout": 1
+      }
     },
     {
       "id": "mediacorp-5",
@@ -3367,7 +3685,7 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.0,
-        "startup": 3.15,
+        "startup": 2.39,
         "longest_gap": 1.77,
         "width": 1280,
         "height": 720,
@@ -3375,7 +3693,12 @@
         "audio_samples": 2209792,
         "frames": 2300
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "france-24",
@@ -3390,15 +3713,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 2.42,
-        "longest_gap": 1.03,
+        "startup": 2.75,
+        "longest_gap": 1.02,
         "width": 1920,
         "height": 1080,
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1150
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 2
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "al-jazeera",
@@ -3413,15 +3741,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 4.06,
-        "longest_gap": 4.05,
+        "startup": 4.0,
+        "longest_gap": 3.29,
         "width": 854,
         "height": 480,
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1150
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "trt-world",
@@ -3449,8 +3782,8 @@
       "tvg": "XUMO_99951223",
       "watch": "m3u",
       "verification": {
-        "seconds": 46.01,
-        "startup": 3.52,
+        "seconds": 46.0,
+        "startup": 3.64,
         "longest_gap": 2.54,
         "width": 768,
         "height": 432,
@@ -3458,7 +3791,12 @@
         "audio_samples": 2208768,
         "frames": 1380
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "euronews",
@@ -3473,15 +3811,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 3.74,
-        "longest_gap": 1.77,
+        "startup": 4.92,
+        "longest_gap": 2.03,
         "width": 640,
         "height": 360,
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1150
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "intravel",
@@ -3496,15 +3839,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.0,
-        "startup": 2.46,
-        "longest_gap": 1.27,
+        "startup": 2.15,
+        "longest_gap": 1.77,
         "width": 1920,
         "height": 1080,
         "fps": 25.0,
         "audio_samples": 2209792,
-        "frames": 1149
+        "frames": 1150
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "hells-kitchen",
@@ -3519,15 +3867,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 2.89,
-        "longest_gap": 1.52,
+        "startup": 2.84,
+        "longest_gap": 2.03,
         "width": 848,
         "height": 480,
         "fps": 29.97,
         "audio_samples": 2209792,
-        "frames": 1379
+        "frames": 1378
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "tastemade-uk",
@@ -3542,15 +3895,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 3.7,
-        "longest_gap": 2.03,
+        "startup": 3.31,
+        "longest_gap": 2.28,
         "width": 848,
         "height": 480,
         "fps": 29.97,
         "audio_samples": 2209792,
-        "frames": 1379
+        "frames": 1378
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "wildearth",
@@ -3565,15 +3923,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 5.32,
-        "longest_gap": 1.27,
+        "startup": 6.98,
+        "longest_gap": 1.52,
         "width": 640,
         "height": 360,
         "fps": 29.97,
         "audio_samples": 2208768,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "history-hit",
@@ -3587,14 +3950,18 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.0,
-        "startup": 3.5,
-        "longest_gap": 2.27,
+        "startup": 2.46,
+        "longest_gap": 1.27,
         "width": 1920,
         "height": 1080,
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1150
-      }
+      },
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03"
     },
     {
       "id": "naturetime",
@@ -3608,16 +3975,21 @@
       "tvg": "NatureTime.ca",
       "watch": "m3u",
       "verification": {
-        "seconds": 46.01,
-        "startup": 6.78,
-        "longest_gap": 1.27,
+        "seconds": 46.0,
+        "startup": 9.88,
+        "longest_gap": 2.03,
         "width": 640,
         "height": 360,
         "fps": 25.0,
-        "audio_samples": 2208768,
+        "audio_samples": 2209792,
         "frames": 1150
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "bbc-earth",
@@ -3631,7 +4003,7 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 18.7,
+        "startup": 9.12,
         "longest_gap": 1.02,
         "width": 426,
         "height": 240,
@@ -3639,7 +4011,12 @@
         "audio_samples": 2209792,
         "frames": 1379
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "graham-norton",
@@ -3652,16 +4029,21 @@
       "local_lineup": true,
       "watch": "m3u",
       "verification": {
-        "seconds": 46.0,
-        "startup": 2.86,
-        "longest_gap": 1.52,
+        "seconds": 46.01,
+        "startup": 4.64,
+        "longest_gap": 1.78,
         "width": 1920,
         "height": 1080,
         "fps": 25.0,
-        "audio_samples": 2209792,
+        "audio_samples": 2208768,
         "frames": 1150
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "mystery-tv",
@@ -3675,15 +4057,20 @@
       "watch": "m3u",
       "verification": {
         "seconds": 46.01,
-        "startup": 3.26,
-        "longest_gap": 2.02,
+        "startup": 2.48,
+        "longest_gap": 1.52,
         "width": 1920,
         "height": 1080,
         "fps": 25.0,
         "audio_samples": 2209792,
         "frames": 1150
       },
-      "browser_player": "hls"
+      "test_outcomes": {
+        "passed": 1
+      },
+      "previous_pass_date": "2026-12-03",
+      "browser_player": "hls",
+      "browser_checked_at": "2026-12-03T04:18:36.915Z"
     },
     {
       "id": "dw",

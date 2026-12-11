@@ -1,20 +1,24 @@
-# CN World IPTV
+# CN World IPTV · Playback-tested M3U playlists
 
-Which TV channels can you add to a player today, and which ones have a broadcaster viewing page? Browse Chinese and international television with dated audio and video measurements for every feed in the public M3U.
+Find a feed that actually played. Compare time to first decoded frames, seconds of audio and video, and the longest pause in decoder progress for each channel.
 
-Select a channel name to watch. **Play** and **Official player** open a player in the directory. **Official site** opens the broadcaster’s website. [Browser playback checks](docs/browser-check.json)
+**2026-12-11** · 80 channels in the M3U · 3.88 s median startup · 45 s minimum audio and video test. [Playback measurements](https://patshin.github.io/cn-world-iptv/en/guides/verification/)
 
 ```text
 https://raw.githubusercontent.com/patshin/cn-world-iptv/main/docs/live.m3u
 ```
 
-[Browse all channels](https://patshin.github.io/cn-world-iptv/en/) · [US news in English](https://patshin.github.io/cn-world-iptv/en/guides/us-news/) · [Chinese satellite TV](https://patshin.github.io/cn-world-iptv/en/channels/provincial/) · [CCTV and CGTN](https://patshin.github.io/cn-world-iptv/en/channels/cctv/) · [简体中文](README.md)
+[Channels that passed both tests](https://patshin.github.io/cn-world-iptv/en/guides/repeat-tested/) · [Browse all channels](https://patshin.github.io/cn-world-iptv/en/) · [US news in English](https://patshin.github.io/cn-world-iptv/en/guides/us-news/) · [Chinese satellite TV](https://patshin.github.io/cn-world-iptv/en/channels/provincial/) · [CCTV and CGTN](https://patshin.github.io/cn-world-iptv/en/channels/cctv/) · [简体中文](README.md)
 
-**Playback check · 2026-12-03** — 212 channels indexed, 84 in the public playlist, 128 outside the M3U with publisher links. FFmpeg checked 96 candidate feeds against a 45-second audio and video threshold. The [report](docs/verification.json) records the network mode, startup time and decoded media for each selected feed.
+The directory covers 212 channels. 132 have publisher links outside the playlist. Compare [decoder measurements](docs/verification.json) with the separate [browser tests](docs/browser-check.json). [Get the channel lookup skill](skills/cn-world-iptv/SKILL.md).
 
 [Import in VLC, Kodi or an IPTV app](https://patshin.github.io/cn-world-iptv/en/guides/import-m3u/) · [Playlist by genre](https://patshin.github.io/cn-world-iptv/by-genre.m3u) · [Pages playlist mirror](https://patshin.github.io/cn-world-iptv/live.m3u) · [How verification works](https://patshin.github.io/cn-world-iptv/en/guides/verification/) · [Deploy your copy](#deploy)
 
 [![CN World IPTV channel directory](assets/cover.png)](https://patshin.github.io/cn-world-iptv/en/)
+
+The repeat-tested list compares the same feed URL in the same network mode on two dates. Your ISP, viewing time and player can affect playback.
+
+If these measurements helped you find a working feed, you can star the project on GitHub.
 
 ## Deploy
 

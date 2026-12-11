@@ -24,8 +24,8 @@
   </nav>
 </header>
 <main class="wrap" id="catalog">
-  <div class="directory-title"><div><h1>TV channels</h1>
-    <p class="scope-count">{{channels}} channels · {{onsite}} playable here</p></div>
+  <div class="directory-title"><div><h1>Live IPTV channels</h1>
+    <p class="scope-count">{{channels}} channels · {{m3u}} in M3U · {{onsite}} playable here</p></div>
     <a class="date" href="guides/verification/">Last tested <time>{{verified}}</time></a></div>
   <div class="filters" id="filters" hidden>
     <div class="search-row">
@@ -36,11 +36,12 @@
     </div>
     <div class="filter-line"><label hidden><input id="onsite-only" type="checkbox"> Watch on site</label>
       <label><input id="playlist-only" type="checkbox"> M3U only</label>
+{{repeat_filter}}
       <span id="count" role="status"></span></div>
   </div>
   <div class="list-head" aria-hidden="true"><span>Channel / broadcaster</span><span>Region / genre</span><span>Playlist</span><span>Watch</span></div>
   <ul class="channel-list" id="channels" aria-label="Channel directory">{{rows}}</ul>
   <div class="empty" id="empty" hidden>No matching channels. <button id="reset" type="button">Clear filters</button></div>
 </main>
-<footer class="footer wrap" id="method"><a href="{{repository}}">GitHub ↗</a><a href="../catalog.json">Channel data</a><a href="../browser-check.json">Browser tests</a><a href="../verification.json">Playlist tests</a></footer>
+<footer class="footer wrap" id="method"><a href="{{repository}}">GitHub ↗</a><a href="{{repository}}/tree/main/skills/cn-world-iptv">Channel lookup skill</a><a href="../catalog.json">Channel data</a><a href="../browser-check.json">Browser tests</a><a href="../verification.json">Playlist tests</a></footer>
 </body></html>
